@@ -1,0 +1,257 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HanziCuratedEntry",
+  "description": "Schema chuan cho 1 chu Han trong ung dung hoc tieng Trung cho nguoi Viet — day du 4 tru cot: Lich su & Nghia, Bo kien & Ghep chu, Phat am & Han-Viet, Cach viet.",
+  "type": "object",
+  "required": [
+    "char",
+    "traditional",
+    "hsk_level",
+    "meaning_vi_short",
+    "pronunciation",
+    "etymology",
+    "structure",
+    "writing"
+  ],
+  "properties": {
+    "char": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1,
+      "description": "Chu Han Gian the (1 ky tu Unicode NFC)"
+    },
+    "traditional": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1,
+      "description": "Chu Phon the tuong ung (giong char neu khong gian hoa)"
+    },
+    "hsk_level": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9
+    },
+    "meaning_vi_short": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120,
+      "description": "Nghia tieng Viet cuc ngan gon (1 dong) cho Lop 1"
+    },
+    "learning_stage": {
+      "type": "object",
+      "properties": {
+        "stage_id": { "type": "string", "minLength": 1 },
+        "lesson_id": { "type": "string", "minLength": 1 },
+        "day": { "type": "integer", "minimum": 1, "maximum": 30 },
+        "prerequisites": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "pronunciation": {
+      "type": "object",
+      "required": [
+        "pinyin",
+        "pinyin_numbered",
+        "tone",
+        "initial",
+        "final",
+        "han_viet",
+        "han_viet_example_vi",
+        "vietnamese_pronunciation_tip",
+        "ytenx_sound_bridge"
+      ],
+      "properties": {
+        "pinyin": { "type": "string", "minLength": 1 },
+        "pinyin_numbered": { "type": "string", "pattern": "^[a-züê]+[1-5]$" },
+        "tone": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "initial": { "type": "string" },
+        "final": { "type": "string", "minLength": 1 },
+        "han_viet": { "type": "string", "minLength": 1 },
+        "han_viet_example_vi": { "type": "string", "minLength": 1 },
+        "vietnamese_pronunciation_tip": { "type": "string", "minLength": 1 },
+        "ytenx_sound_bridge": { "type": "string", "minLength": 1 }
+      }
+    },
+    "etymology": {
+      "type": "object",
+      "required": [
+        "luc_thu",
+        "luc_thu_label_vi",
+        "original_meaning_vi",
+        "meaning_evolution_vi",
+        "story_vi",
+        "evolution_stages",
+        "sources",
+        "verification_status"
+      ],
+      "properties": {
+        "luc_thu": {
+          "type": "string",
+          "enum": ["tuong_hinh", "chi_su", "hoi_y", "hinh_thanh", "chuyen_chu", "gia_ta"]
+        },
+        "luc_thu_label_vi": { "type": "string", "minLength": 1 },
+        "original_meaning_vi": { "type": "string", "minLength": 1 },
+        "meaning_evolution_vi": { "type": "string", "minLength": 1 },
+        "story_vi": { "type": "string", "minLength": 1 },
+        "mnemonic_vi": {
+          "type": ["string", "null"],
+          "description": "Meo nho truc quan (tach bach khoi tu nguyen that)"
+        },
+        "evolution_stages": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["stage", "label_vi", "dynasty_vi", "available", "note_vi"],
+            "properties": {
+              "stage": {
+                "type": "string",
+                "enum": ["giap_cot", "kim_van", "tieu_trien", "le_thu", "khai_thu"]
+              },
+              "label_vi": { "type": "string", "minLength": 1 },
+              "dynasty_vi": { "type": "string", "minLength": 1 },
+              "available": { "type": "boolean" },
+              "glyph_ref": { "type": ["string", "null"] },
+              "note_vi": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": ["verified", "cross_checked", "needs_review"]
+        }
+      }
+    },
+    "structure": {
+      "type": "object",
+      "required": [
+        "ids",
+        "layout_vi",
+        "radical_kangxi",
+        "components",
+        "composition_formula_vi",
+        "compound_words"
+      ],
+      "properties": {
+        "ids": { "type": "string", "minLength": 1 },
+        "layout_vi": { "type": "string", "minLength": 1 },
+        "radical_kangxi": {
+          "type": "object",
+          "required": ["symbol", "index", "name_vi"],
+          "properties": {
+            "symbol": { "type": "string", "minLength": 1 },
+            "index": { "type": "integer", "minimum": 1, "maximum": 214 },
+            "name_vi": { "type": "string", "minLength": 1 }
+          }
+        },
+        "components": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["symbol", "role", "role_label_vi", "meaning_or_sound_vi"],
+            "properties": {
+              "symbol": { "type": "string", "minLength": 1 },
+              "role": {
+                "type": "string",
+                "enum": ["semantic", "phonetic", "iconic", "distinguishing", "corrupted"]
+              },
+              "role_label_vi": { "type": "string", "minLength": 1 },
+              "meaning_or_sound_vi": { "type": "string", "minLength": 1 },
+              "stroke_indices": {
+                "type": "array",
+                "items": { "type": "integer", "minimum": 0 }
+              }
+            }
+          }
+        },
+        "phonetic_series_id": { "type": ["string", "null"] },
+        "phonetic_family_examples": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "composition_formula_vi": { "type": "string", "minLength": 1 },
+        "formula_short_vi": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Cong thuc ghep sieu gon hien thi tren the (vi du: 日 + 月 → 明)"
+        },
+        "composition_method_vi": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Giai thich ro phuong phap ghep chu, vai tro tung manh va cach nho chinh xac"
+        },
+        "compound_words": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["word", "pinyin", "han_viet", "meaning_vi", "breakdown_vi"],
+            "properties": {
+              "word": { "type": "string", "minLength": 2 },
+              "pinyin": { "type": "string", "minLength": 1 },
+              "han_viet": { "type": "string", "minLength": 1 },
+              "meaning_vi": { "type": "string", "minLength": 1 },
+              "breakdown_vi": { "type": "string", "minLength": 1 },
+              "false_friend_warning_vi": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "confusable_chars": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "usage": {
+      "type": "object",
+      "description": "Huong dan cach dung, ngu canh, tu loai va cau vi du giao tiep thuc te",
+      "required": ["part_of_speech_vi", "usage_notes_vi", "example_sentences"],
+      "properties": {
+        "part_of_speech_vi": { "type": "string", "minLength": 1 },
+        "usage_notes_vi": { "type": "string", "minLength": 1 },
+        "example_sentences": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["zh", "pinyin", "meaning_vi", "grammar_note_vi"],
+            "properties": {
+              "zh": { "type": "string", "minLength": 2 },
+              "pinyin": { "type": "string", "minLength": 1 },
+              "meaning_vi": { "type": "string", "minLength": 1 },
+              "grammar_note_vi": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "writing": {
+      "type": "object",
+      "required": [
+        "stroke_count",
+        "stroke_order_rules_vi",
+        "hanzi_writer_compatible",
+        "makemeahanzi_source"
+      ],
+      "properties": {
+        "stroke_count": { "type": "integer", "minimum": 1, "maximum": 64 },
+        "stroke_order_rules_vi": { "type": "string", "minLength": 1 },
+        "applied_rule_ids": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "hanzi_writer_compatible": { "type": "boolean" },
+        "makemeahanzi_source": { "type": "boolean" }
+      }
+    }
+  }
+}

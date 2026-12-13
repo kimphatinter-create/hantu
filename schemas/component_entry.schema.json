@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HanziComponentEntry",
+  "description": "Schema chuan cho 1 Bo kien (部件) trong danh muc ~300 bo kien cot loi — phan tach ro khoi 214 Bo thu Khang Hy.",
+  "type": "object",
+  "required": [
+    "symbol",
+    "variants",
+    "name_vi",
+    "core_meaning_vi",
+    "is_kangxi_radical",
+    "primary_roles",
+    "origin_image_vi",
+    "example_chars",
+    "sources"
+  ],
+  "properties": {
+    "symbol": { "type": "string", "minLength": 1 },
+    "variants": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Bien the khi ghep vao chu (vi du: 水 <-> 氵, 人 <-> 亻)"
+    },
+    "name_vi": { "type": "string", "minLength": 1 },
+    "core_meaning_vi": { "type": "string", "minLength": 1 },
+    "is_kangxi_radical": { "type": "boolean" },
+    "kangxi_radical_index": { "type": ["integer", "null"], "minimum": 1, "maximum": 214 },
+    "primary_roles": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "enum": ["semantic", "phonetic", "iconic"] }
+    },
+    "dong_chinese_rank": { "type": ["integer", "null"], "minimum": 1 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "nature",
+        "human_body",
+        "life_tools",
+        "animals",
+        "structure",
+        "phonetic_series"
+      ],
+      "description": "Nhom chu de su pham giup nguoi Viet tra cuu va hoc bo kien theo cum"
+    },
+    "origin_image_vi": { "type": "string", "minLength": 1 },
+    "example_chars": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    }
+  }
+}

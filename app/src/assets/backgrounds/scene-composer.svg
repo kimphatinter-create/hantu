@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgComposer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5EFE8"/>
+      <stop offset="50%" stop-color="#F2F4EC"/>
+      <stop offset="100%" stop-color="#E7E1CF"/>
+    </linearGradient>
+    <radialGradient id="jadeMist" cx="18%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F2F4EC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberMist" cx="84%" cy="78%" r="42%">
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F2F4EC" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Classical Chinese Wooden Lattice Fretwork Pattern (Song cửa cổ trang) -->
+    <pattern id="lattice" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M0 0 H96 V96 H0 Z M16 16 H80 V80 H16 Z M48 0 V16 M48 80 V96 M0 48 H16 M80 48 H96" fill="none" stroke="#0F766E" stroke-opacity="0.16" stroke-width="1.4"/>
+      <rect x="34" y="34" width="28" height="28" fill="none" stroke="#8C6D46" stroke-opacity="0.14" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bgComposer)"/>
+  <rect width="1440" height="900" fill="url(#lattice)"/>
+  <rect width="1440" height="900" fill="url(#jadeMist)"/>
+  <rect width="1440" height="900" fill="url(#amberMist)"/>
+
+  <!-- Classical Moon Gate Circular Frame Silhouette (Nguyệt động môn) -->
+  <circle cx="720" cy="450" r="395" fill="none" stroke="#6F5B42" stroke-opacity="0.26" stroke-width="2.6"/>
+  <circle cx="720" cy="450" r="412" fill="none" stroke="#0F766E" stroke-opacity="0.2" stroke-width="1.4" stroke-dasharray="12 9"/>
+
+  <!-- Jade & Amber Corner Joinery Motifs -->
+  <g stroke="#0F766E" stroke-opacity="0.38" fill="none" stroke-width="2.4">
+    <path d="M36 106 V36 H106 V62 H62 V106 Z"/>
+    <path d="M1404 106 V36 H1334 V62 H1378 V106 Z"/>
+  </g>
+  <g stroke="#C2410C" stroke-opacity="0.34" fill="none" stroke-width="2.4">
+    <path d="M36 794 V864 H106 V838 H62 V794 Z"/>
+    <path d="M1404 794 V864 H1334 V838 H1378 V794 Z"/>
+  </g>
+</svg>

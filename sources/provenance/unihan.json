@@ -1,0 +1,16 @@
+{
+  "source_id": "unihan",
+  "fetched_at_utc": "2026-12-08T12:04:20.658046+00:00",
+  "url": "https://github.com/unicode-org/unihan-database",
+  "license": "Unicode-3.0",
+  "record_count": 8,
+  "files": [
+    {
+      "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+      "saved_to": "D:\\hoc antigravity\\học tiếng Trung Quốc\\data\\raw\\unihan\\Unihan.zip",
+      "bytes": 8340649,
+      "sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e",
+      "record_count": 8
+    }
+  ]
+}

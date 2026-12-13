@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyHome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2E5CE"/>
+      <stop offset="48%" stop-color="#FAF4E8"/>
+      <stop offset="100%" stop-color="#E7D8BE"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="80%" cy="20%" r="34%">
+      <stop offset="0%" stop-color="#C83E2B" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#D97745" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FAF4E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B7069" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#FAF4E8" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="mtnMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A4E49" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#EFE4D1" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="mtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2F302C" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#DECDB0" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#skyHome)"/>
+  <rect width="1440" height="900" fill="url(#sunGlow)"/>
+
+  <!-- Cinnabar Rising Sun & Classical Seal Halo -->
+  <circle cx="1152" cy="182" r="72" fill="#B91C1C" fill-opacity="0.26"/>
+  <circle cx="1152" cy="182" r="88" fill="none" stroke="#B91C1C" stroke-opacity="0.22" stroke-width="1.8" stroke-dasharray="5 7"/>
+
+  <!-- Drifting Classical Auspicious Clouds (Tường vân) -->
+  <g fill="none" stroke="#8C6D46" stroke-opacity="0.34" stroke-width="2" stroke-linecap="round">
+    <path d="M72 184 C108 164, 158 164, 192 184 C216 160, 266 164, 286 186 C314 176, 348 186, 368 200"/>
+    <path d="M108 202 C156 194, 228 198, 304 204"/>
+    <path d="M892 128 C924 112, 968 114, 998 130 C1022 112, 1064 116, 1084 134"/>
+    <path d="M1210 264 C1242 250, 1284 252, 1312 268 C1336 254, 1372 258, 1396 274"/>
+  </g>
+
+  <!-- Distant Ink-Wash Mountain Peaks (Sơn thủy) -->
+  <path d="M-40 600 Q150 400 350 495 T740 445 T1130 505 T1490 390 L1490 920 L-40 920 Z" fill="url(#mtnFar)"/>
+  <path d="M-40 680 Q230 490 480 595 T940 545 T1330 605 L1490 540 L1490 920 L-40 920 Z" fill="url(#mtnMid)"/>
+  <path d="M-40 760 Q290 630 570 725 T1170 675 L1490 730 L1490 920 L-40 920 Z" fill="url(#mtnNear)"/>
+
+  <!-- Silhouette Ancient Pavilion on Right Ridge -->
+  <g transform="translate(1188, 502)" fill="#352F28" fill-opacity="0.42">
+    <path d="M10 26 Q46 8 82 26 L94 31 L0 31 Z"/>
+    <path d="M22 13 Q46 0 70 13 L78 16 L14 16 Z"/>
+    <rect x="26" y="31" width="5" height="26"/>
+    <rect x="44" y="31" width="5" height="26"/>
+    <rect x="62" y="31" width="5" height="26"/>
+    <rect x="12" y="56" width="68" height="6" rx="1"/>
+  </g>
+
+  <!-- Plum Blossom Branch Top-Left -->
+  <g stroke="#3F342B" stroke-opacity="0.34" fill="none" stroke-linecap="round">
+    <path d="M-10 105 Q110 124 210 76 Q278 44 352 58" stroke-width="3.8"/>
+    <path d="M128 106 Q180 142 246 136" stroke-width="2.4"/>
+    <circle cx="198" cy="78" r="6" fill="#B91C1C" fill-opacity="0.34" stroke="none"/>
+    <circle cx="248" cy="58" r="5" fill="#B91C1C" fill-opacity="0.3" stroke="none"/>
+    <circle cx="236" cy="134" r="5.5" fill="#B91C1C" fill-opacity="0.28" stroke="none"/>
+    <circle cx="305" cy="54" r="4.5" fill="#B91C1C" fill-opacity="0.25" stroke="none"/>
+  </g>
+
+  <!-- Xuan Scroll Corner Brackets -->
+  <g stroke="#9F7E52" stroke-opacity="0.42" fill="none" stroke-width="1.6">
+    <path d="M32 76 L32 32 L76 32"/>
+    <path d="M1408 76 L1408 32 L1364 32"/>
+    <path d="M32 824 L32 868 L76 868"/>
+    <path d="M1408 824 L1408 868 L1364 868"/>
+  </g>
+</svg>

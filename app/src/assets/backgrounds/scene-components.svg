@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgLibrary" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFE2CC"/>
+      <stop offset="55%" stop-color="#F7EFE0"/>
+      <stop offset="100%" stop-color="#E4D3B7"/>
+    </linearGradient>
+    <!-- Archaic Bronze Cloud-Thunder Pattern (Vân lôi văn cổ) -->
+    <pattern id="yunlei" width="84" height="84" patternUnits="userSpaceOnUse">
+      <path d="M8 42 V8 H42 V28 H22 V18 H32 M76 42 V76 H42 V56 H62 V66 H52" fill="none" stroke="#85633A" stroke-opacity="0.18" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bgLibrary)"/>
+  <rect width="1440" height="900" fill="url(#yunlei)"/>
+
+  <!-- Ancient Library Pavilion Sweeping Eaves Top-Right & Top-Left -->
+  <g fill="#4E3D2B" fill-opacity="0.24">
+    <path d="M1060 124 Q1230 58 1440 134 L1440 162 Q1255 114 1040 144 Z"/>
+    <path d="M1125 84 Q1265 34 1440 90 L1440 110 Q1275 74 1105 98 Z"/>
+    <path d="M0 130 Q168 70 355 126 L372 146 Q188 114 0 156 Z"/>
+  </g>
+
+  <!-- Rolled Ancient Scrolls Bottom-Left -->
+  <g transform="translate(46, 712)" stroke="#6E4E2E" stroke-opacity="0.36" fill="none" stroke-width="2.2">
+    <rect x="0" y="18" width="168" height="34" rx="17" fill="#FAF2E4" fill-opacity="0.35"/>
+    <circle cx="17" cy="35" r="8"/>
+    <circle cx="151" cy="35" r="8"/>
+    <rect x="26" y="64" width="198" height="32" rx="16" fill="#FAF2E4" fill-opacity="0.35"/>
+    <circle cx="42" cy="80" r="7.5"/>
+    <circle cx="208" cy="80" r="7.5"/>
+  </g>
+
+  <!-- Warm Lantern Halo Top-Left -->
+  <circle cx="230" cy="186" r="105" fill="#C2410C" fill-opacity="0.14"/>
+  <circle cx="1220" cy="760" r="96" fill="#8C6D46" fill-opacity="0.12"/>
+</svg>

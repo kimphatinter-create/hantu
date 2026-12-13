@@ -1,0 +1,50 @@
+{
+  "source_id": "tatoeba",
+  "license": "CC-BY 2.0 FR",
+  "url": "https://tatoeba.org/",
+  "verified_at": "2026-12-09T05:06:22.258642+00:00",
+  "files": [
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_sentences.tsv.bz2",
+      "path": "data/raw/tatoeba/cmn_sentences.tsv.bz2",
+      "bytes": 1261523,
+      "sha256": "688ad4e0a171731b99737b488757173a41bef495561b3db906c114aba673ccfc",
+      "fetched_at": "2026-12-09T05:06:15.892531+00:00"
+    },
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_transcriptions.tsv.bz2",
+      "path": "data/raw/tatoeba/cmn_transcriptions.tsv.bz2",
+      "bytes": 2643334,
+      "sha256": "bd6c1b0eab1008155dcb0800ef95cf28a592c850eef9f9a31e6c4ece984989f4",
+      "fetched_at": "2026-12-09T05:06:18.187935+00:00"
+    },
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn-vie_links.tsv.bz2",
+      "path": "data/raw/tatoeba/cmn-vie_links.tsv.bz2",
+      "bytes": 4391,
+      "sha256": "bd1db1ec9741ae918c62b2fd41b5b569c0e3be44b222a9a9d417a928d7d2d26c",
+      "fetched_at": "2026-12-09T05:06:18.957993+00:00"
+    },
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn-eng_links.tsv.bz2",
+      "path": "data/raw/tatoeba/cmn-eng_links.tsv.bz2",
+      "bytes": 482535,
+      "sha256": "d7e5147b9674e35421ea0468fd44eda77c6b3b3af4fe5ad11d03841b878d71ff",
+      "fetched_at": "2026-12-09T05:06:20.743645+00:00"
+    },
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/vie/vie_sentences.tsv.bz2",
+      "path": "data/raw/tatoeba/vie_sentences.tsv.bz2",
+      "bytes": 423442,
+      "sha256": "a0125e3b17c0c6c308f0d47504ab25b994e8575c7fd5544a58758153c5687be2",
+      "fetched_at": "2026-12-09T05:06:22.258550+00:00"
+    },
+    {
+      "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+      "path": "data/raw/tatoeba/eng_sentences.tsv.bz2",
+      "bytes": 24971714,
+      "sha256": "06f0fe7ea94fb93fda0d5d75822890cfd0e7160ae5f535c6b8fea7e2c04db1fd",
+      "fetched_at": "2026-12-09T05:08:22.468380+00:00"
+    }
+  ]
+}

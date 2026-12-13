@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="paperStudio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7EFE0"/>
+      <stop offset="50%" stop-color="#F4EBDA"/>
+      <stop offset="100%" stop-color="#EADCC4"/>
+    </linearGradient>
+    <radialGradient id="inkAura" cx="50%" cy="32%" r="54%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#DFCFAF" stop-opacity="0.24"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#paperStudio)"/>
+  <rect width="1440" height="900" fill="url(#inkAura)"/>
+
+  <!-- Classical Vertical Bamboo Scroll Ruling Lines -->
+  <g stroke="#9E825B" stroke-opacity="0.3" stroke-width="1.4">
+    <line x1="92" y1="0" x2="92" y2="900"/>
+    <line x1="1348" y1="0" x2="1348" y2="900"/>
+    <line x1="106" y1="0" x2="106" y2="900" stroke-dasharray="7 9"/>
+    <line x1="1334" y1="0" x2="1334" y2="900" stroke-dasharray="7 9"/>
+  </g>
+
+  <!-- Swaying Ink-Jade Bamboo Stalks (Left Edge) -->
+  <g fill="#254035" fill-opacity="0.28" stroke="#254035" stroke-opacity="0.34" stroke-linecap="round">
+    <path d="M44 900 Q60 675 48 450 Q40 250 64 28" fill="none" stroke-width="6"/>
+    <path d="M84 900 Q94 720 80 515 Q68 355 86 165" fill="none" stroke-width="3.8"/>
+    <line x1="40" y1="535" x2="58" y2="532" stroke-width="3"/>
+    <line x1="39" y1="335" x2="57" y2="332" stroke-width="3"/>
+    <line x1="74" y1="445" x2="90" y2="442" stroke-width="2.4"/>
+    <path d="M52 332 Q112 294 166 318 Q114 330 52 332 Z" stroke="none"/>
+    <path d="M52 338 Q118 348 158 386 Q102 368 52 338 Z" stroke="none"/>
+    <path d="M58 184 Q118 142 180 158 Q124 176 58 184 Z" stroke="none"/>
+    <path d="M82 515 Q142 478 196 498 Q138 514 82 515 Z" stroke="none"/>
+    <path d="M48 690 Q106 656 154 676 Q102 688 48 690 Z" stroke="none"/>
+  </g>
+
+  <!-- Swaying Ink-Jade Bamboo Stalks (Right Edge) -->
+  <g fill="#254035" fill-opacity="0.26" stroke="#254035" stroke-opacity="0.32" stroke-linecap="round">
+    <path d="M1396 900 Q1378 665 1392 435 Q1402 235 1374 16" fill="none" stroke-width="6"/>
+    <path d="M1356 900 Q1346 725 1360 535 Q1370 385 1352 215" fill="none" stroke-width="3.6"/>
+    <path d="M1388 435 Q1324 398 1266 420 Q1328 432 1388 435 Z" stroke="none"/>
+    <path d="M1388 440 Q1322 456 1284 494 Q1340 476 1388 440 Z" stroke="none"/>
+    <path d="M1382 215 Q1318 176 1258 196 Q1324 208 1382 215 Z" stroke="none"/>
+    <path d="M1358 635 Q1302 602 1254 622 Q1308 634 1358 635 Z" stroke="none"/>
+  </g>
+
+  <!-- Scholar Red Seal Chop Watermark Bottom-Right -->
+  <g transform="translate(1224, 738)" opacity="0.28">
+    <rect x="0" y="0" width="80" height="80" rx="8" fill="none" stroke="#B91C1C" stroke-width="3.2"/>
+    <rect x="7" y="7" width="66" height="66" rx="4" fill="none" stroke="#B91C1C" stroke-width="1.4"/>
+    <path d="M23 25 H57 M40 25 V58 M25 41 H55 M21 58 H59" stroke="#B91C1C" stroke-width="2.6" fill="none"/>
+  </g>
+</svg>

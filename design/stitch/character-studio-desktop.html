@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Character Studio 4 Pillars — Han Tu Goc</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Noto+Serif+SC:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#b91c1c",
+            "tertiary-fixed-dim": "#ffb59d",
+            "secondary-fixed": "#9cf2e8",
+            "tone-2": "#15803D",
+            "surface-dim": "#dddad2",
+            "jade-green": "#0F766E",
+            "tone-1": "#DC2626",
+            "surface-tint": "#b91c1c",
+            "cinnabar-hover": "#991B1B",
+            "sumi-ink": "#1C1917",
+            "surface-container": "#f1ede6",
+            "tone-3": "#1D4ED8",
+            "on-surface-variant": "#5b403d",
+            "ink-hairline": "#E5DCCD",
+            "amber-wash": "#FFF1E6",
+            "surface-variant": "#e6e2da",
+            "error-container": "#ffdad6",
+            "outline": "#8f6f6c",
+            "tone-5": "#64748B",
+            "surface-container-highest": "#e6e2da",
+            "inverse-surface": "#31302b",
+            "surface": "#fdf9f1",
+            "jade-wash": "#E6F4F1",
+            "surface-container-low": "#f7f3eb",
+            "primary-fixed": "#ffdad6",
+            "on-tertiary-fixed": "#390c00",
+            "on-secondary-fixed": "#00201d",
+            "surface-container-high": "#ece8e0",
+            "xuan-paper": "#FAF6EE",
+            "primary-fixed-dim": "#ffb4ab",
+            "amber-ochre": "#C2410C",
+            "secondary-fixed-dim": "#80d5cb",
+            "inverse-primary": "#ffb4ab",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#f4f0e8",
+            "cinnabar-red": "#B91C1C",
+            "on-primary-container": "#ffcdc7",
+            "muted-stone": "#78716C",
+            "tertiary-container": "#ac3400",
+            "primary": "#93000b",
+            "tertiary": "#832600",
+            "outline-variant": "#e4beb9",
+            "background": "#fdf9f1",
+            "tertiary-fixed": "#ffdbd0",
+            "warm-charcoal": "#57534E",
+            "on-secondary-container": "#006f67",
+            "on-background": "#1c1c17",
+            "on-tertiary-container": "#ffcdbe",
+            "on-tertiary-fixed-variant": "#832600",
+            "error": "#ba1a1a",
+            "on-primary-fixed-variant": "#93000b",
+            "on-secondary-fixed-variant": "#00504a",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#410002",
+            "tone-4": "#7E22CE",
+            "study-card": "#FFFFFF",
+            "secondary-container": "#99efe5",
+            "parchment-tint": "#F2EAE0",
+            "on-error-container": "#93000a",
+            "secondary": "#006a63",
+            "surface-bright": "#fdf9f1",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "on-surface": "#1c1c17",
+            "on-error": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "16px",
+            "space-sm": "8px",
+            "space-lg": "24px",
+            "space-md": "16px",
+            "space-xs": "4px",
+            "space-xl": "32px",
+            "gutter": "16px"
+          },
+          "fontFamily": {
+            "hanzi-hero": ["Noto Serif SC"],
+            "headline-lg-mobile": ["Be Vietnam Pro"],
+            "headline-lg": ["Be Vietnam Pro"],
+            "label": ["Be Vietnam Pro"],
+            "card-heading": ["Be Vietnam Pro"],
+            "hanzi-hero-mobile": ["Noto Serif SC"],
+            "code-formula": ["JetBrains Mono"],
+            "hanzi-tile": ["Noto Serif SC"],
+            "section-title": ["Be Vietnam Pro"],
+            "body": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "hanzi-hero": ["88px", { "lineHeight": "96px", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "card-heading": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "hanzi-hero-mobile": ["72px", { "lineHeight": "80px", "fontWeight": "500" }],
+            "code-formula": ["13px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "hanzi-tile": ["36px", { "lineHeight": "44px", "fontWeight": "500" }],
+            "section-title": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body": ["15px", { "lineHeight": "24px", "fontWeight": "400" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-xuan-paper text-sumi-ink font-body text-body min-h-screen flex flex-col pb-20 md:pb-12">
+<header class="sticky top-0 z-50 w-full h-16 bg-xuan-paper/95 dark:bg-inverse-surface/95 backdrop-blur-sm border-b border-ink-hairline dark:border-outline-variant">
+<div class="flex justify-between items-center max-w-[1120px] mx-auto px-4 md:px-6 h-full">
+<a class="flex items-center gap-2.5 active:scale-95 transition-transform duration-150" href="#">
+<span class="w-7 h-7 rounded-lg bg-cinnabar-red text-on-primary flex items-center justify-center font-hanzi-tile text-card-heading leading-none">漢</span>
+<span class="font-section-title text-section-title text-cinnabar-red dark:text-inverse-primary">Han Tu Goc</span>
+</a>
+<nav class="hidden md:flex items-center gap-7">
+<a class="text-warm-charcoal dark:text-inverse-on-surface font-label text-label hover:text-cinnabar-red dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95" href="#">Hom nay</a>
+<a class="text-cinnabar-red dark:text-inverse-primary border-b-2 border-cinnabar-red dark:border-inverse-primary pb-1 font-label text-label hover:text-cinnabar-red dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95" href="#">The chu</a>
+<a class="text-warm-charcoal dark:text-inverse-on-surface font-label text-label hover:text-cinnabar-red dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95" href="#">Ghep chu</a>
+<a class="text-warm-charcoal dark:text-inverse-on-surface font-label text-label hover:text-cinnabar-red dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95" href="#">Phat am</a>
+<a class="text-warm-charcoal dark:text-inverse-on-surface font-label text-label hover:text-cinnabar-red dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95" href="#">Bo kien</a>
+</nav>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1120px] mx-auto px-4 md:px-6 py-6 md:py-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<section class="lg:col-span-5 bg-study-card border border-ink-hairline rounded-[16px] p-6 shadow-[0_2px_10px_rgba(28,25,23,0.04)] flex flex-col gap-5">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-label text-label text-muted-stone">Thẻ chữ · HSK 2</span>
+<h1 class="font-hanzi-hero-mobile md:font-hanzi-hero text-hanzi-hero-mobile md:text-hanzi-hero text-sumi-ink mt-1 select-all">清</h1>
+</div>
+<div class="flex flex-col items-end gap-1.5 pt-1">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed/40 border border-tone-1/25 text-tone-1 font-card-heading text-card-heading">
+              qīng
+            </span>
+<span class="font-label text-label text-tone-1">Thanh 1 · Ngang cao ˉ</span>
+</div>
+</div>
+<div class="border-t border-ink-hairline pt-4 flex flex-col gap-2">
+<p class="font-body text-body text-warm-charcoal">
+            Hán-Việt: <span class="font-card-heading text-sumi-ink">Thanh</span> (thanh khiết)
+          </p>
+<p class="font-card-heading text-card-heading text-sumi-ink">
+            Trong trẻo, tinh khiết, rõ ràng
+          </p>
+</div>
+<div class="bg-xuan-paper border border-ink-hairline rounded-xl p-4">
+<p class="font-body text-body text-warm-charcoal">
+            Chữ 清 kết hợp bộ Thủy (<span class="font-hanzi-tile text-card-heading text-jade-green">氵</span> - dòng nước) gợi nghĩa và chữ Thanh (<span class="font-hanzi-tile text-card-heading text-amber-ochre">青</span> - màu xanh trong) gợi âm. Hình ảnh dòng nước trong vắt nhìn thấu đáy tạo nên nghĩa thanh khiết, rõ ràng.
+          </p>
+</div>
+<button class="w-full min-h-[48px] bg-cinnabar-red hover:bg-cinnabar-hover text-on-primary rounded-[12px] font-card-heading text-card-heading flex items-center justify-center gap-2 transition-colors duration-150 active:scale-[0.99]" onclick="switchPillarTab('tab-write')" type="button">
+<span class="material-symbols-outlined text-[20px]">draw</span>
+<span>Tự viết kiểm tra</span>
+</button>
+</section>
+<section class="lg:col-span-7 flex flex-col gap-4">
+<div class="bg-parchment-tint border border-ink-hairline rounded-[12px] p-1.5 grid grid-cols-2 sm:grid-cols-4 gap-1" role="tablist">
+<button class="pillar-tab px-3 py-2.5 rounded-[8px] font-label text-label bg-study-card text-cinnabar-red border border-ink-hairline/70 shadow-sm transition-all duration-150" data-tab="tab-history" onclick="switchPillarTab('tab-history')" type="button">
+            1. Lịch sử
+          </button>
+<button class="pillar-tab px-3 py-2.5 rounded-[8px] font-label text-label text-warm-charcoal hover:text-sumi-ink transition-all duration-150" data-tab="tab-compose" onclick="switchPillarTab('tab-compose')" type="button">
+            2. Ghép chữ
+          </button>
+<button class="pillar-tab px-3 py-2.5 rounded-[8px] font-label text-label text-warm-charcoal hover:text-sumi-ink transition-all duration-150" data-tab="tab-sound" onclick="switchPillarTab('tab-sound')" type="button">
+            3. Phát âm
+          </button>
+<button class="pillar-tab px-3 py-2.5 rounded-[8px] font-label text-label text-warm-charcoal hover:text-sumi-ink transition-all duration-150" data-tab="tab-write" onclick="switchPillarTab('tab-write')" type="button">
+            4. Tập viết
+          </button>
+</div>
+<div class="bg-study-card border border-ink-hairline rounded-[16px] p-5 md:p-6 shadow-[0_2px_10px_rgba(28,25,23,0.04)]">
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-card-heading text-card-heading text-sumi-ink">Tiến hóa tự dạng (5 giai đoạn)</h2>
+<span class="font-label text-label text-muted-stone">Từ giáp cốt đến khải thư</span>
+</div>
+<div class="relative grid grid-cols-5 gap-2">
+<div class="hidden sm:block absolute top-7 left-8 right-8 h-[1px] bg-ink-hairline z-0"></div>
+<div class="relative z-10 flex flex-col items-center text-center gap-1.5">
+<div class="w-14 h-14 rounded-xl bg-xuan-paper border border-ink-hairline flex items-center justify-center font-hanzi-tile text-hanzi-tile text-warm-charcoal">
+                氵青
+              </div>
+<span class="font-label text-label text-sumi-ink">Giáp cốt</span>
+<span class="font-label text-label text-muted-stone">Nhà Thương</span>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center gap-1.5">
+<div class="w-14 h-14 rounded-xl bg-xuan-paper border border-ink-hairline flex items-center justify-center font-hanzi-tile text-hanzi-tile text-warm-charcoal">
+                清
+              </div>
+<span class="font-label text-label text-sumi-ink">Kim văn</span>
+<span class="font-label text-label text-muted-stone">Nhà Chu</span>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center gap-1.5">
+<div class="w-14 h-14 rounded-xl bg-xuan-paper border border-ink-hairline flex items-center justify-center font-hanzi-tile text-hanzi-tile text-warm-charcoal">
+                清
+              </div>
+<span class="font-label text-label text-sumi-ink">Tiểu triện</span>
+<span class="font-label text-label text-muted-stone">Nhà Tần</span>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center gap-1.5">
+<div class="w-14 h-14 rounded-xl bg-xuan-paper border border-ink-hairline flex items-center justify-center font-hanzi-tile text-hanzi-tile text-sumi-ink">
+                清
+              </div>
+<span class="font-label text-label text-sumi-ink">Lệ thư</span>
+<span class="font-label text-label text-muted-stone">Nhà Hán</span>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center gap-1.5">
+<div class="w-14 h-14 rounded-xl bg-primary-fixed/30 border-[1.5px] border-cinnabar-red flex items-center justify-center font-hanzi-tile text-hanzi-tile text-cinnabar-red">
+                清
+              </div>
+<span class="font-label text-label text-cinnabar-red">Khải thư</span>
+<span class="font-label text-label text-muted-stone">Hiện đại</span>
+</div>
+</div>
+</div>
+<div class="bg-study-card border border-ink-hairline rounded-[16px] p-5 md:p-6 shadow-[0_2px_10px_rgba(28,25,23,0.04)] flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<h2 class="font-card-heading text-card-heading text-sumi-ink">Cấu tạo Hình thanh (Nghĩa + Âm)</h2>
+<span class="font-code-formula text-code-formula text-muted-stone">氵 + 青 = 清</span>
+</div>
+<div class="flex flex-wrap items-center justify-center sm:justify-between gap-3">
+<div class="flex-1 min-w-[130px] rounded-[14px] border-[1.5px] border-jade-green bg-jade-wash p-3.5 flex flex-col items-center text-center gap-1">
+<span class="font-hanzi-tile text-hanzi-tile text-jade-green">氵</span>
+<span class="font-label text-label text-jade-green">Nghĩa phù · Nước</span>
+</div>
+<span class="font-section-title text-section-title text-muted-stone">+</span>
+<div class="flex-1 min-w-[130px] rounded-[14px] border-[1.5px] border-amber-ochre bg-amber-wash p-3.5 flex flex-col items-center text-center gap-1">
+<span class="font-hanzi-tile text-hanzi-tile text-amber-ochre">青</span>
+<span class="font-label text-label text-amber-ochre">Thanh phù · qīng / qíng</span>
+</div>
+<span class="font-section-title text-section-title text-muted-stone">=</span>
+<div class="flex-1 min-w-[130px] rounded-[14px] border border-ink-hairline bg-xuan-paper p-3.5 flex flex-col items-center text-center gap-1">
+<span class="font-hanzi-tile text-hanzi-tile text-sumi-ink">清</span>
+<span class="font-label text-label text-sumi-ink">qīng · Trong trẻo</span>
+</div>
+</div>
+<div class="border-t border-ink-hairline pt-4 flex flex-wrap items-center gap-2">
+<span class="font-label text-label text-warm-charcoal mr-1">Họ chữ 青:</span>
+<button class="px-3 py-1.5 rounded-full bg-xuan-paper hover:bg-amber-wash border border-ink-hairline hover:border-amber-ochre font-body text-body text-sumi-ink transition-colors duration-150" type="button">
+              晴 qíng (Trời nắng)
+            </button>
+<button class="px-3 py-1.5 rounded-full bg-xuan-paper hover:bg-amber-wash border border-ink-hairline hover:border-amber-ochre font-body text-body text-sumi-ink transition-colors duration-150" type="button">
+              情 qíng (Tình cảm)
+            </button>
+<button class="px-3 py-1.5 rounded-full bg-xuan-paper hover:bg-amber-wash border border-ink-hairline hover:border-amber-ochre font-body text-body text-sumi-ink transition-colors duration-150" type="button">
+              请 qǐng (Mời)
+            </button>
+<button class="px-3 py-1.5 rounded-full bg-xuan-paper hover:bg-amber-wash border border-ink-hairline hover:border-amber-ochre font-body text-body text-sumi-ink transition-colors duration-150" type="button">
+              精 jīng (Tinh túy)
+            </button>
+</div>
+</div>
+<div class="bg-parchment-tint border border-ink-hairline rounded-[12px] overflow-hidden">
+<button class="w-full px-4 py-3 flex items-center justify-between gap-3 text-left hover:bg-surface-container-high/50 transition-colors duration-150" onclick="toggleFootnote()" type="button">
+<span class="font-label text-label text-warm-charcoal">
+              Xem sâu hơn · Bộ Khang Hy: 水 (Thủy) · 11 nét · Nguồn Tiểu Học Đường
+            </span>
+<span class="material-symbols-outlined text-warm-charcoal transition-transform duration-200" id="footnote-chevron">expand_more</span>
+</button>
+<div class="hidden px-4 pb-4 pt-1 border-t border-ink-hairline/70 font-body text-body text-warm-charcoal" id="footnote-content">
+            Thuyết Văn Giải Tự ghi: "清，朖也。澂水之貌。从水青聲。" (Thanh là sáng rõ, dáng nước trong lặng, theo bộ Thủy, thanh Thanh).
+          </div>
+</div>
+</section>
+</div>
+</main>
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-50 h-16 bg-xuan-paper/95 backdrop-blur-sm shadow-[0_-2px_10px_rgba(28,25,23,0.06)] grid grid-cols-5 items-center px-2">
+<a class="flex flex-col items-center justify-center gap-0.5 text-warm-charcoal font-label text-label" href="#">
+<span class="material-symbols-outlined text-[20px]">today</span>
+<span>Hom nay</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 text-cinnabar-red font-label text-label" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">style</span>
+<span>The chu</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 text-warm-charcoal font-label text-label" href="#">
+<span class="material-symbols-outlined text-[20px]">extension</span>
+<span>Ghep chu</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 text-warm-charcoal font-label text-label" href="#">
+<span class="material-symbols-outlined text-[20px]">graphic_eq</span>
+<span>Phat am</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 text-warm-charcoal font-label text-label" href="#">
+<span class="material-symbols-outlined text-[20px]">widgets</span>
+<span>Bo kien</span>
+</a>
+</nav>
+<script>
+    function switchPillarTab(tabId) {
+      const tabs = document.querySelectorAll('.pillar-tab');
+      tabs.forEach(tab => {
+        if (tab.dataset.tab === tabId) {
+          tab.classList.add('bg-study-card', 'text-cinnabar-red', 'border', 'border-ink-hairline/70', 'shadow-sm');
+          tab.classList.remove('text-warm-charcoal');
+        } else {
+          tab.classList.remove('bg-study-card', 'text-cinnabar-red', 'border', 'border-ink-hairline/70', 'shadow-sm');
+          tab.classList.add('text-warm-charcoal');
+        }
+      });
+    }
+
+    function toggleFootnote() {
+      const content = document.getElementById('footnote-content');
+      const chevron = document.getElementById('footnote-chevron');
+      content.classList.toggle('hidden');
+      chevron.classList.toggle('rotate-180');
+    }
+  </script>
+</body></html>

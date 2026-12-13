@@ -1,0 +1,17 @@
+/.agents
+/.env
+/.env.*
+__pycache__/
+*.pyc
+/app/dist
+/app/node_modules
+/app/public/data/strokes
+/data
+/design
+/docs
+/reports
+/schemas
+/scripts
+/sources
+/tests
+

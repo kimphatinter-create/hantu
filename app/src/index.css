@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #FAF6EE;
+  --color-card: #FFFDF9;
+  --color-parchment: #F3EAD9;
+  --color-hairline: #DFD2BC;
+  --color-gold-line: #C8AE86;
+  --color-ink: #1C1917;
+  --color-charcoal: #524A42;
+  --color-stone-muted: #766B60;
+  --color-cinnabar: #B91C1C;
+  --color-cinnabar-deep: #991B1B;
+  --color-jade: #0F766E;
+  --color-jade-wash: #E6F4F1;
+  --color-amber-phonetic: #C2410C;
+  --color-amber-wash: #FFF1E6;
+
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-hanzi: "Noto Serif SC", "Kaiti SC", "STKaiti", "Songti SC", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    line-height: 1.55;
+    -webkit-tap-highlight-color: rgba(185, 28, 28, 0.08);
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  select:focus-visible,
+  input:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #B91C1C;
+    outline-offset: 2px;
+  }
+}
+
+.font-hanzi {
+  font-family: var(--font-hanzi);
+}
+
+.font-formula {
+  font-family: var(--font-mono);
+}
+
+/* Classical Xuan-paper card with subtle gilded hairline & soft ink shadow */
+.ancient-card {
+  background-color: rgba(255, 253, 249, 0.95);
+  border: 1px solid #DFD2BC;
+  box-shadow:
+    0 2px 12px rgba(28, 25, 23, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(4px);
+}
+
+.ancient-card-soft {
+  background-color: rgba(246, 239, 226, 0.88);
+  border: 1px solid #DFD2BC;
+  backdrop-filter: blur(3px);
+}
+
+/* Classical red cinnabar seal chop */
+.ancient-seal {
+  background: linear-gradient(145deg, #C22323 0%, #9E1919 100%);
+  box-shadow:
+    0 2px 6px rgba(153, 27, 27, 0.25),
+    inset 0 0 0 1.5px rgba(250, 246, 238, 0.35);
+}
+
+/* Classical cinnabar author/brand chop stamp (VTK) */
+.vtk-brand-stamp {
+  border: 1.5px solid #B91C1C;
+  background: linear-gradient(145deg, rgba(254, 242, 242, 0.92) 0%, rgba(254, 226, 226, 0.72) 100%);
+  color: #B91C1C;
+  box-shadow:
+    0 1px 3px rgba(153, 27, 27, 0.14),
+    inset 0 0 0 1.5px rgba(185, 28, 28, 0.22);
+  transform: rotate(-2deg);
+}
+
+/* Điền (田) calligraphy practice grid */
+.hanzi-grid-bg {
+  background-color: #FFFDF9;
+  background-image:
+    linear-gradient(to right, transparent calc(50% - 0.5px), #DECDB4 calc(50% - 0.5px), #DECDB4 calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(to bottom, transparent calc(50% - 0.5px), #DECDB4 calc(50% - 0.5px), #DECDB4 calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(45deg, transparent calc(50% - 0.5px), #EFE5D5 calc(50% - 0.5px), #EFE5D5 calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(-45deg, transparent calc(50% - 0.5px), #EFE5D5 calc(50% - 0.5px), #EFE5D5 calc(50% + 0.5px), transparent calc(50% + 0.5px));
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

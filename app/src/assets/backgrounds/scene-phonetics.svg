@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgPhonetics" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7E7D5"/>
+      <stop offset="52%" stop-color="#FAF2E6"/>
+      <stop offset="100%" stop-color="#ECD9C2"/>
+    </linearGradient>
+    <radialGradient id="lotusGlow" cx="78%" cy="24%" r="44%">
+      <stop offset="0%" stop-color="#B91C1C" stop-opacity="0.22"/>
+      <stop offset="52%" stop-color="#D97706" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FAF2E6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="indigoMist" cx="16%" cy="76%" r="36%">
+      <stop offset="0%" stop-color="#7E22CE" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FAF2E6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bgPhonetics)"/>
+  <rect width="1440" height="900" fill="url(#lotusGlow)"/>
+  <rect width="1440" height="900" fill="url(#indigoMist)"/>
+
+  <!-- Flowing Guqin Silk Strings & Rippling Pitch Waves -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-40 500 C240 415, 480 600, 760 495 C1020 398, 1220 540, 1480 455" stroke="#B91C1C" stroke-opacity="0.24" stroke-width="2.4"/>
+    <path d="M-40 542 C260 470, 500 630, 780 536 C1040 448, 1240 572, 1480 496" stroke="#9A6B2F" stroke-opacity="0.28" stroke-width="2"/>
+    <path d="M-40 584 C280 524, 520 660, 800 576 C1060 498, 1260 605, 1480 538" stroke="#0F766E" stroke-opacity="0.22" stroke-width="1.8"/>
+    <path d="M-40 626 C300 576, 540 692, 820 616 C1080 548, 1280 638, 1480 580" stroke="#7E22CE" stroke-opacity="0.18" stroke-width="1.6"/>
+  </g>
+
+  <!-- Concentric Acoustic Sound Ripples -->
+  <g fill="none" stroke="#9A6B2F" stroke-opacity="0.28">
+    <circle cx="1175" cy="226" r="68" stroke-width="1.8"/>
+    <circle cx="1175" cy="226" r="118" stroke-width="1.4" stroke-dasharray="6 8"/>
+    <circle cx="1175" cy="226" r="176" stroke-width="1.1"/>
+    <circle cx="215" cy="728" r="82" stroke-width="1.6"/>
+    <circle cx="215" cy="728" r="142" stroke-width="1.2" stroke-dasharray="5 9"/>
+  </g>
+
+  <!-- Drifting Plum Blossom Petals -->
+  <g fill="#B91C1C" fill-opacity="0.3">
+    <ellipse cx="1095" cy="176" rx="8" ry="4.5" transform="rotate(-24 1095 176)"/>
+    <ellipse cx="1230" cy="296" rx="7" ry="4" transform="rotate(32 1230 296)"/>
+    <ellipse cx="275" cy="186" rx="7.5" ry="4" transform="rotate(-15 275 186)"/>
+    <ellipse cx="178" cy="645" rx="8" ry="4.5" transform="rotate(22 178 645)"/>
+    <ellipse cx="1316" cy="635" rx="7" ry="4" transform="rotate(-35 1316 635)"/>
+    <ellipse cx="112" cy="312" rx="6.5" ry="3.8" transform="rotate(18 112 312)"/>
+  </g>
+</svg>

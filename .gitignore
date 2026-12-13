@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local raw / cached crawl data (Rule 04: Local Only, do not commit heavy raw dumps)
+data/raw/
+data/normalized/
+
+# Node / Web app builds & Vercel / Stitch temp caches
+app/node_modules/
+app/dist/
+app/public/data/strokes/
+reports/
+.vercel/
+.stitch/
+.env
+.env.*

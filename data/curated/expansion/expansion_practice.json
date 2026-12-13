@@ -1,0 +1,921 @@
+{
+  "schema_version": "1.0.0",
+  "formulas": [
+    {
+      "id": "formula_connect_clauses",
+      "order": 13,
+      "wave": 3,
+      "category": "advanced",
+      "badge_vi": "Mẫu 13 · Nối hai vế câu",
+      "title_vi": "Nối hai vế câu (因为…所以, 虽然…但是, 如果…就, 先…再)",
+      "pattern_vi": "[Liên từ 1 + Vế 1]，[Liên từ 2 + Vế 2]",
+      "summary_vi": "Bốn cặp từ nối phổ biến giúp ghép câu nguyên nhân–kết quả, nhượng bộ, điều kiện và trình tự hành động trước sau một cách mạch lạc.",
+      "when_to_use_vi": [
+        "Giải thích lý do (因为…所以…), nêu ý trái ngược khéo léo (虽然…但是…).",
+        "Đặt giả thiết điều kiện (如果…就…) hoặc kể hai việc nối tiếp nhau (先…再…)."
+      ],
+      "guide_steps_vi": [
+        "Bước 1: Chọn cặp liên từ phù hợp với quan hệ giữa hai vế ở ô 1.",
+        "Bước 2: Ghép hành động tiếp theo ở ô 2; không trộn lẫn cặp (chẳng hạn 虽然 phải đi với 但是, không đi với 所以)."
+      ],
+      "vietnamese_order": [
+        0,
+        1
+      ],
+      "compare_table": [
+        {
+          "term_zh": "因为… 所以…",
+          "pinyin": "yīnwèi... suǒyǐ...",
+          "meaning_vi": "vì... nên...",
+          "usage_vi": "Nối nguyên nhân và kết quả; khớp trật tự với tiếng Việt.",
+          "example_zh": "因为今天有空，所以我去公园。",
+          "example_vi": "Vì hôm nay rảnh nên tôi đi công viên."
+        },
+        {
+          "term_zh": "虽然… 但是…",
+          "pinyin": "suīrán... dànshì...",
+          "meaning_vi": "tuy... nhưng...",
+          "usage_vi": "Nhượng bộ ý A trước rồi đưa thực tế B ở vế sau.",
+          "example_zh": "虽然有点儿远，但是我还是想去。",
+          "example_vi": "Tuy hơi xa nhưng tôi vẫn muốn đi."
+        },
+        {
+          "term_zh": "如果… 就…",
+          "pinyin": "rúguǒ... jiù...",
+          "meaning_vi": "nếu... thì...",
+          "usage_vi": "Đặt chữ 就 ngay sau chủ ngữ của vế kết quả.",
+          "example_zh": "如果明天天气好，我就去散步。",
+          "example_vi": "Nếu mai trời đẹp thì tôi đi dạo."
+        },
+        {
+          "term_zh": "先… 再…",
+          "pinyin": "xiān... zài...",
+          "meaning_vi": "trước... rồi...",
+          "usage_vi": "Làm việc 1 trước rồi mới sang việc 2; đặt 先 và 再 trước động từ.",
+          "example_zh": "我先忙完工作，再去超市。",
+          "example_vi": "Tôi xong việc trước rồi đi siêu thị."
+        }
+      ],
+      "transform_examples": {
+        "affirmative_zh": "因为今天有空，所以我去公园散步。",
+        "affirmative_py": "Yīnwèi jīntiān yǒukòng, suǒyǐ wǒ qù gōngyuán sànbù.",
+        "affirmative_vi": "Vì hôm nay rảnh nên tôi ra công viên đi dạo.",
+        "negative_zh": "因为今天很忙，所以我没去公园。",
+        "negative_py": "Yīnwèi jīntiān hěn máng, suǒyǐ wǒ méi qù gōngyuán.",
+        "negative_vi": "Vì hôm nay rất bận nên tôi đã không ra công viên.",
+        "question_zh": "如果明天有空，你去不去公园？",
+        "question_py": "Rúguǒ míngtiān yǒukòng, nǐ qù bu qù gōngyuán?",
+        "question_vi": "Nếu ngày mai rảnh, bạn có đi công viên không?"
+      },
+      "trap_wrong_zh": "虽然有点儿远，所以我还是想去。 ❌",
+      "trap_wrong_why_vi": "Không ghép 虽然 (tuy) với 所以 (nên). 虽然 bắt buộc đi cặp với 但是 hoặc 可是.",
+      "trap_right_zh": "因为今天下雨，所以我坐地铁去上班。 ✅",
+      "trap_right_vi": "Vì hôm nay trời mưa nên tôi đi tàu điện đi làm.",
+      "slots": [
+        {
+          "id": "pair_type",
+          "label_vi": "1. Cặp từ nối + Vế 1",
+          "color": "red",
+          "options": [
+            {
+              "zh": "因为今天有空，所以我",
+              "pinyin": "Yīnwèi jīntiān yǒukòng, suǒyǐ wǒ",
+              "gloss_vi": "Vì hôm nay rảnh, nên tôi",
+              "han_viet": "nhân vi... sở dĩ",
+              "usage_note_vi": "Nối nguyên nhân (rảnh) với kết quả hợp lý phía sau."
+            },
+            {
+              "zh": "虽然有点儿远，但是我还是想",
+              "pinyin": "Suīrán yǒudiǎnr yuǎn, dànshì wǒ háishi xiǎng",
+              "gloss_vi": "Tuy hơi xa, nhưng tôi vẫn muốn",
+              "han_viet": "tuy nhiên... đãn thị",
+              "usage_note_vi": "Thêm 还是 (vẫn) sau 但是 giúp câu tự nhiên khi bày tỏ quyết tâm."
+            },
+            {
+              "zh": "如果明天天气好，我就",
+              "pinyin": "Rúguǒ míngtiān tiānqì hǎo, wǒ jiù",
+              "gloss_vi": "Nếu mai trời đẹp, tôi liền",
+              "han_viet": "như quả... tựu",
+              "usage_note_vi": "Trong câu điều kiện 如果...就..., chú ý đặt 就 sau chủ ngữ 我."
+            },
+            {
+              "zh": "我先忙完工作，再",
+              "pinyin": "Wǒ xiān mángwán gōngzuò, zài",
+              "gloss_vi": "Tôi làm xong việc trước, rồi",
+              "han_viet": "tiên... tái",
+              "usage_note_vi": "Dùng 再 (chứ không dùng 又) khi nói việc sẽ làm kế tiếp trong dự tính."
+            }
+          ]
+        },
+        {
+          "id": "clause_2",
+          "label_vi": "2. Vế 2 kết câu",
+          "color": "teal",
+          "options": [
+            {
+              "zh": "去市中心逛逛。",
+              "pinyin": "qù shìzhōngxīn guàngguang.",
+              "gloss_vi": "ra trung tâm dạo chơi.",
+              "han_viet": "thị trung tâm"
+            },
+            {
+              "zh": "去那家饭馆吃牛肉面。",
+              "pinyin": "qù nà jiā fànguǎn chī niúròumiàn.",
+              "gloss_vi": "tới quán kia ăn mì bò.",
+              "han_viet": "phạn quán ngưu nhục miến"
+            },
+            {
+              "zh": "去超市买点儿水果。",
+              "pinyin": "qù chāoshì mǎi diǎnr shuǐguǒ.",
+              "gloss_vi": "đi siêu thị mua ít trái cây.",
+              "han_viet": "siêu thị thủy quả"
+            },
+            {
+              "zh": "去公园散散步。",
+              "pinyin": "qù gōngyuán sànsanbù.",
+              "gloss_vi": "ra công viên đi dạo.",
+              "han_viet": "công viên tản bộ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula_budan_erqie",
+      "order": 14,
+      "wave": 3,
+      "category": "advanced",
+      "badge_vi": "Mẫu 14 · Câu tăng tiến",
+      "title_vi": "Không những… mà còn… (不但… 而且…)",
+      "pattern_vi": "[Chủ ngữ] + 不但 [Đặc điểm 1]，而且 [Đặc điểm 2]",
+      "summary_vi": "Khi cả hai vế nói về cùng một người hoặc một đối tượng, đặt chủ ngữ đứng trước 不但 rồi nối hai ý tăng dần mức độ với 而且.",
+      "when_to_use_vi": [
+        "Khen ngợi ưu điểm đồng nghiệp, giới thiệu sản phẩm hoặc trình bày lý do thuyết phục.",
+        "Nhấn mạnh ý thứ hai cao hơn, đáng chú ý hơn ý thứ nhất."
+      ],
+      "guide_steps_vi": [
+        "Bước 1: Đặt người hoặc đối tượng làm chủ ngữ chung ở ô 1.",
+        "Bước 2: Chọn ưu điểm thứ nhất đi sau 不但 ở ô 2.",
+        "Bước 3: Chọn ưu điểm bổ sung mạnh hơn đi sau 而且 ở ô 3."
+      ],
+      "vietnamese_order": [
+        0,
+        1,
+        2
+      ],
+      "compare_table": [
+        {
+          "term_zh": "Chủ ngữ + 不但… 而且…",
+          "pinyin": "S + búdàn... érqiě...",
+          "meaning_vi": "...không những... mà còn...",
+          "usage_vi": "Áp dụng khi hai vế cùng một chủ ngữ; 不 nhưng ở đây biến điệu thành búdàn.",
+          "example_zh": "他不但会说中文，而且写得很快。",
+          "example_vi": "Anh ấy không những biết nói tiếng Trung mà còn viết rất nhanh."
+        },
+        {
+          "term_zh": "不但 + S1…，而且 + S2…",
+          "pinyin": "búdàn S1..., érqiě S2...",
+          "meaning_vi": "không những S1... mà S2 cũng...",
+          "usage_vi": "Chỉ đặt 不但 lên trước chủ ngữ 1 khi hai vế có hai chủ ngữ khác nhau.",
+          "example_zh": "不但我喜欢，而且朋友也很喜欢。",
+          "example_vi": "Không những tôi thích mà bạn tôi cũng rất thích."
+        }
+      ],
+      "transform_examples": {
+        "affirmative_zh": "这位经理不但经验丰富，而且很守时间。",
+        "affirmative_py": "Zhè wèi jīnglǐ búdàn jīngyàn fēngfù, érqiě hěn shǒu shíjiān.",
+        "affirmative_vi": "Vị quản lý này không những giàu kinh nghiệm mà còn rất đúng giờ.",
+        "negative_zh": "他不但没迟到，而且提前十分钟到了。",
+        "negative_py": "Tā búdàn méi chídào, érqiě tíqián shí fēnzhōng dào le.",
+        "negative_vi": "Anh ấy không những không đến muộn mà còn đến sớm mười phút.",
+        "question_zh": "你觉得这位同事工作认真吗？",
+        "question_py": "Nǐ juéde zhè wèi tóngshì gōngzuò rènzhēn ma?",
+        "question_vi": "Bạn thấy người đồng nghiệp này làm việc nghiêm túc không?"
+      },
+      "trap_wrong_zh": "不但他会说中文，而且会写汉字。 ❌",
+      "trap_wrong_why_vi": "Khi hai vế cùng một chủ ngữ (他), phải đặt chủ ngữ trước 不但: 他不但会说中文，而且会写汉字。",
+      "trap_right_zh": "他不但会说中文，而且写得很快。 ✅",
+      "trap_right_vi": "Anh ấy không những biết nói tiếng Trung mà còn viết rất nhanh.",
+      "slots": [
+        {
+          "id": "subject",
+          "label_vi": "1. Người được nói tới",
+          "color": "red",
+          "options": [
+            {
+              "zh": "我们的同事",
+              "pinyin": "Wǒmen de tóngshì",
+              "gloss_vi": "Đồng nghiệp của chúng tôi",
+              "han_viet": "Ngã môn đích đồng sự"
+            },
+            {
+              "zh": "这位经理",
+              "pinyin": "Zhè wèi jīnglǐ",
+              "gloss_vi": "Vị quản lý này",
+              "han_viet": "Giá vị kinh lý"
+            },
+            {
+              "zh": "新来的同事",
+              "pinyin": "Xīn lái de tóngshì",
+              "gloss_vi": "Đồng nghiệp mới đến",
+              "han_viet": "Tân lai đích đồng sự"
+            },
+            {
+              "zh": "我的搭档",
+              "pinyin": "Wǒ de dādàng",
+              "gloss_vi": "Bạn phối hợp của tôi",
+              "han_viet": "Ngã đích đáp đương"
+            }
+          ]
+        },
+        {
+          "id": "first_point",
+          "label_vi": "2. Không những (不但…)",
+          "color": "teal",
+          "options": [
+            {
+              "zh": "不但工作认真，",
+              "pinyin": "búdàn gōngzuò rènzhēn,",
+              "gloss_vi": "không những làm việc nghiêm túc,",
+              "han_viet": "bất đãn công tác nhận chân",
+              "usage_note_vi": "Chữ 不 đọc đổi sang thanh 2 (búdàn) trước thanh 4 (dàn)."
+            },
+            {
+              "zh": "不但经验丰富，",
+              "pinyin": "búdàn jīngyàn fēngfù,",
+              "gloss_vi": "không những kinh nghiệm phong phú,",
+              "han_viet": "bất đãn kinh nghiệm phong phú"
+            },
+            {
+              "zh": "不但中文流利，",
+              "pinyin": "búdàn Zhōngwén liúlì,",
+              "gloss_vi": "không những tiếng Trung trôi chảy,",
+              "han_viet": "bất đãn Trung văn lưu lợi"
+            },
+            {
+              "zh": "不但性格温和，",
+              "pinyin": "búdàn xìnggé wēnhé,",
+              "gloss_vi": "không những tính tình ôn hòa,",
+              "han_viet": "bất đãn tính cách ôn hòa"
+            }
+          ]
+        },
+        {
+          "id": "second_point",
+          "label_vi": "3. Mà còn (而且…)",
+          "color": "ink",
+          "options": [
+            {
+              "zh": "而且乐于助人。",
+              "pinyin": "érqiě lèyú zhùrén.",
+              "gloss_vi": "mà còn sẵn lòng giúp người khác.",
+              "han_viet": "nhi thả lạc vu trợ nhân"
+            },
+            {
+              "zh": "而且办事效率很高。",
+              "pinyin": "érqiě bànshì xiàolǜ hěn gāo.",
+              "gloss_vi": "mà còn làm việc rất hiệu quả.",
+              "han_viet": "nhi thả biện sự hiệu suất ngận cao"
+            },
+            {
+              "zh": "而且讲解非常清楚。",
+              "pinyin": "érqiě jiǎngjiě fēicháng qīngchu.",
+              "gloss_vi": "mà còn giải thích rất rõ ràng.",
+              "han_viet": "nhi thả giảng giải phi thường thanh sở"
+            },
+            {
+              "zh": "而且很守时间。",
+              "pinyin": "érqiě hěn shǒu shíjiān.",
+              "gloss_vi": "mà còn rất đúng giờ.",
+              "han_viet": "nhi thả ngận thủ thời gian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula_yue_yue",
+      "order": 15,
+      "wave": 4,
+      "category": "advanced",
+      "badge_vi": "Mẫu 15 · Xu hướng tăng dần",
+      "title_vi": "Càng… càng… (越来越 và 越A越B)",
+      "pattern_vi": "[Chủ ngữ] + 越 [Hành động] + 越 [Kết quả]",
+      "summary_vi": "Dùng 越 A 越 B để nói mức độ của B thay đổi tăng dần theo hành động A (ví dụ càng học càng dễ nhớ), và tuyệt đối không đặt 很 sau 越.",
+      "when_to_use_vi": [
+        "Kể về sự tiến bộ khi học tập, luyện tập hoặc thói quen lặp lại nhiều lần.",
+        "Dùng dạng ngắn 越来越 + Tính từ khi chỉ cần nói 'ngày càng...' (như 越来越好)."
+      ],
+      "guide_steps_vi": [
+        "Bước 1: Chọn chủ đề ở ô 1 (tiếng Trung, chữ Hán, tiếng phổ thông).",
+        "Bước 2: Chọn hành động lặp lại sau chữ 越 thứ nhất ở ô 2.",
+        "Bước 3: Chọn cảm nhận hoặc kết quả tăng dần sau chữ 越 thứ hai ở ô 3."
+      ],
+      "vietnamese_order": [
+        0,
+        1,
+        2
+      ],
+      "compare_table": [
+        {
+          "term_zh": "越来越 + Adj",
+          "pinyin": "yuèláiyuè + Adj",
+          "meaning_vi": "ngày càng ...",
+          "usage_vi": "Diễn tả sự biến đổi theo thời gian; không thêm 很 vào trước tính từ.",
+          "example_zh": "汉字越来越有意思。",
+          "example_vi": "Chữ Hán ngày càng thú vị."
+        },
+        {
+          "term_zh": "越 A 越 B",
+          "pinyin": "yuè A yuè B",
+          "meaning_vi": "càng A càng B",
+          "usage_vi": "B thay đổi tỷ lệ thuận theo hành động A phía trước.",
+          "example_zh": "中文越学越有意思。",
+          "example_vi": "Tiếng Trung càng học càng thú vị."
+        }
+      ],
+      "transform_examples": {
+        "affirmative_zh": "汉字越学越容易记住。",
+        "affirmative_py": "Hànzì yuè xué yuè róngyì jìzhù.",
+        "affirmative_vi": "Chữ Hán càng học càng dễ nhớ.",
+        "negative_zh": "学汉字不难，越学越顺手。",
+        "negative_py": "Xué Hànzì bù nán, yuè xué yuè shùnshǒu.",
+        "negative_vi": "Học chữ Hán không khó, càng học càng quen tay.",
+        "question_zh": "你觉得中文是不是越学越有趣？",
+        "question_py": "Nǐ juéde Zhōngwén shì bu shì yuè xué yuè yǒuqù?",
+        "question_vi": "Bạn có thấy tiếng Trung càng học càng thú vị không?"
+      },
+      "trap_wrong_zh": "中文越学越很有意思。 ❌",
+      "trap_wrong_why_vi": "Không thêm 很 hoặc 非常 sau 越, vì tự chữ 越 đã biểu thị mức độ tăng dần rồi.",
+      "trap_right_zh": "汉字越学越有意思。 ✅",
+      "trap_right_vi": "Chữ Hán càng học càng thấy thú vị.",
+      "slots": [
+        {
+          "id": "topic",
+          "label_vi": "1. Chủ đề",
+          "color": "red",
+          "options": [
+            {
+              "zh": "中文",
+              "pinyin": "Zhōngwén",
+              "gloss_vi": "Tiếng Trung",
+              "han_viet": "Trung văn"
+            },
+            {
+              "zh": "汉字",
+              "pinyin": "Hànzì",
+              "gloss_vi": "Chữ Hán",
+              "han_viet": "Hán tự"
+            },
+            {
+              "zh": "普通话",
+              "pinyin": "Pǔtōnghuà",
+              "gloss_vi": "Tiếng Phổ thông",
+              "han_viet": "Phổ thông thoại"
+            },
+            {
+              "zh": "汉语",
+              "pinyin": "Hànyǔ",
+              "gloss_vi": "Hán ngữ",
+              "han_viet": "Hán ngữ"
+            }
+          ]
+        },
+        {
+          "id": "cond",
+          "label_vi": "2. Càng làm (越…)",
+          "color": "amber",
+          "options": [
+            {
+              "zh": "越学",
+              "pinyin": "yuè xué",
+              "gloss_vi": "càng học",
+              "han_viet": "việt học",
+              "usage_note_vi": "Động từ đứng ngay sau chữ 越 thứ nhất để nêu điều kiện lặp lại."
+            },
+            {
+              "zh": "越练",
+              "pinyin": "yuè liàn",
+              "gloss_vi": "càng luyện tập",
+              "han_viet": "việt luyện"
+            },
+            {
+              "zh": "越用",
+              "pinyin": "yuè yòng",
+              "gloss_vi": "càng sử dụng",
+              "han_viet": "việt dụng"
+            }
+          ]
+        },
+        {
+          "id": "result",
+          "label_vi": "3. Càng thấy (越…)",
+          "color": "teal",
+          "options": [
+            {
+              "zh": "越有意思。",
+              "pinyin": "yuè yǒuyìsi.",
+              "gloss_vi": "càng thấy thú vị.",
+              "han_viet": "việt hữu ý tư"
+            },
+            {
+              "zh": "越容易记住。",
+              "pinyin": "yuè róngyì jìzhù.",
+              "gloss_vi": "càng dễ nhớ lâu.",
+              "han_viet": "việt dung dị ký trụ"
+            },
+            {
+              "zh": "越自然流畅。",
+              "pinyin": "yuè zìrán liúchàng.",
+              "gloss_vi": "càng tự nhiên trôi chảy.",
+              "han_viet": "việt tự nhiên lưu sướng"
+            },
+            {
+              "zh": "越有兴趣。",
+              "pinyin": "yuè yǒu xìngqù.",
+              "gloss_vi": "càng có hứng thú.",
+              "han_viet": "việt hữu hứng thú"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula_ba_and_bei",
+      "order": 16,
+      "wave": 4,
+      "category": "advanced",
+      "badge_vi": "Mẫu 16 · Xử lý 把 và Bị động 被",
+      "title_vi": "Câu nhấn mạnh xử lý (把) và câu bị động (被)",
+      "pattern_vi": "[Thời gian] + [Ai] + 把 [Vật] + [Động từ + Kết quả]  /  [Vật] + 被 + [Kết quả]",
+      "summary_vi": "Dùng 把 khi muốn nhấn mạnh ai đó đã xử lý xong món đồ/việc gì cụ thể; dùng 被 khi muốn nói vật hoặc sự việc chịu tác động (như đổi lịch, hoàn hàng, thông qua). Động từ phía sau luôn đi kèm kết quả rõ ràng.",
+      "when_to_use_vi": [
+        "Nhờ gửi file, chuyển đồ, đặt vật vào đâu đó → dùng 把 (把报告发给经理了).",
+        "Báo sự cố hoặc kết quả tác động từ bên ngoài (chuyến bay bị hoãn, đơn bị hoàn, phương án được duyệt) → dùng 被."
+      ],
+      "guide_steps_vi": [
+        "Bước 1: Đặt mốc thời gian lên trước ở ô 1 (sáng nay, chiều qua, vừa nãy, hôm kia).",
+        "Bước 2: Chọn mẫu 把 (chủ động xử lý vật) hoặc 被 (bị/được tác động) ở ô 2; để ý kết quả (发给经理了, 退回仓库了) luôn nằm sau động từ.",
+        "Bước 3: Thời gian luôn đặt trước 把 và 被, không đẩy ra cuối câu."
+      ],
+      "vietnamese_order": [
+        0,
+        1
+      ],
+      "compare_table": [
+        {
+          "term_zh": "S + 把 + Tân ngữ + V + Kết quả",
+          "pinyin": "S + bǎ + O + V + R",
+          "meaning_vi": "đem / lấy ... làm gì (xử lý xong)",
+          "usage_vi": "Đưa tân ngữ xác định lên trước động từ bằng 把; sau động từ phải có kết quả hoặc nơi đến (发给, 放到, 买好).",
+          "example_zh": "我把报告发给经理了。",
+          "example_vi": "Tôi đã gửi báo cáo cho giám đốc rồi."
+        },
+        {
+          "term_zh": "Chủ thể + 被 + (Tác nhân) + V + Kết quả",
+          "pinyin": "S + bèi + (A) + V + R",
+          "meaning_vi": "bị / được ... làm sao",
+          "usage_vi": "Không bắt buộc nêu người làm tác động nếu rõ ngữ cảnh; thời gian hoặc từ phủ định đặt trước 被.",
+          "example_zh": "航班被推迟了两小时。",
+          "example_vi": "Chuyến bay bị lùi lại hai tiếng."
+        }
+      ],
+      "transform_examples": {
+        "affirmative_zh": "我把报告发给经理了。",
+        "affirmative_py": "Wǒ bǎ bàogào fā gěi jīnglǐ le.",
+        "affirmative_vi": "Tôi đã gửi báo cáo cho giám đốc rồi.",
+        "negative_zh": "我还没把报告发给经理。",
+        "negative_py": "Wǒ hái méi bǎ bàogào fā gěi jīnglǐ.",
+        "negative_vi": "Tôi vẫn chưa gửi báo cáo cho giám đốc.",
+        "question_zh": "你把报告发给经理了吗？",
+        "question_py": "Nǐ bǎ bàogào fā gěi jīnglǐ le ma?",
+        "question_vi": "Bạn đã gửi báo cáo cho giám đốc chưa?"
+      },
+      "trap_wrong_zh": "我的航班被取消昨天 / 我把报告看。 ❌",
+      "trap_wrong_why_vi": "Thời gian (昨天) phải đứng trước 被; và sau động từ trong câu 把 hoặc 被 cần có kết quả (取消了, 看完了), không dùng động từ đứng trơ một mình.",
+      "trap_right_zh": "昨天下午，航班被推迟了两小时。 ✅",
+      "trap_right_vi": "Chiều hôm qua, chuyến bay bị lùi lại hai tiếng.",
+      "slots": [
+        {
+          "id": "when",
+          "label_vi": "1. Thời điểm (đặt trước 把 / 被)",
+          "color": "amber",
+          "options": [
+            {
+              "zh": "今天早上，",
+              "pinyin": "Jīntiān zǎoshang,",
+              "gloss_vi": "Sáng hôm nay,",
+              "han_viet": "kim thiên tảo thượng"
+            },
+            {
+              "zh": "昨天下午，",
+              "pinyin": "Zuótiān xiàwǔ,",
+              "gloss_vi": "Chiều hôm qua,",
+              "han_viet": "tạc thiên hạ ngọ"
+            },
+            {
+              "zh": "刚才，",
+              "pinyin": "Gāngcái,",
+              "gloss_vi": "Vừa nãy,",
+              "han_viet": "cương tài"
+            },
+            {
+              "zh": "前天，",
+              "pinyin": "Qiántiān,",
+              "gloss_vi": "Hôm kia,",
+              "han_viet": "tiền thiên"
+            }
+          ]
+        },
+        {
+          "id": "ba_or_bei_clause",
+          "label_vi": "2. Xử lý (把) hoặc Bị/Được (被)",
+          "color": "teal",
+          "options": [
+            {
+              "zh": "我把报告发给经理了。",
+              "pinyin": "wǒ bǎ bàogào fā gěi jīnglǐ le.",
+              "gloss_vi": "tôi đã gửi báo cáo cho giám đốc rồi.",
+              "han_viet": "ngã bả báo cáo phát cấp kinh lý liễu",
+              "usage_note_vi": "Câu chữ 把: đưa 报告 (báo cáo) lên trước 发给经理了 để nhấn mạnh đã gửi xong tới tay giám đốc."
+            },
+            {
+              "zh": "他把地址发到群里了。",
+              "pinyin": "tā bǎ dìzhǐ fā dào qún lǐ le.",
+              "gloss_vi": "anh ấy đã gửi địa chỉ vào nhóm rồi.",
+              "han_viet": "tha bả địa chỉ phát đáo quần lý liễu",
+              "usage_note_vi": "Động từ 发 đi cùng 到群里 (vào trong nhóm) nêu rõ nơi đến sau hành động."
+            },
+            {
+              "zh": "快递被退回仓库了。",
+              "pinyin": "kuàidì bèi tuìhuí cāngkù le.",
+              "gloss_vi": "bưu kiện bị hoàn về kho rồi.",
+              "han_viet": "khoái đệ bị thoái hồi thương khố liễu",
+              "usage_note_vi": "Câu chữ 被 với việc không mong muốn: bưu kiện bị trả ngược về kho."
+            },
+            {
+              "zh": "航班被推迟了两小时。",
+              "pinyin": "hángbān bèi tuīchí le liǎng xiǎoshí.",
+              "gloss_vi": "chuyến bay bị lùi lại hai tiếng.",
+              "han_viet": "hàng ban bị thôi trì liễu lưỡng tiểu thời",
+              "usage_note_vi": "Chữ 被 giúp nói việc chuyến bay bị hoãn mà không cần nhắc cụ thể ai ra thông báo."
+            },
+            {
+              "zh": "方案被团队采纳了。",
+              "pinyin": "fāng'àn bèi tuánduì cǎinà le.",
+              "gloss_vi": "phương án được cả nhóm thông qua rồi.",
+              "han_viet": "phương án bị đoàn đội thải nạp liễu",
+              "usage_note_vi": "Chữ 被 cũng dùng cho việc tích cực khi dịch sang tiếng Việt là 'được' (được nhóm chấp thuận)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scramble_drills": [
+    {
+      "id": "drill_17_bank_card",
+      "wave": 3,
+      "category_vi": "Chặng 3 · Thủ tục ngân hàng",
+      "prompt_vi": "Tôi muốn mở một thẻ ngân hàng, cần những giấy tờ gì?",
+      "target_zh": "我想办一张银行卡，需要什么证件？",
+      "pinyin": "Wǒ xiǎng bàn yì zhāng yínhángkǎ, xūyào shénme zhèngjiàn?",
+      "tokens": [
+        "我想办",
+        "一张银行卡，",
+        "需要",
+        "什么证件？"
+      ],
+      "shuffled": [
+        "需要",
+        "一张银行卡，",
+        "什么证件？",
+        "我想办"
+      ],
+      "why_vi": "Lượng từ cho thẻ ngân hàng là 一张 (tờ/tấm), động từ làm thủ tục là 办 (biện), giấy tờ tùy thân là 证件."
+    },
+    {
+      "id": "drill_18_rent_contract",
+      "wave": 3,
+      "category_vi": "Chặng 3 · Hợp đồng thuê nhà",
+      "prompt_vi": "Trước khi ký hợp đồng hãy xem kỹ điều khoản tiền đặt cọc.",
+      "target_zh": "签合同以前，请仔细看押金条款。",
+      "pinyin": "Qiān hétong yǐqián, qǐng zǐxì kàn yājīn tiáokuǎn.",
+      "tokens": [
+        "签合同",
+        "以前，",
+        "请仔细看",
+        "押金条款。"
+      ],
+      "shuffled": [
+        "请仔细看",
+        "以前，",
+        "押金条款。",
+        "签合同"
+      ],
+      "why_vi": "Mốc thời gian 以前 (trước khi) luôn đứng SAU hành động (签合同以前 = trước khi ký hợp đồng — ngược tiếng Việt!)."
+    },
+    {
+      "id": "drill_19_budan_order",
+      "wave": 3,
+      "category_vi": "Chặng 3 · Vị trí chủ ngữ với 不但…而且…",
+      "prompt_vi": "Anh ấy không những có kinh nghiệm phong phú mà còn rất có trách nhiệm.",
+      "target_zh": "他不但经验丰富，而且很有责任心。",
+      "pinyin": "Tā búdàn jīngyàn fēngfù, érqiě hěn yǒu zérènxīn.",
+      "tokens": [
+        "他",
+        "不但经验丰富，",
+        "而且",
+        "很有责任心。"
+      ],
+      "shuffled": [
+        "不但经验丰富，",
+        "很有责任心。",
+        "他",
+        "而且"
+      ],
+      "why_vi": "Cùng một chủ ngữ 他 → đặt 他 TRƯỚC 不但 để nối 2 ưu điểm mượt mà."
+    },
+    {
+      "id": "drill_20_return_parcel",
+      "wave": 3,
+      "category_vi": "Chặng 3 · Đổi trả hàng online",
+      "prompt_vi": "Kích cỡ bộ đồ này không vừa, tôi có thể xin hoàn tiền không?",
+      "target_zh": "这件衣服尺码不合适，可以申请退款吗？",
+      "pinyin": "Zhè jiàn yīfu chǐmǎ bù héshì, kěyǐ shēnqǐng tuìkuǎn ma?",
+      "tokens": [
+        "这件衣服",
+        "尺码不合适，",
+        "可以申请",
+        "退款吗？"
+      ],
+      "shuffled": [
+        "可以申请",
+        "尺码不合适，",
+        "退款吗？",
+        "这件衣服"
+      ],
+      "why_vi": "Cụm sống còn khi mua Taobao/JD: 尺码不合适 (không vừa cỡ) + 申请退款 (yêu cầu hoàn tiền)."
+    },
+    {
+      "id": "drill_21_yue_yue",
+      "wave": 4,
+      "category_vi": "Chặng 4 · Mẫu câu 越…越…",
+      "prompt_vi": "Càng hiểu quy luật bộ kiện, học chữ Hán càng thấy nhẹ nhàng.",
+      "target_zh": "越了解部件规律，学汉字越轻松。",
+      "pinyin": "Yuè liǎojiě bùjiàn guīlǜ, xué Hànzì yuè qīngsōng.",
+      "tokens": [
+        "越了解",
+        "部件规律，",
+        "学汉字",
+        "越轻松。"
+      ],
+      "shuffled": [
+        "学汉字",
+        "越轻松。",
+        "部件规律，",
+        "越了解"
+      ],
+      "why_vi": "Không chèn 很 trước 轻松 trong cấu trúc 越A越B!"
+    },
+    {
+      "id": "drill_22_passive_bei",
+      "wave": 4,
+      "category_vi": "Chặng 4 · Câu bị động 被",
+      "prompt_vi": "Báo cáo dự án hôm nay đã được giám đốc phê duyệt rồi.",
+      "target_zh": "项目报告今天已经被经理批准了。",
+      "pinyin": "Xiàngmù bàogào jīntiān yǐjīng bèi jīnglǐ pīzhǔn le.",
+      "tokens": [
+        "项目报告",
+        "今天已经",
+        "被经理",
+        "批准了。"
+      ],
+      "shuffled": [
+        "被经理",
+        "项目报告",
+        "批准了。",
+        "今天已经"
+      ],
+      "why_vi": "Thời gian và phó từ (今天已经) luôn đứng TRƯỚC 被; động từ 批准 đi cùng 了 báo kết quả hoàn tất."
+    },
+    {
+      "id": "drill_23_suiran_danshi",
+      "wave": 4,
+      "category_vi": "Chặng 4 · Thương lượng công việc",
+      "prompt_vi": "Tuy thời gian hơi gấp, nhưng chúng tôi nhất định hoàn thành đúng hạn.",
+      "target_zh": "虽然时间有点儿紧，但是我们一定按时完成。",
+      "pinyin": "Suīrán shíjiān yǒudiǎnr jǐn, dànshì wǒmen yídìng ànshí wánchéng.",
+      "tokens": [
+        "虽然时间",
+        "有点儿紧，",
+        "但是我们",
+        "一定按时完成。"
+      ],
+      "shuffled": [
+        "但是我们",
+        "有点儿紧，",
+        "一定按时完成。",
+        "虽然时间"
+      ],
+      "why_vi": "按时完成 (hoàn thành đúng hạn) là cụm từ công sở tần suất cực cao ở HSK 4–5."
+    },
+    {
+      "id": "drill_24_media_opinion",
+      "wave": 4,
+      "category_vi": "Chặng 4 · Bày tỏ quan điểm (对…来说)",
+      "prompt_vi": "Đối với người tự học mà nói, kiên trì mỗi ngày là quan trọng nhất.",
+      "target_zh": "对自学者来说，每天坚持最重要。",
+      "pinyin": "Duì zìxuézhě lái shuō, měitiān jiānchí zuì zhòngyào.",
+      "tokens": [
+        "对自学者",
+        "来说，",
+        "每天坚持",
+        "最重要。"
+      ],
+      "shuffled": [
+        "每天坚持",
+        "来说，",
+        "最重要。",
+        "对自学者"
+      ],
+      "why_vi": "Khung 对 [Ai] 来说 (Đối với ai mà nói…) là cấu trúc vàng để mở đầu ý kiến chuyên nghiệp trong họp & bài viết."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sc_banking_card",
+      "wave": 3,
+      "title_vi": "11. Ngân Hàng, Mở Thẻ & Liên Kết Ví Điện Tử",
+      "badge_vi": "Ngân hàng",
+      "phrases": [
+        {
+          "zh": "你好，我拿护照可以办理借记卡吗？",
+          "pinyin": "Nǐ hǎo, wǒ ná hùzhào kěyǐ bànlǐ jièjìkǎ ma?",
+          "literal_glue_vi": "Tôi cầm hộ chiếu + có thể làm thủ tục + thẻ ghi nợ + không?",
+          "meaning_vi": "Chào bạn, tôi dùng hộ chiếu có mở được thẻ ngân hàng (debit) không?",
+          "avoid_mistake_vi": "Thẻ ghi nợ thông thường là 借记卡 / 储蓄卡, đừng nhầm với 信用卡 (thẻ tín dụng)."
+        },
+        {
+          "zh": "请帮我开通手机银行和短信提醒。",
+          "pinyin": "Qǐng bāng wǒ kāitōng shǒujī yínháng hé duǎnxìn tíxǐng.",
+          "literal_glue_vi": "Xin giúp tôi + mở kích hoạt + mobile banking + và tin nhắn nhắc.",
+          "meaning_vi": "Nhờ bạn kích hoạt giúp tôi app ngân hàng và thông báo SMS.",
+          "avoid_mistake_vi": "Cần 开通 (mở dịch vụ) để liên kết được với WeChat Pay / Alipay."
+        },
+        {
+          "zh": "这张卡绑定微信支付时提示限额了。",
+          "pinyin": "Zhè zhāng kǎ bǎngdìng Wēixìn Zhīfù shí tíshì xiàn'é le.",
+          "literal_glue_vi": "Thẻ này + liên kết WeChat Pay + lúc + báo hạn mức rồi.",
+          "meaning_vi": "Thẻ này khi liên kết WeChat Pay bị báo vượt hạn mức rồi.",
+          "avoid_mistake_vi": "绑定 = liên kết thẻ; 限额 = hạn mức giao dịch trong ngày."
+        }
+      ]
+    },
+    {
+      "id": "sc_rent_lease",
+      "wave": 3,
+      "title_vi": "12. Thuê Nhà, Đặt Cọc & Ký Hợp Đồng",
+      "badge_vi": "Thuê nhà",
+      "phrases": [
+        {
+          "zh": "房租是押一付三，还是可以月付？",
+          "pinyin": "Fángzū shì yā yī fù sān, háishi kěyǐ yuèfù?",
+          "literal_glue_vi": "Tiền thuê là + cọc 1 đóng 3 + hay là + có thể trả theo tháng?",
+          "meaning_vi": "Tiền nhà là cọc 1 tháng đóng 3 tháng, hay có thể đóng từng tháng?",
+          "avoid_mistake_vi": "押一付三 (đặt cọc 1, thanh toán 3) là thông lệ phổ biến nhất ở các thành phố lớn Trung Quốc."
+        },
+        {
+          "zh": "水电费和物业费包含在房租里吗？",
+          "pinyin": "Shuǐdiànfèi hé wùyèfèi bāohán zài fángzū lǐ ma?",
+          "literal_glue_vi": "Phí điện nước + và phí quản lý + bao gồm trong tiền thuê + không?",
+          "meaning_vi": "Tiền điện nước và phí quản lý chung cư có tính trong tiền thuê không?",
+          "avoid_mistake_vi": "Luôn hỏi rõ 物业费 (phí quản lý) và 暖气费 (phí sưởi mùa đông miền Bắc) trước khi ký!"
+        },
+        {
+          "zh": "请把家电清单写进合同里，方便以后核对。",
+          "pinyin": "Qǐng bǎ jiādiàn qīngdān xiě jìn hétong lǐ, fāngbiàn yǐhòu héduì.",
+          "literal_glue_vi": "Xin đem danh mục đồ điện + viết vào trong hợp đồng + tiện sau này đối chiếu.",
+          "meaning_vi": "Nhờ bạn ghi danh sách đồ gia dụng vào hợp đồng để tiện đối chiếu sau này.",
+          "avoid_mistake_vi": "Dùng 把 để nhấn mạnh ghi rõ danh mục vào hợp đồng — tránh tranh chấp lúc trả cọc."
+        }
+      ]
+    },
+    {
+      "id": "sc_work_interview",
+      "wave": 3,
+      "title_vi": "13. Công Sở, Phỏng Vấn & Trao Đổi Dự Án",
+      "badge_vi": "Công sở",
+      "phrases": [
+        {
+          "zh": "关于这个方案，我有两个补充建议。",
+          "pinyin": "Guānyú zhège fāng'àn, wǒ yǒu liǎng ge bǔchōng jiànyì.",
+          "literal_glue_vi": "Về phương án này + tôi có + 2 gợi ý bổ sung.",
+          "meaning_vi": "Về phương án này, tôi có hai đề xuất bổ sung.",
+          "avoid_mistake_vi": "Dùng 补充建议 (góp ý bổ sung) nghe chuyên nghiệp và lịch sự hơn là chê thẳng."
+        },
+        {
+          "zh": "我先把资料整理好，下班前发到群里。",
+          "pinyin": "Wǒ xiān bǎ zīliào zhěnglǐ hǎo, xiàbān qián fā dào qún lǐ.",
+          "literal_glue_vi": "Tôi trước đem tài liệu + sắp xếp xong + trước giờ tan làm + gửi vào nhóm.",
+          "meaning_vi": "Tôi sắp xếp xong tài liệu rồi gửi vào nhóm trước giờ tan ca nhé.",
+          "avoid_mistake_vi": "发到群里 = gửi vào nhóm chat (WeChat/DingTalk/Feishu)."
+        },
+        {
+          "zh": "辛苦了！我们明天上午十点再核对一下进度。",
+          "pinyin": "Xīnkǔ le! Wǒmen míngtiān shàngwǔ shí diǎn zài héduì yíxià jìndù.",
+          "literal_glue_vi": "Vất vả rồi! + Chúng ta sáng mai 10 giờ + lại đối chiếu tiến độ nhé.",
+          "meaning_vi": "Vất vả cho bạn rồi! Sáng mai 10 giờ mình rà lại tiến độ nhé.",
+          "avoid_mistake_vi": "辛苦了 (vất vả rồi) là câu cửa miệng lịch sự nhất trong văn hóa công sở Trung Quốc."
+        }
+      ]
+    },
+    {
+      "id": "sc_ecommerce_return",
+      "wave": 3,
+      "title_vi": "14. Mua Hàng Taobao/JD & Khiếu Nại Đổi Trả",
+      "badge_vi": "Taobao · Đổi trả",
+      "phrases": [
+        {
+          "zh": "客服您好，请问这款有现货吗？什么时候发货？",
+          "pinyin": "Kèfú nín hǎo, qǐngwèn zhè kuǎn yǒu xiànhuò ma? Shénme shíhou fāhuò?",
+          "literal_glue_vi": "CSKH chào ngài + xin hỏi mẫu này có sẵn hàng không? + Khi nào gửi hàng?",
+          "meaning_vi": "Chào shop, mẫu này có sẵn không ạ? Bao giờ thì giao hàng?",
+          "avoid_mistake_vi": "现货 = hàng có sẵn (trái với 预售 = đặt trước phải chờ lâu)."
+        },
+        {
+          "zh": "我收到的包裹有破损，麻烦安排退换货。",
+          "pinyin": "Wǒ shōudào de bāoguǒ yǒu pòsǔn, máfan ānpái tuìhuànhuò.",
+          "literal_glue_vi": "Gói hàng tôi nhận được + bị hư hại + phiền sắp xếp đổi trả hàng.",
+          "meaning_vi": "Bưu kiện tôi nhận bị hư hỏng, nhờ shop hỗ trợ đổi trả giúp.",
+          "avoid_mistake_vi": "Chụp ảnh hộp hàng ngay khi bóc để gửi CSKH làm bằng chứng (凭证)."
+        },
+        {
+          "zh": "请问运费险包含上门取件费用吗？",
+          "pinyin": "Qǐngwèn yùnfèixiǎn bāohán shàngmén qǔjiàn fèiyòng ma?",
+          "literal_glue_vi": "Xin hỏi bảo hiểm phí ship + bao gồm + phí lấy hàng tận nhà + không?",
+          "meaning_vi": "Cho hỏi bảo hiểm vận chuyển có bao gồm phí shipper tới tận nhà lấy không?",
+          "avoid_mistake_vi": "运费险 (bảo hiểm phí ship đổi trả) giúp trả hàng miễn phí trên Taobao/JD."
+        }
+      ]
+    },
+    {
+      "id": "sc_negotiation_social",
+      "wave": 4,
+      "title_vi": "15. Đàm Phán, Xã Giao & Trình Bày Quan Điểm",
+      "badge_vi": "Đàm phán",
+      "phrases": [
+        {
+          "zh": "从长远来看，这样合作对双方更有利。",
+          "pinyin": "Cóng chángyuǎn lái kàn, zhèyàng hézuò duì shuāngfāng gèng yǒulì.",
+          "literal_glue_vi": "Nhìn từ lâu dài + hợp tác thế này + với đôi bên + càng có lợi.",
+          "meaning_vi": "Xét về lâu dài, hợp tác theo cách này sẽ có lợi hơn cho cả hai bên.",
+          "avoid_mistake_vi": "从…来看 (xét từ góc độ…) tạo lập luận chững chạc chuẩn HSK 5–6."
+        },
+        {
+          "zh": "您说得很有道理，不过我们还需要考虑预算。",
+          "pinyin": "Nín shuō de hěn yǒu dàolǐ, búguò wǒmen hái xūyào kǎolǜ yùsuàn.",
+          "literal_glue_vi": "Ngài nói rất có lý + tuy nhiên chúng tôi vẫn cần + cân nhắc ngân sách.",
+          "meaning_vi": "Anh/chị nói rất có lý, nhưng chúng tôi vẫn cần cân nhắc thêm ngân sách.",
+          "avoid_mistake_vi": "Khen trước (很有道理) rồi nối nhẹ bằng 不过 (nhưng mà) giúp từ chối mà không mất lòng."
+        },
+        {
+          "zh": "细节确认好以后，我们就正式启动这个项目。",
+          "pinyin": "Xìjié quèrèn hǎo yǐhòu, wǒmen jiù zhèngshì qǐdòng zhège xiàngmù.",
+          "literal_glue_vi": "Chi tiết xác nhận xong + sau khi + chúng ta liền chính thức khởi động dự án này.",
+          "meaning_vi": "Sau khi chốt xong chi tiết, chúng ta sẽ chính thức khởi động dự án này.",
+          "avoid_mistake_vi": "以后 đặt SAU vế điều kiện; 就 nhấn mạnh hành động tiếp theo diễn ra ngay."
+        }
+      ]
+    },
+    {
+      "id": "sc_media_idioms",
+      "wave": 4,
+      "title_vi": "16. Đọc Tin Tức, Xem Phim & Thành Ngữ Đời Sống",
+      "badge_vi": "Tin tức · Phim",
+      "phrases": [
+        {
+          "zh": "最近人工智能的发展速度真是日新月异。",
+          "pinyin": "Zuìjìn réngōng zhìnéng de fāzhǎn sùdù zhēn shì rìxīn-yuèyì.",
+          "literal_glue_vi": "Gần đây tốc độ phát triển AI + thật là + ngày mới tháng đổi.",
+          "meaning_vi": "Tốc độ phát triển của trí tuệ nhân tạo gần đây đúng là thay đổi từng ngày.",
+          "avoid_mistake_vi": "日新月异 (Nhật tân nguyệt dị) — người Việt nghe Hán-Việt là đoán trúng nghĩa ngay!"
+        },
+        {
+          "zh": "遇到突发情况不要慌，冷静分析才能找到办法。",
+          "pinyin": "Yùdào tūfā qíngkuàng búyào huāng, lěngjìng fēnxī cái néng zhǎodào bànfǎ.",
+          "literal_glue_vi": "Gặp tình huống đột xuất + đừng hoảng + bình tĩnh phân tích + mới có thể tìm ra cách.",
+          "meaning_vi": "Gặp tình huống bất ngờ đừng hoảng, bình tĩnh phân tích mới tìm được cách giải quyết.",
+          "avoid_mistake_vi": "Phân biệt 才 (mới — điều kiện cần) với 就 (liền — nhanh chóng)."
+        },
+        {
+          "zh": "这部电影剧情紧凑，口碑一直很不错。",
+          "pinyin": "Zhè bù diànyǐng jùqíng jǐncòu, kǒubēi yìzhí hěn búcuò.",
+          "literal_glue_vi": "Bộ phim này + cốt truyện chặt chẽ + tiếng vang/đánh giá + luôn rất tốt.",
+          "meaning_vi": "Bộ phim này mạch truyện cuốn hút, đánh giá từ khán giả lúc nào cũng rất tốt.",
+          "avoid_mistake_vi": "Lượng từ cho phim ảnh là 一部 (bộ); 口碑 (khẩu bi) = danh tiếng/review truyền miệng."
+        }
+      ]
+    }
+  ]
+}

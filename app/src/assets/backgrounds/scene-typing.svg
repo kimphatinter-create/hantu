@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgTyping" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF4E8"/>
+      <stop offset="55%" stop-color="#F6EDE0"/>
+      <stop offset="100%" stop-color="#EADBC3"/>
+    </linearGradient>
+    <radialGradient id="cinnabarPool" cx="82%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#B91C1C" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#D97706" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FAF4E8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="jadePool" cx="18%" cy="80%" r="38%">
+      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FAF4E8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bgTyping)"/>
+  <rect width="1440" height="900" fill="url(#cinnabarPool)"/>
+  <rect width="1440" height="900" fill="url(#jadePool)"/>
+
+  <!-- Subtle Mi Zi Ge Calligraphy Grid Lines -->
+  <g stroke="#9A6B2F" stroke-opacity="0.16" stroke-width="1.2" fill="none">
+    <rect x="1040" y="96" width="240" height="240" rx="12"/>
+    <line x1="1160" y1="96" x2="1160" y2="336" stroke-dasharray="6 6"/>
+    <line x1="1040" y1="216" x2="1280" y2="216" stroke-dasharray="6 6"/>
+    <line x1="1040" y1="96" x2="1280" y2="336" stroke-dasharray="5 7"/>
+    <line x1="1280" y1="96" x2="1040" y2="336" stroke-dasharray="5 7"/>
+  </g>
+
+  <!-- Ink Brush Sweeps -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-40 680 C260 610, 540 740, 880 650 C1140 580, 1300 660, 1480 610" stroke="#9A6B2F" stroke-opacity="0.20" stroke-width="2.2"/>
+    <path d="M-40 730 C280 670, 560 780, 900 700 C1160 640, 1320 710, 1480 665" stroke="#0F766E" stroke-opacity="0.16" stroke-width="1.8"/>
+  </g>
+</svg>

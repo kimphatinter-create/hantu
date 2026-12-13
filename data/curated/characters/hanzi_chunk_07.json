@@ -1,0 +1,4387 @@
+{
+  "schema_version": "2.0.0",
+  "dataset_name": "hanzi_30days_chunk_07",
+  "description": "Lộ trình 30 ngày học 200 chữ Hán cốt lõi — Phần 7 (Ngày 23–27, 25 chữ).",
+  "entries": [
+    {
+      "char": "书",
+      "traditional": "書",
+      "hsk_level": 1,
+      "meaning_vi_short": "Sách, thư từ, thư pháp (看书, 书店, 书包)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_23",
+        "day": 23,
+        "prerequisites": [
+          "写"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "shū",
+        "pinyin_numbered": "shu1",
+        "tone": 1,
+        "initial": "sh",
+        "final": "u",
+        "han_viet": "Thư",
+        "han_viet_example_vi": "thư viện (图书馆), thư pháp, tiểu thư",
+        "vietnamese_pronunciation_tip": "Âm sh uốn lưỡi tròn môi; vần u tròn môi; thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Thanh mẫu Thư (書母) sang Phổ thông là sh- (shū) và Hán-Việt là th- (thư), giống 手 shǒu/thủ!"
+      },
+      "etymology": {
+        "luc_thu": "hoi_y",
+        "luc_thu_label_vi": "Hội ý (Ghép hình tạo nghĩa)",
+        "original_meaning_vi": "Phồn thể 書 ghép 聿 (bàn tay cầm cây bút lông!) ở trên và 曰 (lời nói — mở rộng từ 者) ở dưới → tay cầm bút ghi chép lời nói thành SÁCH!",
+        "meaning_evolution_vi": "Từ 'hành động viết lách' mở rộng thành 'cuốn sách' (看书 đọc sách, 书店 hiệu sách, 书包 cặp sách), 'thư từ' và 'thư pháp' (书法)!",
+        "story_vi": "Phồn thể 書 vẽ tay cầm bút lông viết thành sách; giản thể 书 theo thảo thư cực tinh tế chỉ còn ĐÚNG 4 NÉT: hai nét gập xếp tầng giấy sách + cây bút sổ đứng + 1 giọt mực chấm trên đỉnh!",
+        "mnemonic_vi": "Hai tầng trang sách (横折 + 横折钩) + cây bút cắm thẳng (丨) + 1 giọt mực chấm (丶) = 4 nét chữ 书 (sách)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Thời Thương dùng chữ 聿 (tay cầm bút) để chỉ việc viết."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:書",
+            "note_vi": "Ghép 聿 (tay cầm bút lông) ở trên và 者/曰 ở dưới thành 書."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:書",
+            "note_vi": "Thuyết văn giải là 'trứ dã' (viết sách), gồm 聿 + 者."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:書",
+            "note_vi": "Phồn thể 書 (10 nét); thảo thư đời Tấn (Vương Hi Chi) viết gọn thành 书."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:书",
+            "note_vi": "Giản thể 4 nét cực mượt 书 (phồn thể 書); dùng lượng từ 本 (一本书)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "书",
+        "layout_vi": "Chữ đơn (không tách tiếp)",
+        "radical_kangxi": {
+          "symbol": "乙",
+          "index": 5,
+          "name_vi": "Bộ Ất (giản thể thảo thư từ 書)"
+        },
+        "components": [
+          {
+            "symbol": "书",
+            "role": "iconic",
+            "role_label_vi": "Hình vẽ gốc (Tượng hình)",
+            "meaning_or_sound_vi": "Giản thể thảo thư 4 nét từ 書 (bàn tay cầm bút 聿 viết sách).",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "phonetic_series_id": null,
+        "phonetic_family_examples": [],
+        "composition_formula_vi": "4 nét thảo thư (ngang gập → ngang gập móc → sổ dọc dài → chấm đỉnh) = sách.",
+        "formula_short_vi": "Giản thể thảo thư từ 書 → 书 (4 nét)",
+        "composition_method_vi": "BỘ TỨ TỪ VỰNG SÁCH VỞ: 看书 (đọc sách), 书店 (hiệu sách), 书包 (cặp sách — học 包 ở Ngày 17!), 图书馆 (thư viện). Nhớ lượng từ của sách là 本 (一本书)!",
+        "compound_words": [
+          {
+            "word": "看书",
+            "pinyin": "kànshū",
+            "han_viet": "khán thư",
+            "meaning_vi": "đọc sách",
+            "breakdown_vi": "看 (xem/đọc) + 书 (sách)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "书包",
+            "pinyin": "shūbāo",
+            "han_viet": "thư bao",
+            "meaning_vi": "cặp sách, ba lô đi học",
+            "breakdown_vi": "书 (sách) + 包 (túi)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "习",
+          "买",
+          "写"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (sách, thư từ)",
+        "usage_notes_vi": "Đếm sách luôn dùng lượng từ 本 (běn): 一本书 (một quyển sách), 两本中文书 (hai quyển sách tiếng Trung).",
+        "example_sentences": [
+          {
+            "zh": "我很喜欢去书店买书。",
+            "pinyin": "Wǒ hěn xǐhuan qù shūdiàn mǎishū.",
+            "meaning_vi": "Tôi rất thích đi hiệu sách mua sách.",
+            "grammar_note_vi": "书店 = hiệu sách."
+          },
+          {
+            "zh": "这本汉语书非常适合初学者。",
+            "pinyin": "Zhè běn Hànyǔ shū fēicháng shìhé chūxuézhě.",
+            "meaning_vi": "Quyển sách tiếng Hán này cực kỳ hợp với người mới học.",
+            "grammar_note_vi": "本 là lượng từ cho sách."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 4,
+        "stroke_order_rules_vi": "Ngang gập nhỏ → Ngang gập móc rộng → Sổ dọc thẳng xuyên giữa → Chấm trên cùng bên phải viết CUỐI CÙNG.",
+        "applied_rule_ids": [
+          "tren_truoc_duoi_sau",
+          "ngang_truoc_so_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "汉",
+      "traditional": "漢",
+      "hsk_level": 1,
+      "meaning_vi_short": "Hán (tiếng Hán 汉语, chữ Hán 汉字, sông Hán)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_23",
+        "day": 23,
+        "prerequisites": [
+          "水",
+          "友"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "hàn",
+        "pinyin_numbered": "han4",
+        "tone": 4,
+        "initial": "h",
+        "final": "an",
+        "han_viet": "Hán",
+        "han_viet_example_vi": "chữ Hán (Hán tự), tiếng Hán (Hán ngữ), nhà Hán",
+        "vietnamese_pronunciation_tip": "Âm h ma sát nhẹ cuống họng; vần -an mở rõ; thanh 4 rơi mạnh dứt khoát.",
+        "ytenx_sound_bridge": "Thanh mẫu Hiểu (曉母) giữ âm h- ở cả Phổ thông (hàn) và Hán-Việt (Hán)!"
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Ghép 氵 (dòng nước — sông Hán Thủy, nhánh lớn của sông Trường Giang) bên trái làm Nghĩa phù và 𦰩 (nàn — Thanh phù cổ, giản thể rút gọn còn 2 nét 又) bên phải → tên con sông Hán, sau thành quốc hiệu triều đại nhà Hán!",
+        "meaning_evolution_vi": "Từ tên dòng sông Hán → triều đại nhà Hán hùng mạnh (202 TCN – 220 SCN) → tên dân tộc Hán (汉族), ngôn ngữ tiếng Hán (汉语) và chữ viết chữ Hán (汉字)!",
+        "story_vi": "Ba chấm nước (氵 — dòng sông Hán Thủy) + bàn tay (又 — 2 nét giản thể từ phồn thể 漢) → dòng sông khai sinh tên gọi TIẾNG HÁN & CHỮ HÁN (汉)!",
+        "mnemonic_vi": "氵 (3 chấm sông Hán) + 又 (2 nét bàn tay) = 5 nét siêu gọn chữ 汉 (Hán — 汉语, 汉字)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Giáp cốt của 漢."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:漢",
+            "note_vi": "Vẽ bộ nước 氵 bên trái và 𦰩 bên phải chỉ dòng sông Hán Thủy."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:漢",
+            "note_vi": "Thuyết văn giải là tên sông Hán Thủy, trái 水 phải 𦰩."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:漢",
+            "note_vi": "Phồn thể 漢 (14 nét); tục thể dân gian rút phần phải còn 又."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:汉",
+            "note_vi": "Giản thể 5 nét siêu gọn: 氵 (3 nét) + 又 (2 nét)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰氵又",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "水",
+          "index": 85,
+          "name_vi": "Bộ Thủy (nước, đứng trái 氵)"
+        },
+        "components": [
+          {
+            "symbol": "氵",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Dòng nước — tên gốc của dòng sông Hán Thủy (汉水).",
+            "stroke_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "symbol": "又",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Dạng giản thể 2 nét thay cho Thanh phù cổ 𦰩 trong phồn thể 漢.",
+            "stroke_indices": [
+              3,
+              4
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_nan_𦰩",
+        "phonetic_family_examples": [
+          "汉",
+          "难",
+          "叹"
+        ],
+        "composition_formula_vi": "Trái–Phải (⿰): 氵 (sông nước) + 又 (giản thể từ 𦰩) = Hán (汉语, 汉字).",
+        "formula_short_vi": "氵 (sông Hán) + 又 → 汉 (5 nét)",
+        "composition_method_vi": "Đặt cạnh 难 (nán — khó: 又+隹): thấy 又 ở chữ giản thể hay là ký hiệu thay cho phần phức tạp cổ (汉 từ 漢, 难 từ 難, 欢 từ 歡)! Nhớ cặp 汉语 (tiếng Hán) & 汉字 (chữ Hán)!",
+        "compound_words": [
+          {
+            "word": "汉语",
+            "pinyin": "Hànyǔ",
+            "han_viet": "Hán ngữ",
+            "meaning_vi": "tiếng Hán, tiếng Trung Quốc",
+            "breakdown_vi": "汉 (Hán) + 语 (ngôn ngữ)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "汉字",
+            "pinyin": "Hànzì",
+            "han_viet": "Hán tự",
+            "meaning_vi": "chữ Hán",
+            "breakdown_vi": "汉 (Hán) + 字 (chữ)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "汗",
+          "没",
+          "仅"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ riêng (Hán: sông Hán, triều Hán, tiếng Hán)",
+        "usage_notes_vi": "Phân biệt nhẹ: 汉语 (ngôn ngữ tiếng Hán, nhấn mạnh tiếng nói của dân tộc Hán) vs 中文 (tiếng Trung, dùng rộng rãi cả nói & viết) — trong đời sống dùng thay cho nhau thoải mái!",
+        "example_sentences": [
+          {
+            "zh": "我正在认真学习汉语。",
+            "pinyin": "Wǒ zhèngzài rènzhēn xuéxí Hànyǔ.",
+            "meaning_vi": "Tôi đang nghiêm túc học tiếng Hán.",
+            "grammar_note_vi": "学习汉语 = học tiếng Hán."
+          },
+          {
+            "zh": "理解字源后，记汉字容易多了。",
+            "pinyin": "Lǐjiě zìyuán hòu, jì Hànzì róngyì duō le.",
+            "meaning_vi": "Hiểu nguồn gốc chữ xong, nhớ chữ Hán dễ hơn hẳn.",
+            "grammar_note_vi": "汉字 = chữ Hán."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 5,
+        "stroke_order_rules_vi": "Trái trước phải sau: 氵 (chấm → chấm → hất) → 又 (ngang phẩy → mác dài).",
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "phay_truoc_mac_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "语",
+      "traditional": "語",
+      "hsk_level": 1,
+      "meaning_vi_short": "Ngôn ngữ, tiếng nói (汉语, 英语, 越南语)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_23",
+        "day": 23,
+        "prerequisites": [
+          "五",
+          "口",
+          "汉"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "yǔ",
+        "pinyin_numbered": "yu3",
+        "tone": 3,
+        "initial": "y",
+        "final": "u",
+        "han_viet": "Ngữ",
+        "han_viet_example_vi": "ngôn ngữ, ngoại ngữ, Hán ngữ, thành ngữ",
+        "vietnamese_pronunciation_tip": "Âm yu- thực chất là ü tròn môi chu nhỏ ('uy'); thanh 3 hạ trầm rồi nhích lên.",
+        "ytenx_sound_bridge": "Thanh mẫu Nghi (疑母) mất ng- ở Phổ thông thành y- (yǔ), trong khi Hán-Việt giữ ng- (ngữ), giống 五 wǔ/ngũ!"
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Ghép 讠/言 (lời nói) bên trái làm Nghĩa phù và 吾 (wú — số 五 5 + miệng 口, nghĩa cổ 'ta/tôi', Thanh phù cổ!) bên phải → lời nói giao tiếp = NGÔN NGỮ!",
+        "meaning_evolution_vi": "Mở khóa tên MỌI NGÔN NGỮ trên thế giới chỉ bằng công thức [Tên nước] + 语: 汉语 (tiếng Hán), 越南语 (tiếng Việt), 英语 (tiếng Anh), 日语 (tiếng Nhật)!",
+        "story_vi": "Lời nói (讠) + chữ 吾 (gồm 五 + 口 = năm người mở miệng chuyện trò, gợi âm cổ yǔ) → NGÔN NGỮ (语)!",
+        "mnemonic_vi": "讠 (lời nói) + 五 (số 5) + 口 (miệng) = 5 cái miệng cùng trò chuyện bằng NGÔN NGỮ (语 — 9 nét)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Giáp cốt của 語."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:語",
+            "note_vi": "Ghép 言 (lời nói) bên trái và 吾 (五 + 口, Thanh phù) bên phải."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:語",
+            "note_vi": "Thuyết văn giải là 'luận dã' (bàn luận trò chuyện), trái 言 phải 吾."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:語",
+            "note_vi": "Ổn định phồn thể 語 (言 + 吾)."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:语",
+            "note_vi": "Giản thể rút 言 thành 讠 (2 nét), tổng cộng 9 nét cực dễ nhớ!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰讠吾",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "言",
+          "index": 149,
+          "name_vi": "Bộ Ngôn (lời nói, giản thể 讠)"
+        },
+        "components": [
+          {
+            "symbol": "讠",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Lời nói — chỉ ngôn ngữ, lời bàn luận.",
+            "stroke_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "symbol": "吾",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Chữ 吾 (五 trên 口 — đọc wú, âm cổ *ŋa → yǔ/ngữ).",
+            "stroke_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_wu_吾",
+        "phonetic_family_examples": [
+          "吾",
+          "语",
+          "悟",
+          "梧"
+        ],
+        "composition_formula_vi": "Trái–Phải (⿰): 讠 (lời nói) + 吾 (Thanh phù cổ) = ngôn ngữ.",
+        "formula_short_vi": "讠 (lời nói) + 吾 (五+口) → 语",
+        "composition_method_vi": "Tách 3 mảnh siêu quen đã học: 讠 (2 nét) + 五 (4 nét, Ngày 2) + 口 (3 nét, Ngày 4) = 语 (9 nét)! Ghép ngay 越南语 (tiếng Việt), 汉语 (tiếng Hán), 英语 (tiếng Anh)!",
+        "compound_words": [
+          {
+            "word": "汉语",
+            "pinyin": "Hànyǔ",
+            "han_viet": "Hán ngữ",
+            "meaning_vi": "tiếng Hán",
+            "breakdown_vi": "汉 (Hán) + 语 (ngôn ngữ)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "越南语",
+            "pinyin": "Yuènányǔ",
+            "han_viet": "Việt Nam ngữ",
+            "meaning_vi": "tiếng Việt Nam",
+            "breakdown_vi": "越南 (Việt Nam) + 语 (ngôn ngữ)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "话",
+          "说",
+          "请"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (ngôn ngữ, tiếng nói)",
+        "usage_notes_vi": "Nói 'tiếng [nước nào]' cứ ghép Tên nước + 语: 越南语 (tiếng Việt), 汉语 (tiếng Trung), 英语 (tiếng Anh), 法语 (tiếng Pháp).",
+        "example_sentences": [
+          {
+            "zh": "我会说越南语、汉语和一点儿英语。",
+            "pinyin": "Wǒ huì shuō Yuènányǔ, Hànyǔ hé yìdiǎnr Yīngyǔ.",
+            "meaning_vi": "Tôi biết nói tiếng Việt, tiếng Hán và một chút tiếng Anh.",
+            "grammar_note_vi": "会说 + ngôn ngữ = biết nói tiếng..."
+          },
+          {
+            "zh": "汉语语法其实非常有规律。",
+            "pinyin": "Hànyǔ yǔfǎ qíshí fēicháng yǒu guīlǜ.",
+            "meaning_vi": "Ngữ pháp tiếng Hán thực ra cực kỳ có quy luật.",
+            "grammar_note_vi": "语法 = ngữ pháp."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 9,
+        "stroke_order_rules_vi": "Trái trước phải sau: 讠 (2 nét) → 五 (ngang → sổ nghiêng → ngang gập → ngang dài) → 口 (3 nét dưới).",
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "tren_truoc_duoi_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "说",
+      "traditional": "說",
+      "hsk_level": 1,
+      "meaning_vi_short": "Nói, kể, giải thích (说话, 说汉语)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_24",
+        "day": 24,
+        "prerequisites": [
+          "口",
+          "语"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "shuō",
+        "pinyin_numbered": "shuo1",
+        "tone": 1,
+        "initial": "sh",
+        "final": "uo",
+        "han_viet": "Thuyết",
+        "han_viet_example_vi": "tiểu thuyết, thuyết minh, lý thuyết",
+        "vietnamese_pronunciation_tip": "Âm sh uốn lưỡi tròn môi; vần -uo tròn môi 'ua-ô'; thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Thanh mẫu Thư (書母) sang Phổ thông là sh- (shuō) và Hán-Việt là th- (thuyết); đuôi nhập thanh -t rụng ở Phổ thông."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Ghép 讠/言 (lời nói) bên trái làm Nghĩa phù và 兑 (duì — người mở miệng vui vẻ trao đổi, Thanh phù cổ) bên phải → cất lời giải thích vui vẻ = NÓI, THUYẾT MINH!",
+        "meaning_evolution_vi": "Động từ 'nói' trung tâm nhất trong tiếng Trung giao tiếp: 说话 (nói chuyện), 说汉语 (nói tiếng Trung), 听说 (nghe nói), 小说 (tiểu thuyết)!",
+        "story_vi": "Lời nói (讠) + 兑 (người há miệng vui cười — duì gợi âm cổ shuō) → cất lời NÓI chuyện (说)!",
+        "mnemonic_vi": "讠 (lời nói) + 兑 (丷 + 口 + 儿: đôi mắt cười + cái miệng + đôi chân bước tới nói) = 说 (nói)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Giáp cốt của 說."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:說",
+            "note_vi": "Ghép 言 (lời nói) và 兌 (vui vẻ/Thanh phù cổ)."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:說",
+            "note_vi": "Thuyết văn giải là 'thuyết thích dã' (giải thích, nói rõ), trái 言 phải 兌."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:說",
+            "note_vi": "Ổn định phồn thể 說 (言 + 兌)."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:说",
+            "note_vi": "Giản thể rút 言 thành 讠 (2 nét), tổng cộng 9 nét cực gọn!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰讠兑",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "言",
+          "index": 149,
+          "name_vi": "Bộ Ngôn (lời nói, giản thể 讠)"
+        },
+        "components": [
+          {
+            "symbol": "讠",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Lời nói — hành động phát ngôn, nói chuyện.",
+            "stroke_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "symbol": "兑",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Thanh phù cổ (duì → shuō/yuè — cùng gốc vần cổ với 悦 yuè vui vẻ!).",
+            "stroke_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_dui_兑",
+        "phonetic_family_examples": [
+          "兑",
+          "说",
+          "税",
+          "脱"
+        ],
+        "composition_formula_vi": "Trái–Phải (⿰): 讠 (lời nói) + 兑 (Thanh phù cổ) = nói, giải thích.",
+        "formula_short_vi": "讠 (lời nói) + 兑 (âm cổ) → 说 (9 nét)",
+        "composition_method_vi": "BỘ ĐÔI GIAO TIẾP CỐT LÕI: 听说 (nghe nói — 听+说), 说话 (nói chuyện — 说+话), 说明 (giải thích rõ — 说+明)! Câu cứu nguy khi giao tiếp: 请说慢一点儿！(Xin nói chậm một chút!).",
+        "compound_words": [
+          {
+            "word": "说话",
+            "pinyin": "shuōhuà",
+            "han_viet": "thuyết thoại",
+            "meaning_vi": "nói chuyện, phát biểu",
+            "breakdown_vi": "说 (nói) + 话 (lời nói)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "听说",
+            "pinyin": "tīngshuō",
+            "han_viet": "thính thuyết",
+            "meaning_vi": "nghe nói rằng",
+            "breakdown_vi": "听 (nghe) + 说 (nói)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "话",
+          "读",
+          "脱"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Động từ (nói, kể, giải thích)",
+        "usage_notes_vi": "Lưu ý: 说话 là động từ ly hợp — nói 'nói chuyện với anh ấy' là 跟他说话 (dùng 跟 + người + 说话), không nói 说话他!",
+        "example_sentences": [
+          {
+            "zh": "对不起，请你说慢一点儿。",
+            "pinyin": "Duìbuqǐ, qǐng nǐ shuō màn yìdiǎnr.",
+            "meaning_vi": "Xin lỗi, vui lòng nói chậm một chút.",
+            "grammar_note_vi": "Câu cứu nguy số 1 khi nói chuyện với người Trung Quốc!"
+          },
+          {
+            "zh": "听说这里的烤鸭非常好吃。",
+            "pinyin": "Tīngshuō zhèlǐ de kǎoyā fēicháng hǎochī.",
+            "meaning_vi": "Nghe nói vịt quay ở đây cực kỳ ngon.",
+            "grammar_note_vi": "听说 = nghe nói."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 9,
+        "stroke_order_rules_vi": "Trái trước phải sau: 讠 (2 nét) → 兑 (chấm → phẩy → 口 3 nét → phẩy → sổ cong móc).",
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "tren_truoc_duoi_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "听",
+      "traditional": "聽",
+      "hsk_level": 1,
+      "meaning_vi_short": "Nghe, lắng nghe, nghe lời (听见, 听懂, 好听)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_24",
+        "day": 24,
+        "prerequisites": [
+          "口",
+          "说"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "tīng",
+        "pinyin_numbered": "ting1",
+        "tone": 1,
+        "initial": "t",
+        "final": "ing",
+        "han_viet": "Thính",
+        "han_viet_example_vi": "thính giả, thính giác, thính phòng",
+        "vietnamese_pronunciation_tip": "Âm t BẬT HƠI mạnh (khác d không bật hơi); vần -ing ngân âm mũi -ng; thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Thanh mẫu Thấu (透母) bật hơi sang Phổ thông là t- bật hơi (tīng) và Hán-Việt là th- (thính), giống 天 tiān/thiên!"
+      },
+      "etymology": {
+        "luc_thu": "gia_ta",
+        "luc_thu_label_vi": "Giả tá (Mượn âm viết nghĩa mới)",
+        "original_meaning_vi": "Phồn thể 聽 cực giàu ý nghĩa: gồm 耳 (tai) + 王 (kính trọng) + 德 rút gọn (十+目+一+心 = nhìn thẳng và lắng nghe bằng cả TRÁI TIM); giản thể 听 mượn chữ cổ 听 (7 nét: 口 + 斤 — vốn nghĩa 'mỉm cười') thay thế cho cực gọn!",
+        "meaning_evolution_vi": "Động từ 'nghe' duy nhất trong khẩu ngữ hiện đại: 听音乐 (nghe nhạc), 听见 (nghe thấy), 听懂 (nghe hiểu), 好听 (nghe hay/êm tai)!",
+        "story_vi": "Giản thể 听 chỉ còn 7 nét gọn (口 miệng + 斤 chiếc rìu 4 nét) — ghé sát lắng NGHE từng tiếng gõ rìu và lời nói từ miệng!",
+        "mnemonic_vi": "口 (miệng nói) + 斤 (rìu/cân — 4 nét: phẩy, phẩy đứng, ngang, sổ) = 7 nét gọn cho chữ 听 (nghe)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:聽",
+            "note_vi": "Chữ cổ 聖/聽 vẽ cái tai 耳 to lắng nghe tiếng nói từ miệng 口."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:聽",
+            "note_vi": "Thêm thành phần trái tim 心 thể hiện sự lắng nghe chăm chú (聽)."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:聽",
+            "note_vi": "Thuyết văn giải là 'linh dã' (lắng nghe bằng tai 耳 và tâm 悳)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:聽",
+            "note_vi": "Phồn thể 聽 (22 nét); dân gian từ thời Tống đã mượn chữ 听 (7 nét) viết tắt."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:听",
+            "note_vi": "Giản thể chuẩn hóa 7 nét 听: 口 (3 nét) + 斤 (4 nét)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰口斤",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "口",
+          "index": 30,
+          "name_vi": "Bộ Khẩu (miệng)"
+        },
+        "components": [
+          {
+            "symbol": "口",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Cái miệng phát ra âm thanh để lắng nghe (giản thể thay cho phồn thể 聽).",
+            "stroke_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "symbol": "斤",
+            "role": "corrupted",
+            "role_label_vi": "Biến dạng Lệ biến",
+            "meaning_or_sound_vi": "Chiếc rìu/cân (jīn — 4 nét; phần phải của chữ 听 được mượn làm giản thể của 聽).",
+            "stroke_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "phonetic_series_id": null,
+        "phonetic_family_examples": [],
+        "composition_formula_vi": "Trái–Phải (⿰): giản thể 听 (口 + 斤) thay cho phồn thể 聽 (22 nét) = lắng nghe.",
+        "formula_short_vi": "口 (âm thanh) + 斤 (4 nét) → 听 (7 nét)",
+        "composition_method_vi": "BỘ CÂU GIAO TIẾP KHI NGHE TIẾNG TRUNG: 听得懂 (nghe hiểu), 听不懂 (nghe không hiểu — câu cứu nguy cực quan trọng!), 听见 (nghe thấy), 好听 (nghe hay)!",
+        "compound_words": [
+          {
+            "word": "听懂",
+            "pinyin": "tīngdǒng",
+            "han_viet": "thính đổng",
+            "meaning_vi": "nghe hiểu",
+            "breakdown_vi": "听 (nghe) + 懂 (hiểu)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "好听",
+            "pinyin": "hǎotīng",
+            "han_viet": "hảo thính",
+            "meaning_vi": "nghe hay, êm tai",
+            "breakdown_vi": "好 (tốt) + 听 (nghe)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "近",
+          "所",
+          "吃"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Động từ (nghe, lắng nghe)",
+        "usage_notes_vi": "Phân biệt: 听 (hành động nghe: 我在听音乐 Tôi đang nghe nhạc) vs 听见 (kết quả nghe thấy: 你听见了吗？Bạn nghe thấy chưa?).",
+        "example_sentences": [
+          {
+            "zh": "对不起，我没听懂，请再说一遍。",
+            "pinyin": "Duìbuqǐ, wǒ méi tīngdǒng, qǐng zài shuō yíbiàn.",
+            "meaning_vi": "Xin lỗi, tôi nghe chưa hiểu, vui lòng nói lại một lần nữa.",
+            "grammar_note_vi": "没听懂 = nghe chưa hiểu."
+          },
+          {
+            "zh": "这首歌非常好听！",
+            "pinyin": "Zhè shǒu gē fēicháng hǎotīng!",
+            "meaning_vi": "Bài hát này nghe cực kỳ hay!",
+            "grammar_note_vi": "好听 = nghe hay."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 7,
+        "stroke_order_rules_vi": "Trái trước phải sau: 口 (3 nét nhỏ) → 斤 (phẩy ngang → phẩy đứng dài → ngang → sổ thẳng dài).",
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "ngoai_truoc_trong_sau",
+          "vao_truoc_dong_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "问",
+      "traditional": "問",
+      "hsk_level": 2,
+      "meaning_vi_short": "Hỏi, hỏi thăm (请问, 问题)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_24",
+        "day": 24,
+        "prerequisites": [
+          "口",
+          "门"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "wèn",
+        "pinyin_numbered": "wen4",
+        "tone": 4,
+        "initial": "w",
+        "final": "en",
+        "han_viet": "Vấn",
+        "han_viet_example_vi": "vấn đề, chất vấn, phỏng vấn",
+        "vietnamese_pronunciation_tip": "Âm w tròn môi; vần -en đọc 'ân' gọn; thanh 4 rơi mạnh dứt khoát.",
+        "ytenx_sound_bridge": "Thanh mẫu Vi (微母) sang Phổ thông là w- (wèn) và Hán-Việt là v- (vấn), giống 晚 wǎn/vãn, 文 wén/văn!"
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Giáp cốt văn vẽ chiếc MIỆNG (口) đặt ngay bên trong CÁNH CỬA (門/门) — ghé miệng vào cửa để HỎI THĂM! Đồng thời 门 (mén) còn gợi vần -en làm Thanh phù!",
+        "meaning_evolution_vi": "Mở khóa 2 từ giao tiếp hàng đầu: 请问 (qǐngwèn = Xin hỏi — câu mở đầu lịch sự nhất!) và 问题 (wèntí = vấn đề, câu hỏi; 没问题 Không vấn đề gì!)!",
+        "story_vi": "Đưa miệng (口 — Ngày 4) tới bên cánh cửa (门 — Ngày 22) cất tiếng HỎI (问) — vừa Hội ý cực sinh động vừa mượn vần -en từ 门 (mén → wèn)!",
+        "mnemonic_vi": "门 (cánh cửa, 3 nét) bọc 口 (cái miệng, 3 nét) = 6 nét cực dễ nhớ chữ 问 (hỏi)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:問",
+            "note_vi": "Vẽ cái miệng 口 nằm ngay giữa hai cánh cửa 門 (ghé cửa hỏi thăm)."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:問",
+            "note_vi": "Cấu trúc 門 bao trọn 口 rất cân xứng."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:問",
+            "note_vi": "Thuyết văn giải là 'tấn dã' (hỏi han), từ 口 và 門 (kiêm Thanh phù)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:問",
+            "note_vi": "Phồn thể 問 (11 nét: 門 + 口)."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:问",
+            "note_vi": "Giản thể rút 門 thành 门, còn đúng 6 nét siêu gọn: 门 + 口!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿵门口",
+        "layout_vi": "Bao phía trên (⿵)",
+        "radical_kangxi": {
+          "symbol": "门",
+          "index": 169,
+          "name_vi": "Bộ Môn (cánh cửa, phồn thể 門)"
+        },
+        "components": [
+          {
+            "symbol": "门",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Cánh cửa — vừa gợi bối cảnh 'ghé cửa hỏi' vừa gợi vần -en (mén → wèn)!",
+            "stroke_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "symbol": "口",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Cái miệng cất tiếng đặt câu hỏi.",
+            "stroke_indices": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_men_门",
+        "phonetic_family_examples": [
+          "门",
+          "们",
+          "问",
+          "闻"
+        ],
+        "composition_formula_vi": "Bao phía trên (⿵): 门 (cửa, gợi vần -en) + 口 (miệng) = hỏi thăm.",
+        "formula_short_vi": "门 (cửa, vần -en) + 口 (miệng) → 问",
+        "composition_method_vi": "BỘ BA HỌ 门 ĐÃ HOÀN THIỆN: 门 (mén cửa) · 们 (men số nhiều) · 间 (jiān ở giữa/phòng) · 问 (wèn hỏi)! Nhớ cặp vàng: 请问… (Xin hỏi...) & 没问题！(Không vấn đề gì!).",
+        "compound_words": [
+          {
+            "word": "请问",
+            "pinyin": "qǐngwèn",
+            "han_viet": "thỉnh vấn",
+            "meaning_vi": "xin hỏi (mở lời lịch sự)",
+            "breakdown_vi": "请 (xin mời) + 问 (hỏi)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "问题",
+            "pinyin": "wèntí",
+            "han_viet": "vấn đề",
+            "meaning_vi": "vấn đề, câu hỏi",
+            "breakdown_vi": "问 (hỏi) + 题 (đề mục)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "间",
+          "门",
+          "同"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Động từ (hỏi, hỏi thăm)",
+        "usage_notes_vi": "Trước khi hỏi đường, hỏi giờ, hỏi giá bất kỳ ai ở Trung Quốc, luôn mở đầu bằng 请问 (Qǐngwèn...) — đảm bảo người bản xứ nhiệt tình giúp ngay!",
+        "example_sentences": [
+          {
+            "zh": "请问，去天安门怎么走？",
+            "pinyin": "Qǐngwèn, qù Tiān'ānmén zěnme zǒu?",
+            "meaning_vi": "Xin hỏi, đi Thiên An Môn đi đường nào ạ?",
+            "grammar_note_vi": "请问 = Xin hỏi..."
+          },
+          {
+            "zh": "没问题，这件事交给我吧！",
+            "pinyin": "Méi wèntí, zhè jiàn shì jiāo gěi wǒ ba!",
+            "meaning_vi": "Không vấn đề gì, việc này cứ giao cho tôi!",
+            "grammar_note_vi": "没问题 = không vấn đề gì / OK ngay!"
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 6,
+        "stroke_order_rules_vi": "Ngoài trước trong sau: 门 (chấm → sổ trái → ngang gập móc phải) → 口 (3 nét nằm gọn chính giữa).",
+        "applied_rule_ids": [
+          "ngoai_truoc_trong_sau",
+          "vao_truoc_dong_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "话",
+      "traditional": "話",
+      "hsk_level": 1,
+      "meaning_vi_short": "Lời nói, câu nói, tiếng nói (说话, 电话, 普通话)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_24",
+        "day": 24,
+        "prerequisites": [
+          "口",
+          "说"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "huà",
+        "pinyin_numbered": "hua4",
+        "tone": 4,
+        "initial": "h",
+        "final": "ua",
+        "han_viet": "Thoại",
+        "han_viet_example_vi": "điện thoại (电话), hội thoại, đối thoại",
+        "vietnamese_pronunciation_tip": "Âm h ma sát nhẹ cuống họng; vần -ua đọc tròn 'u-a'; thanh 4 rơi mạnh dứt khoát.",
+        "ytenx_sound_bridge": "Thanh mẫu Hạp (匣母) hợp khẩu sang Phổ thông là h- (huà) và Hán-Việt là th- (thoại)."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Ghép 讠/言 (lời nói) bên trái làm Nghĩa phù và 舌 (shé — cái lưỡi vươn ra khỏi miệng 口, vốn là phần rút từ 𠯑 gợi âm cổ) bên phải → lời nói thốt ra từ đầu lưỡi = LỜI NÓI, HỘI THOẠI!",
+        "meaning_evolution_vi": "Mở khóa hàng loạt từ giao tiếp thiết yếu: 说话 (nói chuyện), 电话 (điện thoại), 打电话 (gọi điện thoại), 普通话 (tiếng Phổ thông Trung Quốc)!",
+        "story_vi": "Lời nói (讠) thốt ra từ cái lưỡi (舌 = 千 trên 口) → LỜI NÓI, CÂU THOẠI (话)!",
+        "mnemonic_vi": "讠 (lời nói, 2 nét) + 舌 (cái lưỡi: phẩy + 十 + 口 = 6 nét) = 8 nét cực dễ nhớ chữ 话 (lời nói / 电话)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Giáp cốt của 話."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa phổ biến trong Kim văn."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:話",
+            "note_vi": "Thuyết văn giải là 'hợp hội thiện ngôn dã' (lời nói tốt đẹp), trái 言 phải 𠯑/舌."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:話",
+            "note_vi": "Phần phải ổn định thành 舌 (cái lưỡi), phồn thể 話 (13 nét)."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:话",
+            "note_vi": "Giản thể rút 言 thành 讠, còn đúng 8 nét: 讠 (2 nét) + 舌 (6 nét)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰讠舌",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "言",
+          "index": 149,
+          "name_vi": "Bộ Ngôn (lời nói, giản thể 讠)"
+        },
+        "components": [
+          {
+            "symbol": "讠",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Lời nói — chỉ lời phát biểu, ngôn từ.",
+            "stroke_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "symbol": "舌",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Cái lưỡi (phẩy + 十 + 口) — vừa gợi cơ quan phát âm vừa là dạng rút từ Thanh phù cổ 𠯑.",
+            "stroke_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_she_舌",
+        "phonetic_family_examples": [
+          "话",
+          "活",
+          "甜"
+        ],
+        "composition_formula_vi": "Trái–Phải (⿰): 讠 (lời nói) + 舌 (cái lưỡi, rút từ Thanh phù cổ) = lời nói, thoại.",
+        "formula_short_vi": "讠 (lời nói) + 舌 (cái lưỡi) → 话 (8 nét)",
+        "composition_method_vi": "Học mảnh 舌 (6 nét — cái lưỡi) mở khóa luôn 活 (huó — sống/cuộc sống 生活: 氵+舌) và 甜 (tián — ngọt: 舌+甘)! Ghép ngay 电话 (điện thoại) và 打电话 (gọi điện thoại)!",
+        "compound_words": [
+          {
+            "word": "电话",
+            "pinyin": "diànhuà",
+            "han_viet": "điện thoại",
+            "meaning_vi": "điện thoại, cuộc gọi",
+            "breakdown_vi": "电 (điện) + 话 (lời nói)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "普通话",
+            "pinyin": "Pǔtōnghuà",
+            "han_viet": "Phổ thông thoại",
+            "meaning_vi": "tiếng Phổ thông Trung Quốc",
+            "breakdown_vi": "普通 (phổ thông) + 话 (tiếng nói)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "活",
+          "语",
+          "说"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (lời nói, tiếng nói)",
+        "usage_notes_vi": "Gọi điện thoại trong tiếng Trung dùng động từ 打 (đánh/bấm): 打电话 (gọi điện thoại), 给妈妈打电话 (gọi điện cho mẹ)!",
+        "example_sentences": [
+          {
+            "zh": "请问，你的电话号码是多少？",
+            "pinyin": "Qǐngwèn, nǐ de diànhuà hàomǎ shì duōshao?",
+            "meaning_vi": "Xin hỏi, số điện thoại của bạn là bao nhiêu?",
+            "grammar_note_vi": "电话号码 = số điện thoại."
+          },
+          {
+            "zh": "你的普通话说得非常标准！",
+            "pinyin": "Nǐ de Pǔtōnghuà shuō de fēicháng biāozhǔn!",
+            "meaning_vi": "Tiếng Phổ thông của bạn nói rất chuẩn!",
+            "grammar_note_vi": "普通话 = tiếng Phổ thông."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 8,
+        "stroke_order_rules_vi": "Trái trước phải sau: 讠 (2 nét) → 舌 (phẩy ngang ngắn → ngang → sổ dọc → 口 3 nét dưới).",
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "tren_truoc_duoi_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "文",
+      "traditional": "文",
+      "hsk_level": 1,
+      "meaning_vi_short": "Chữ viết, văn hóa, ngôn ngữ (中文, 文化)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_24",
+        "day": 24,
+        "prerequisites": [
+          "这"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "wén",
+        "pinyin_numbered": "wen2",
+        "tone": 2,
+        "initial": "w",
+        "final": "en",
+        "han_viet": "Văn",
+        "han_viet_example_vi": "văn hóa, văn học, Trung văn (中文)",
+        "vietnamese_pronunciation_tip": "Âm w tròn môi; vần -en đọc 'ân'; thanh 2 đi lên.",
+        "ytenx_sound_bridge": "Thanh mẫu Vi (微母) sang Phổ thông là w- (wén) và Hán-Việt là v- (văn), giống 问 wèn/vấn, 晚 wǎn/vãn!"
+      },
+      "etymology": {
+        "luc_thu": "tuong_hinh",
+        "luc_thu_label_vi": "Tượng hình (Vẽ dáng vật)",
+        "original_meaning_vi": "Giáp cốt văn vẽ một người đứng dang tay với HOA VĂN XĂM TRÊN NGỰC (hình chữ X hoặc trái tim) — nghĩa gốc là 'hoa văn, nét vẽ trang trí' (sau nhánh hoa văn thêm 纟 thành 纹)!",
+        "meaning_evolution_vi": "Từ 'hoa văn nét vẽ' mở rộng thành 'chữ viết' (文字 văn tự), 'ngôn ngữ viết' (中文 tiếng Trung, 英文 tiếng Anh) và 'văn hóa, văn minh' (文化, 文明)!",
+        "story_vi": "Chấm đầu + nét ngang vai + hai nét phẩy mác bắt chéo nhau như hoa văn trên áo → nét đẹp chữ viết và VĂN HÓA (文)!",
+        "mnemonic_vi": "Chỉ 4 nét siêu dễ (đã thấy bên trong chữ 这 Ngày 8!): chấm đỉnh → ngang → phẩy → mác = 文 (văn)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:文",
+            "note_vi": "Vẽ hình người đứng chính diện có hoa văn hình thoi hoặc chữ X trước ngực."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:文",
+            "note_vi": "Hình người giữ gọn phần vai ngang và hoa văn bắt chéo giữa ngực."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:文",
+            "note_vi": "Thuyết văn giải là 'thác họa dã' (nét vẽ đan chéo tạo hoa văn)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:文",
+            "note_vi": "Thu gọn thành 4 nét chuẩn: chấm, ngang, phẩy, mác."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:文",
+            "note_vi": "4 nét cực đẹp; ghép 中+文 = 中文 (tiếng Trung), 英+文 = 英文 (tiếng Anh)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "文",
+        "layout_vi": "Chữ đơn (không tách tiếp)",
+        "radical_kangxi": {
+          "symbol": "文",
+          "index": 67,
+          "name_vi": "Bộ Văn (hoa văn, chữ viết)"
+        },
+        "components": [
+          {
+            "symbol": "文",
+            "role": "iconic",
+            "role_label_vi": "Hình vẽ gốc (Tượng hình)",
+            "meaning_or_sound_vi": "Người có hoa văn trước ngực — gợi nghĩa nét vẽ, chữ viết, văn hóa.",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_wen_文",
+        "phonetic_family_examples": [
+          "文",
+          "纹",
+          "蚊"
+        ],
+        "composition_formula_vi": "4 nét (chấm → ngang → phẩy → mác) từ hình hoa văn trên ngực người cổ.",
+        "formula_short_vi": "Chữ gốc Tượng hình (4 nét — văn tự)",
+        "composition_method_vi": "Đặt cạnh 语: 中文 = 汉语 (tiếng Trung), 英文 = 英语 (tiếng Anh), 越南文 = 越南语 (tiếng Việt — 文 hơi thiên về chữ viết/văn bản). Ghép 文化 = văn hóa!",
+        "compound_words": [
+          {
+            "word": "中文",
+            "pinyin": "Zhōngwén",
+            "han_viet": "Trung văn",
+            "meaning_vi": "tiếng Trung Quốc",
+            "breakdown_vi": "中 (Trung) + 文 (văn tự)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "文化",
+            "pinyin": "wénhuà",
+            "han_viet": "văn hóa",
+            "meaning_vi": "văn hóa",
+            "breakdown_vi": "文 (văn) + 化 (giáo hóa)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "六",
+          "交",
+          "这"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (chữ viết, văn hóa, ngôn ngữ)",
+        "usage_notes_vi": "Câu hỏi quen thuộc nhất khi du lịch/làm việc: 请问有中文菜单吗？(Xin hỏi có thực đơn tiếng Trung không?).",
+        "example_sentences": [
+          {
+            "zh": "我对中国传统文化很感兴趣。",
+            "pinyin": "Wǒ duì Zhōngguó chuántǒng wénhuà hěn gǎn xìngqù.",
+            "meaning_vi": "Tôi rất có hứng thú với văn hóa truyền thống Trung Quốc.",
+            "grammar_note_vi": "文化 = văn hóa."
+          },
+          {
+            "zh": "你会写中文名字吗？",
+            "pinyin": "Nǐ huì xiě Zhōngwén míngzi ma?",
+            "meaning_vi": "Bạn có biết viết tên tiếng Trung không?",
+            "grammar_note_vi": "中文 = tiếng Trung."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 4,
+        "stroke_order_rules_vi": "Trên trước dưới sau, phẩy trước mác sau: Chấm đỉnh → Ngang rộng → Phẩy dài xuống trái → Mác dài sang phải.",
+        "applied_rule_ids": [
+          "tren_truoc_duoi_sau",
+          "phay_truoc_mac_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "电",
+      "traditional": "電",
+      "hsk_level": 1,
+      "meaning_vi_short": "Điện, tia chớp; thiết bị điện tử (电话, 电脑, 电影)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_24",
+        "day": 24,
+        "prerequisites": [
+          "日",
+          "话"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "diàn",
+        "pinyin_numbered": "dian4",
+        "tone": 4,
+        "initial": "d",
+        "final": "ian",
+        "han_viet": "Điện",
+        "han_viet_example_vi": "điện thoại, điện ảnh, máy tính (điện não)",
+        "vietnamese_pronunciation_tip": "Âm d KHÔNG bật hơi; vần -ian đọc 'i-en' (di-en); thanh 4 rơi mạnh (đọc giống hệt 店 diàn!).",
+        "ytenx_sound_bridge": "Thanh mẫu Định (定母) khứ thanh sang Phổ thông là d- (diàn) và Hán-Việt là đ- (điện)!"
+      },
+      "etymology": {
+        "luc_thu": "tuong_hinh",
+        "luc_thu_label_vi": "Tượng hình (Vẽ dáng vật)",
+        "original_meaning_vi": "Giáp cốt văn vẽ một TIA SÉT NGOẰN NGOÈO xé bầu trời (chữ cổ 申); từ Kim văn thêm bộ 雨 (mưa) ở trên thành phồn thể 電 (mưa + sét = tia chớp); giản thể 电 bỏ 雨 giữ đúng hình khung tia chớp phóng cong 5 nét!",
+        "meaning_evolution_vi": "Từ 'tia chớp trong cơn mưa' trở thành chìa khóa cho MỌI THIẾT BỊ CÔNG NGHỆ HIỆN ĐẠI: 电话 (điện thoại), 电脑 (máy tính), 电影 (phim), 电视 (tivi), 充电 (sạc pin)!",
+        "story_vi": "Khung chữ 日 bị một tia chớp ngoằn ngoèo (sổ cong móc 乚) đánh xuyên qua chính giữa → dòng ĐIỆN / tia chớp (电 — 5 nét)!",
+        "mnemonic_vi": "Chữ 日 (4 nét) bị tia chớp sổ cong móc đánh xuyên từ đỉnh xuống đáy cong vút sang phải = 电 (5 nét — điện)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:電",
+            "note_vi": "Vẽ tia sét 申 ngoằn ngoèo phóng giữa không trung."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:電",
+            "note_vi": "Thêm bộ 雨 (mưa giông) lên trên tia sét 申 thành 電."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:電",
+            "note_vi": "Thuyết văn giải là 'âm dương kích diệu dã' (tia chớp), trên 雨 dưới 申."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:電",
+            "note_vi": "Phồn thể 電 (13 nét: 雨 + 电); nét đuôi tia sét cong móc sang phải."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:电",
+            "note_vi": "Giản thể bỏ 雨 còn đúng 5 nét siêu gọn 电 (tia sét 申 uốn cong đuôi)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "电",
+        "layout_vi": "Chữ đơn (không tách tiếp)",
+        "radical_kangxi": {
+          "symbol": "田",
+          "index": 102,
+          "name_vi": "Bộ Điền (giản thể từ 電 = 雨 + 电)"
+        },
+        "components": [
+          {
+            "symbol": "电",
+            "role": "iconic",
+            "role_label_vi": "Hình vẽ gốc (Tượng hình)",
+            "meaning_or_sound_vi": "Tia chớp phóng ngoằn ngoèo (giản thể 5 nét bỏ bộ 雨 từ phồn thể 電).",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "phonetic_series_id": null,
+        "phonetic_family_examples": [],
+        "composition_formula_vi": "Giản thể 5 nét từ 電 (hình tia sét) = điện, thiết bị điện tử.",
+        "formula_short_vi": "Khung 日 + tia sét cong móc → 电 (5 nét)",
+        "composition_method_vi": "HỌC 1 CHỮ 电 MỞ KHÓA 5 TỪ HIỆN ĐẠI MỖI NGÀY: 电话 (điện thoại), 电脑 (máy tính — 'bộ não điện'), 电影 (phim — 'bóng điện'), 电视 (tivi), 充电 (sạc pin — 充电宝 sạc dự phòng)!",
+        "compound_words": [
+          {
+            "word": "电脑",
+            "pinyin": "diànnǎo",
+            "han_viet": "điện não",
+            "meaning_vi": "máy vi tính",
+            "breakdown_vi": "电 (điện) + 脑 (bộ não)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "电影",
+            "pinyin": "diànyǐng",
+            "han_viet": "điện ảnh",
+            "meaning_vi": "phim điện ảnh",
+            "breakdown_vi": "电 (điện) + 影 (hình bóng)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "由",
+          "甲",
+          "申"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (điện, tia chớp, điện tử)",
+        "usage_notes_vi": "Hết pin khi đi du lịch Trung Quốc? Chỉ cần nhớ 2 từ: 没电了 (hết pin rồi!) và 充电 (sạc pin)!",
+        "example_sentences": [
+          {
+            "zh": "我的手机没电了，可以借一下充电器吗？",
+            "pinyin": "Wǒ de shǒujī méidiàn le, kěyǐ jiè yíxià chōngdiànqì ma?",
+            "meaning_vi": "Điện thoại tôi hết pin rồi, có thể mượn cục sạc một chút không?",
+            "grammar_note_vi": "没电了 = hết pin rồi!"
+          },
+          {
+            "zh": "晚上我们一起看电影吧。",
+            "pinyin": "Wǎnshang wǒmen yìqǐ kàn diànyǐng ba.",
+            "meaning_vi": "Tối nay chúng mình cùng xem phim nhé.",
+            "grammar_note_vi": "看电影 = xem phim."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 5,
+        "stroke_order_rules_vi": "Sổ trái → Ngang gập phải → Ngang giữa → Ngang đáy → Sổ cong móc dài từ đỉnh xuyên giữa xuống đáy cong sang phải.",
+        "applied_rule_ids": [
+          "ngoai_truoc_trong_sau",
+          "vao_truoc_dong_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "机",
+      "traditional": "機",
+      "hsk_level": 1,
+      "meaning_vi_short": "Máy móc, cơ hội, máy bay (手机, 飞机, 机场, 机会)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_24",
+        "day": 24,
+        "prerequisites": [
+          "木",
+          "几"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "jī",
+        "pinyin_numbered": "ji1",
+        "tone": 1,
+        "initial": "j",
+        "final": "i",
+        "han_viet": "Cơ",
+        "han_viet_example_vi": "cơ hội, cơ khí, phi cơ (máy bay), thủ cơ (điện thoại)",
+        "vietnamese_pronunciation_tip": "Âm j không bật hơi (đầu lưỡi sát răng dưới); thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Thanh mẫu Kiến (見母) trước i ngạc hóa thành j- ở Phổ thông (jī), Hán-Việt giữ âm gốc c-/k- (cơ)!"
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Phồn thể 機 ghép 木 (gỗ — khung máy dệt bằng gỗ thời cổ!) bên trái làm Nghĩa phù và 幾 (jī — Thanh phù, giản thể thay bằng 几 2 nét!) bên phải → cỗ MÁY MÓC tinh vi & CƠ HỘI!",
+        "meaning_evolution_vi": "Mở khóa toàn bộ từ vựng công nghệ và du lịch: 手机 (điện thoại di động), 飞机 (máy bay), 机场 (sân bay), 司机 (tài xế), 机会 (cơ hội)!",
+        "story_vi": "Khung gỗ chế máy (木 — Ngày 1) + chữ 几 (jǐ/jī — Ngày 13, gợi âm chuẩn jī!) → cỗ MÁY hiện đại (机 — chỉ 6 nét siêu gọn)!",
+        "mnemonic_vi": "木 (gỗ, 4 nét) + 几 (2 nét gợi âm jī) = 6 nét cực gọn chữ 机 (máy móc: 手机, 飞机, 机场)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Giáp cốt của 機."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa phổ biến trong Kim văn."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:機",
+            "note_vi": "Thuyết văn giải là 'chủ phát vị chi cơ' (lẫy bật của máy/nỏ bằng gỗ), gồm 木 + 幾."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:機",
+            "note_vi": "Phồn thể 機 (16 nét); dân gian từ thời Tống – Nguyên đã rút 幾 thành 几."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:机",
+            "note_vi": "Giản thể 6 nét cực đẹp: 木 (4 nét trái) + 几 (2 nét phải)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰木几",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "木",
+          "index": 75,
+          "name_vi": "Bộ Mộc (gỗ)"
+        },
+        "components": [
+          {
+            "symbol": "木",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Gỗ — máy dệt và cơ cấu máy móc thời xưa làm từ gỗ.",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "symbol": "几",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Thanh phù chuẩn Mức 1 (jǐ/jī → jī — rút gọn từ 幾 trong phồn thể 機!).",
+            "stroke_indices": [
+              4,
+              5
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_ji_几",
+        "phonetic_family_examples": [
+          "几",
+          "机",
+          "肌"
+        ],
+        "composition_formula_vi": "Trái–Phải (⿰): 木 (khung gỗ) + 几 (Thanh phù jī) = máy móc, cơ hội.",
+        "formula_short_vi": "木 (gỗ/máy) + 几 (âm jī) → 机 (6 nét)",
+        "composition_method_vi": "Đoán âm Mức 1 siêu chuẩn: 木 + 几 = 机 (jī)! Nhớ 4 từ sống còn: 手机 (điện thoại), 飞机 (máy bay), 机场 (sân bay), 机会 (cơ hội)!",
+        "compound_words": [
+          {
+            "word": "手机",
+            "pinyin": "shǒujī",
+            "han_viet": "thủ cơ",
+            "meaning_vi": "điện thoại di động",
+            "breakdown_vi": "手 (tay) + 机 (máy)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "飞机",
+            "pinyin": "fēijī",
+            "han_viet": "phi cơ",
+            "meaning_vi": "máy bay",
+            "breakdown_vi": "飞 (bay) + 机 (máy)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "几",
+          "朵",
+          "极"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (máy móc, máy bay, cơ hội)",
+        "usage_notes_vi": "Đi du lịch bằng đường hàng không gặp liên tục: 坐飞机 (đi máy bay), 机场 (sân bay), 机票 (vé máy bay)!",
+        "example_sentences": [
+          {
+            "zh": "我坐飞机去北京出差。",
+            "pinyin": "Wǒ zuò fēijī qù Běijīng chūchāi.",
+            "meaning_vi": "Tôi đi máy bay tới Bắc Kinh công tác.",
+            "grammar_note_vi": "坐飞机 = đi máy bay."
+          },
+          {
+            "zh": "有机会我一定去中国旅游！",
+            "pinyin": "Yǒu jīhuì wǒ yídìng qù Zhōngguó lǚyóu!",
+            "meaning_vi": "Có cơ hội tôi nhất định sẽ đi du lịch Trung Quốc!",
+            "grammar_note_vi": "有机会 = có cơ hội."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 6,
+        "stroke_order_rules_vi": "Trái trước phải sau: 木 (ngang → sổ → phẩy → chấm thu gọn) → 几 (phẩy đứng → ngang gập cong móc).",
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "ngang_truoc_so_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "青",
+      "traditional": "青",
+      "hsk_level": 3,
+      "meaning_vi_short": "Màu xanh (xanh lá/xanh biếc), tuổi trẻ",
+      "pronunciation": {
+        "pinyin": "qīng",
+        "pinyin_numbered": "qing1",
+        "tone": 1,
+        "initial": "q",
+        "final": "ing",
+        "han_viet": "Thanh",
+        "han_viet_example_vi": "thanh niên, thanh xuân, sử xanh (thanh sử)",
+        "vietnamese_pronunciation_tip": "Âm 'q' bật hơi mạnh giống 'ch' nhưng đầu lưỡi ép sát răng dưới (phân biệt với 'j' không bật hơi); thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Thanh mẫu Thanh (清母) bật hơi trước vần 'i' ngạc hóa thành 'q-' trong Phổ thông, còn Hán-Việt thường đọc 'th-' (như 青 qīng/thanh, 请 qǐng/thỉnh, 七 qī/thất)."
+      },
+      "etymology": {
+        "luc_thu": "hoi_y",
+        "luc_thu_label_vi": "Hội ý (và làm Thanh phù cho cả họ chữ lớn)",
+        "original_meaning_vi": "Phía trên là cỏ cây mới mọc (生), phía dưới là hình giếng khoáng vật màu xanh/son (井 → 丹) biểu thị màu xanh tươi tự nhiên.",
+        "meaning_evolution_vi": "Từ 'màu xanh non của cỏ cây/ngọc' → 'tuổi trẻ tràn đầy sức sống' (thanh niên, thanh xuân) → trở thành mảnh gợi âm (Thanh phù) siêu năng suất cho hàng loạt chữ mang vần -ing.",
+        "story_vi": "Cây non (生) mọc lên mang sắc xanh tươi (青) — nhớ chữ này là bạn mở khóa được cả họ chữ 清, 晴, 请, 情, 精.",
+        "mnemonic_vi": "Dạng viết hiện đại biến phần dưới từ 丹 thành 月 để dễ viết, KHÔNG liên quan đến mặt trăng — hãy nhớ đây là gốc màu xanh (Thanh).",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa tìm thấy dạng độc lập rõ ràng trong Giáp cốt văn; xuất hiện rõ từ Kim văn nhà Chu."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:青",
+            "note_vi": "Trên là cây mọc 生, dưới là hình giếng/mỏ khoáng 井 hoặc 丹."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:青",
+            "note_vi": "Ổn định cấu trúc trên 生 dưới 丹 (Thuyết văn giải thích màu xanh phương Đông)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:青",
+            "note_vi": "Lệ biến làm phẳng phần 生 thành 龶 và phần 丹 dần giống 月."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:青",
+            "note_vi": "Viết gọn thành trên 龶 dưới 月 (8 nét)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "hanzi_etymology_dict"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿱龶月",
+        "layout_vi": "Trên – Dưới (⿱)",
+        "radical_kangxi": {
+          "symbol": "青",
+          "index": 174,
+          "name_vi": "Bộ Thanh (màu xanh)"
+        },
+        "components": [
+          {
+            "symbol": "龶",
+            "role": "semantic",
+            "role_label_vi": "Mảnh gợi nghĩa (biến thể của 生)",
+            "meaning_or_sound_vi": "Cỏ cây đâm chồi nảy lộc (xanh tươi)",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "symbol": "月",
+            "role": "corrupted",
+            "role_label_vi": "Biến dạng Lệ biến (gốc là 丹/井)",
+            "meaning_or_sound_vi": "Gốc là hình giếng khoáng chất màu, bị biến nét giống chữ 月 trong Khải thư",
+            "stroke_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_qing_青",
+        "phonetic_family_examples": [
+          "清",
+          "晴",
+          "请",
+          "情",
+          "精"
+        ],
+        "composition_formula_vi": "生 (cây non) + 丹 (khoáng màu) → 青 (Xanh tươi — Thanh · Thanh phù gốc cho cả họ qīng/qíng/qǐng)",
+        "formula_short_vi": "生(龶)+丹→月 · Chữ mẹ âm",
+        "composition_method_vi": "Chữ 青 KHÔNG được tạo từ mảnh dẫn âm khác — chính 青 LÀ 'Chữ mẹ dẫn âm' (Thanh phù) mở khóa 5 chữ Bài 3.1 (清, 晴, 请, 情, 精)! Cấu tạo riêng của 青 là Hội ý Trên–Dưới (⿱): trên là 生 (mầm cây ở Bài 1.2 nén thành 龶) + dưới gốc là 丹 (giếng khoáng màu tạo phẩm xanh, bị Lệ biến viết giống chữ 月 — KHÔNG phải Mặt trăng).",
+        "compound_words": [
+          {
+            "word": "青年",
+            "pinyin": "qīngnián",
+            "han_viet": "thanh niên",
+            "meaning_vi": "thanh niên, người trẻ",
+            "breakdown_vi": "青 (xanh/trẻ) + 年 (tuổi/năm)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "青春",
+            "pinyin": "qīngchūn",
+            "han_viet": "thanh xuân",
+            "meaning_vi": "tuổi thanh xuân",
+            "breakdown_vi": "青 (xanh tươi) + 春 (mùa xuân)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "责",
+          "素"
+        ]
+      },
+      "writing": {
+        "stroke_count": 8,
+        "stroke_order_rules_vi": "Trên trước dưới sau: viết phần trên 龶 (ngang → ngang → sổ → ngang dài) rồi viết phần dưới 月 (4 nét).",
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true,
+        "applied_rule_ids": [
+          "tren_truoc_duoi_sau",
+          "ngang_truoc_so_sau",
+          "vao_truoc_dong_sau"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Tính từ (xanh non, xanh biếc, trẻ trung) / Chữ mẹ Thanh phù",
+        "usage_notes_vi": "Trong tiếng Trung cổ, 青 bao trùm cả màu xanh lá lẫn xanh lam; ngày nay nói màu sắc thường dùng 绿色 (xanh lá) và 蓝色 (xanh dương), còn 青 dùng cho rau xanh/cỏ non/trái cây còn xanh (青菜 rau xanh, 青草 cỏ xanh) và đặc biệt là 'tuổi trẻ' (青年 thanh niên, 青春 thanh xuân). Vai trò lớn nhất cho người mới học: ghi nhớ mặt chữ 青 để đoán ngay vần '-ing' cho 5 chữ ở Bài 3.1!",
+        "example_sentences": [
+          {
+            "zh": "我喜欢吃炒青菜。",
+            "pinyin": "Wǒ xǐhuan chī chǎo qīngcài.",
+            "meaning_vi": "Tôi thích ăn rau xanh xào.",
+            "grammar_note_vi": "青菜 (rau cải xanh / rau lá xanh) là từ đời sống siêu quen thuộc ở quán ăn Trung Quốc."
+          },
+          {
+            "zh": "青年人有很多新想法。",
+            "pinyin": "Qīngniánrén yǒu hěn duō xīn xiǎngfǎ.",
+            "meaning_vi": "Người trẻ tuổi có rất nhiều ý tưởng mới.",
+            "grammar_note_vi": "青年 (thanh niên) mượn hình ảnh mầm cây xanh non (青) chỉ tuổi trẻ."
+          }
+        ]
+      },
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_25",
+        "day": 25,
+        "prerequisites": [
+          "生"
+        ]
+      }
+    },
+    {
+      "char": "清",
+      "traditional": "清",
+      "hsk_level": 3,
+      "meaning_vi_short": "Trong sạch, rõ ràng, thanh toán hết",
+      "pronunciation": {
+        "pinyin": "qīng",
+        "pinyin_numbered": "qing1",
+        "tone": 1,
+        "initial": "q",
+        "final": "ing",
+        "han_viet": "Thanh",
+        "han_viet_example_vi": "thanh khiết, thanh lọc, thanh toán",
+        "vietnamese_pronunciation_tip": "Đọc giống hệt mảnh gợi âm 青 (qīng): bật hơi 'q' mềm ở đầu lưỡi, giữ thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Cùng chuỗi thanh phù 青 (qīng / Thanh): Hán-Việt đọc 'thanh', Phổ thông đọc 'qīng' giữ trọn âm vần '-ing'."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (1 phần gợi NGHĨA + 1 phần gợi ÂM)",
+        "original_meaning_vi": "Dòng nước (氵) trong vắt đến mức nhìn thấy màu xanh trong sáng (青 — vừa gợi âm qīng, vừa gợi cảm giác trong trẻo).",
+        "meaning_evolution_vi": "Từ 'nước trong vắt' → 'sạch sẽ, tinh khiết' → 'rõ ràng rành mạch' (清楚) → 'dọn sạch, thanh toán xong'.",
+        "story_vi": "Lấy mảnh gợi nghĩa Nước (氵) ghép với mảnh gợi âm 青 (qīng) là ra ngay chữ 清 (qīng): nước trong vắt, rõ ràng.",
+        "mnemonic_vi": null,
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa ghi nhận trong Giáp cốt văn."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:清",
+            "note_vi": "Trái là dòng nước chảy 水, phải là thanh phù 青."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:清",
+            "note_vi": "Cấu trúc trái 水 phải 青 rất rõ ràng theo đúng quy tắc Hình thanh."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:清",
+            "note_vi": "Bộ nước 水 bên trái rút gọn thành ba chấm thủy 氵."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:清",
+            "note_vi": "Giản thể và Phồn thể giống nhau: 氵 + 青 (11 nét)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "hanzi_etymology_dict",
+          "zi_tools"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰氵青",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "水",
+          "index": 85,
+          "name_vi": "Bộ Thủy (nước, dạng 3 chấm 氵)"
+        },
+        "components": [
+          {
+            "symbol": "氵",
+            "role": "semantic",
+            "role_label_vi": "Mảnh gợi nghĩa (Nghĩa phù)",
+            "meaning_or_sound_vi": "Nước, chất lỏng, sự trong sạch",
+            "stroke_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "symbol": "青",
+            "role": "phonetic",
+            "role_label_vi": "Mảnh gợi âm (Thanh phù)",
+            "meaning_or_sound_vi": "Gợi âm đọc qīng (và sắc thái trong xanh)",
+            "stroke_indices": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_qing_青",
+        "phonetic_family_examples": [
+          "青",
+          "晴",
+          "请",
+          "情",
+          "精"
+        ],
+        "composition_formula_vi": "氵 (Nước — gợi nghĩa) + 青 (qīng — gợi âm) = 清 (qīng: Nước trong, rõ ràng — Thanh)",
+        "formula_short_vi": "氵(水) + 青 → 清 (qīng)",
+        "composition_method_vi": "Phương pháp Hình thanh chuẩn (Trái Nghĩa – Phải Âm ⿰): gắn mảnh Nước 氵 (biến thể của 水 ở Bài 1.1) bên trái để khóa chủ đề 'nước/trong sạch' + giữ nguyên chữ mẹ 青 (Bài 2.2) bên phải để gợi âm đọc giống hệt qīng (Thanh 1).",
+        "compound_words": [
+          {
+            "word": "清楚",
+            "pinyin": "qīngchu",
+            "han_viet": "thanh sở",
+            "meaning_vi": "rõ ràng, rành mạch",
+            "breakdown_vi": "清 (trong/rõ) + 楚 (rành mạch)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "清洁",
+            "pinyin": "qīngjié",
+            "han_viet": "thanh khiết",
+            "meaning_vi": "sạch sẽ, vệ sinh",
+            "breakdown_vi": "清 (trong sạch) + 洁 (tinh khiết)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "晴",
+          "请",
+          "情"
+        ]
+      },
+      "writing": {
+        "stroke_count": 11,
+        "stroke_order_rules_vi": "Trái trước phải sau: viết 3 chấm thủy 氵 (chấm → chấm → hất) rồi viết trọn mảnh 青 (8 nét).",
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true,
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "tren_truoc_duoi_sau",
+          "ngang_truoc_so_sau"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Tính từ (trong vắt, rõ ràng, sạch sẽ) / Động từ (dọn sạch, thanh toán)",
+        "usage_notes_vi": "Dùng nhiều nhất trong 清楚 (rõ ràng — thường làm bổ ngữ kết quả sau 看/听/说: 听清楚 nghe rõ, 看清楚 nhìn rõ), 清洁 (vệ sinh sạch sẽ), 清茶 (trà thanh/trà nhạt), 清理 (dọn dẹp). Để nói nước sông trong vắt dùng 清澈 (qīngchè).",
+        "example_sentences": [
+          {
+            "zh": "请你说慢一点，我没听清楚。",
+            "pinyin": "Qǐng nǐ shuō màn yìdiǎn, wǒ méi tīng qīngchu.",
+            "meaning_vi": "Xin bạn nói chậm một chút, tôi nghe chưa rõ.",
+            "grammar_note_vi": "听 + 清楚 (nghe rõ) — mẫu câu giao tiếp sinh tồn cực hay dùng khi mới học!"
+          },
+          {
+            "zh": "这里的河水非常清澈。",
+            "pinyin": "Zhèlǐ de héshuǐ fēicháng qīngchè.",
+            "meaning_vi": "Nước sông ở đây vô cùng trong vắt.",
+            "grammar_note_vi": "Cả 河 (sông), 清 (trong) và 澈 (trong suốt) đều mang 3 chấm thủy 氵!"
+          }
+        ]
+      },
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_25",
+        "day": 25,
+        "prerequisites": [
+          "水",
+          "青"
+        ]
+      }
+    },
+    {
+      "char": "晴",
+      "traditional": "晴",
+      "hsk_level": 2,
+      "meaning_vi_short": "Trời nắng, quang đãng (hết mưa)",
+      "pronunciation": {
+        "pinyin": "qíng",
+        "pinyin_numbered": "qing2",
+        "tone": 2,
+        "initial": "q",
+        "final": "ing",
+        "han_viet": "Tình",
+        "han_viet_example_vi": "tình lãng (trời quang nắng đẹp)",
+        "vietnamese_pronunciation_tip": "Cùng âm bật hơi 'q' + vần '-ing' như 青, chỉ đổi lên thanh 2 (đi lên giống dấu sắc nhẹ).",
+        "ytenx_sound_bridge": "Thuộc họ thanh phù 青: thanh mẫu Tùng (從母) chuyển thành 'q-' thanh 2 (Dương bình) trong Phổ thông và 't-' trong Hán-Việt (晴 qíng/tình, 情 qíng/tình)."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (1 phần gợi NGHĨA + 1 phần gợi ÂM)",
+        "original_meaning_vi": "Bầu trời sau cơn mưa mây tan, lộ ra mặt trời (日) và sắc trời xanh trong (青 gợi âm qíng).",
+        "meaning_evolution_vi": "Giữ nguyên nghĩa cốt lõi từ cổ tới nay: trời tạnh mưa, quang đãng, nắng đẹp.",
+        "story_vi": "Chỉ cần đổi mảnh Nước (氵) của chữ 清 thành mảnh Mặt trời (日) bên cạnh 青 là ra ngay 晴 (qíng): trời nắng quang đãng.",
+        "mnemonic_vi": null,
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa xuất hiện dạng 晴 trong Giáp cốt văn."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chữ cổ trước thời Hán dùng chữ 夝 (trăng sao quang) thay cho trời quang."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:tieu_trien:晴",
+            "note_vi": "Hình thái cổ 夝 dần chuyển sang dùng bộ 日 (mặt trời) + 青 cho dễ nhận."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:晴",
+            "note_vi": "Ổn định cấu trúc Hình thanh trái 日 phải 青."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:晴",
+            "note_vi": "Giản thể và Phồn thể giống nhau: 日 + 青 (12 nét)."
+          }
+        ],
+        "sources": [
+          "cuhk_multi_function",
+          "zdic",
+          "hanzi_etymology_dict"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰日青",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "日",
+          "index": 72,
+          "name_vi": "Bộ Nhật (mặt trời)"
+        },
+        "components": [
+          {
+            "symbol": "日",
+            "role": "semantic",
+            "role_label_vi": "Mảnh gợi nghĩa (Nghĩa phù)",
+            "meaning_or_sound_vi": "Mặt trời, thời tiết nắng sáng",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "symbol": "青",
+            "role": "phonetic",
+            "role_label_vi": "Mảnh gợi âm (Thanh phù)",
+            "meaning_or_sound_vi": "Gợi âm đọc qíng (cùng họ 青)",
+            "stroke_indices": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_qing_青",
+        "phonetic_family_examples": [
+          "青",
+          "清",
+          "请",
+          "情",
+          "精"
+        ],
+        "composition_formula_vi": "日 (Mặt trời — gợi nghĩa) + 青 (qīng/qíng — gợi âm) = 晴 (qíng: Trời nắng quang — Tình)",
+        "formula_short_vi": "日 + 青 → 晴 (qíng)",
+        "composition_method_vi": "Phương pháp Hình thanh (Trái Nghĩa – Phải Âm ⿰): thay mảnh 氵 của 清 bằng mảnh Mặt trời 日 (Bài 1.1) để chuyển nghĩa sang 'thời tiết nắng quang', vẫn giữ chữ mẹ 青 bên phải giữ trọn vần -ing (chỉ đổi sang thanh 2 qíng). Chú ý phân biệt với 睛 (mắt = 目 + 青)!",
+        "compound_words": [
+          {
+            "word": "晴天",
+            "pinyin": "qíngtiān",
+            "han_viet": "tình thiên",
+            "meaning_vi": "ngày nắng, trời quang",
+            "breakdown_vi": "晴 (nắng quang) + 天 (trời/ngày)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "清",
+          "情",
+          "睛"
+        ]
+      },
+      "writing": {
+        "stroke_count": 12,
+        "stroke_order_rules_vi": "Trái trước phải sau: viết bộ 日 (4 nét) thu gọn bên trái, sau đó viết trọn mảnh 青 (8 nét) bên phải.",
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true,
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "vao_truoc_dong_sau",
+          "tren_truoc_duoi_sau"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Tính từ (trời nắng quang đãng, tạnh mưa)",
+        "usage_notes_vi": "Chuyên dùng để tả thời tiết nắng ráo, không mây mưa: 晴天 (ngày nắng), 晴朗 (nắng đẹp quang đãng), 天晴了 (trời hửng nắng/tạnh mưa rồi). Không dùng 晴 để tả 'nắng gắt/nóng' (khi nóng nói 热 rè hoặc 太阳很大).",
+        "example_sentences": [
+          {
+            "zh": "今天是晴天，很适合去跑步。",
+            "pinyin": "Jīntiān shì qíngtiān, hěn shìhé qù pǎobù.",
+            "meaning_vi": "Hôm nay là ngày nắng đẹp, rất thích hợp đi chạy bộ.",
+            "grammar_note_vi": "晴天 (ngày nắng) = 晴 + 天; câu nối luôn sang chữ 跑 (chạy) ở Bài 3.2."
+          },
+          {
+            "zh": "雨停了，天慢慢晴了。",
+            "pinyin": "Yǔ tíng le, tiān mànmàn qíng le.",
+            "meaning_vi": "Mưa tạnh rồi, trời dần hửng nắng rồi.",
+            "grammar_note_vi": "天晴了 diễn tả sự chuyển biến trạng thái thời tiết từ mưa sang quang."
+          }
+        ]
+      },
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_25",
+        "day": 25,
+        "prerequisites": [
+          "日",
+          "青"
+        ]
+      }
+    },
+    {
+      "char": "请",
+      "traditional": "請",
+      "hsk_level": 1,
+      "meaning_vi_short": "Mời, xin, vui lòng (lịch sự)",
+      "pronunciation": {
+        "pinyin": "qǐng",
+        "pinyin_numbered": "qing3",
+        "tone": 3,
+        "initial": "q",
+        "final": "ing",
+        "han_viet": "Thỉnh",
+        "han_viet_example_vi": "thỉnh cầu, thỉnh giáo, thỉnh thoảng",
+        "vietnamese_pronunciation_tip": "Bật hơi 'q' mềm giống 青 nhưng hạ giọng trầm ở thanh 3 (võng xuống giống dấu hỏi nhẹ).",
+        "ytenx_sound_bridge": "Thanh mẫu Thanh (清母) + thanh Thượng trong Quảng Vận chuyển thành 'q-' thanh 3 (qǐng) và Hán-Việt 'th-' thanh hỏi/ngã (thỉnh)."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (1 phần gợi NGHĨA + 1 phần gợi ÂM)",
+        "original_meaning_vi": "Dùng lời nói (言 → 讠) để bày tỏ ý cầu xin, thăm hỏi hay trân trọng mời mọc; mảnh 青 giữ vai trò gợi âm qǐng.",
+        "meaning_evolution_vi": "Từ 'bẩm báo, thỉnh cầu' trong triều đình xưa → 'mời lịch sự, xin phép' trong giao tiếp hằng ngày (请问 xin hỏi, 请坐 mời ngồi).",
+        "story_vi": "Mở lời nói lịch sự (讠) ghép cùng mảnh gợi âm 青 (qīng/qǐng) là có ngay chữ 请 (Thỉnh): mời, xin vui lòng.",
+        "mnemonic_vi": null,
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa ghi nhận chữ 請 trong Giáp cốt văn."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:請",
+            "note_vi": "Xuất hiện trên đồ đồng Tây Chu với bên trái là 言 (lời nói) và bên phải là 青."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:請",
+            "note_vi": "Thuyết văn giải thích: 請 nghĩa là yết kiến, thỉnh cầu; cấu tạo trái 言 phải 青."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:請",
+            "note_vi": "Viết vuông vức rõ hai phần 言 và 青."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:请",
+            "note_vi": "Giản thể rút gọn bộ 言 thành 2 nét 讠 (tổng 10 nét); Phồn thể giữ nguyên 請."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "hanzi_etymology_dict"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰讠青",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "言",
+          "index": 149,
+          "name_vi": "Bộ Ngôn (lời nói, giản thể 讠)"
+        },
+        "components": [
+          {
+            "symbol": "讠",
+            "role": "semantic",
+            "role_label_vi": "Mảnh gợi nghĩa (Nghĩa phù)",
+            "meaning_or_sound_vi": "Lời nói, giao tiếp (biến thể giản thể của 言)",
+            "stroke_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "symbol": "青",
+            "role": "phonetic",
+            "role_label_vi": "Mảnh gợi âm (Thanh phù)",
+            "meaning_or_sound_vi": "Gợi âm đọc qǐng (cùng họ 青)",
+            "stroke_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_qing_青",
+        "phonetic_family_examples": [
+          "青",
+          "清",
+          "晴",
+          "情",
+          "精"
+        ],
+        "composition_formula_vi": "讠 (Lời nói — gợi nghĩa) + 青 (qīng/qǐng — gợi âm) = 请 (qǐng: Mời, xin — Thỉnh)",
+        "formula_short_vi": "讠 + 青 → 请 (qǐng)",
+        "composition_method_vi": "Phương pháp Hình thanh (Trái Nghĩa – Phải Âm ⿰): đổi mảnh bên trái sang bộ Ngôn 讠 (giản thể của 言 — lời nói) để chỉ 'lời mời/lời xin lịch sự', giữ nguyên chữ mẹ 青 bên phải gợi âm qǐng (Thanh 3). Viết gọn bộ 讠 chỉ 2 nét rồi viết 青.",
+        "compound_words": [
+          {
+            "word": "请问",
+            "pinyin": "qǐngwèn",
+            "han_viet": "thỉnh vấn",
+            "meaning_vi": "xin hỏi (câu mở đầu lịch sự)",
+            "breakdown_vi": "请 (xin/mời) + 问 (hỏi)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "请客",
+            "pinyin": "qǐngkè",
+            "han_viet": "thỉnh khách",
+            "meaning_vi": "mời khách, bao ăn/khao bạn",
+            "breakdown_vi": "请 (mời) + 客 (khách)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "清",
+          "情",
+          "晴"
+        ]
+      },
+      "writing": {
+        "stroke_count": 10,
+        "stroke_order_rules_vi": "Trái trước phải sau: viết 讠 (chấm → ngang gập hất, 2 nét) rồi viết trọn mảnh 青 (8 nét).",
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true,
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "tren_truoc_duoi_sau",
+          "ngang_truoc_so_sau"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Động từ (mời, xin phép, vui lòng, đãi/khao)",
+        "usage_notes_vi": "Một trong những chữ lịch sự quan trọng nhất HSK 1, có 3 cách dùng chuẩn: (1) Đứng đầu câu + động từ = 'Xin vui lòng / Mời...' (请坐 mời ngồi, 请进 mời vào, 请问 xin hỏi); (2) Mời ai làm gì: 请 + Người + Động từ (我请你喝茶 tôi mời bạn uống trà); (3) Xin nghỉ: 请假 (qǐngjià xin nghỉ phép).",
+        "example_sentences": [
+          {
+            "zh": "请问，去地铁站怎么走？",
+            "pinyin": "Qǐngwèn, qù dìtiězhàn zěnme zǒu?",
+            "meaning_vi": "Xin hỏi, đi đến ga tàu điện ngầm đi đường nào ạ?",
+            "grammar_note_vi": "请问 (xin hỏi) mở đầu câu hỏi đường hoặc nhờ giúp đỡ cực kỳ lịch sự."
+          },
+          {
+            "zh": "今天我请客，请你喝茶！",
+            "pinyin": "Jīntiān wǒ qǐngkè, qǐng nǐ hēchá!",
+            "meaning_vi": "Hôm nay tôi khao, mời bạn uống trà!",
+            "grammar_note_vi": "请客 = chiêu đãi/trả tiền; 请 + ai + làm gì = mời ai làm gì."
+          }
+        ]
+      },
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_25",
+        "day": 25,
+        "prerequisites": [
+          "青"
+        ]
+      }
+    },
+    {
+      "char": "情",
+      "traditional": "情",
+      "hsk_level": 2,
+      "meaning_vi_short": "Tình cảm, cảm xúc, sự việc",
+      "pronunciation": {
+        "pinyin": "qíng",
+        "pinyin_numbered": "qing2",
+        "tone": 2,
+        "initial": "q",
+        "final": "ing",
+        "han_viet": "Tình",
+        "han_viet_example_vi": "tình cảm, tâm tình, sự tình",
+        "vietnamese_pronunciation_tip": "Đọc giống hệt 晴 (qíng): bật hơi 'q' mềm, vần '-ing', thanh 2 đi lên gọn.",
+        "ytenx_sound_bridge": "Cùng thanh mẫu Tùng (從母) như 晴: Phổ thông đọc 'qíng' thanh 2, Hán-Việt đọc 'tình' — giữ gần trọn sự liên hệ giữa mặt chữ và âm."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (1 phần gợi NGHĨA + 1 phần gợi ÂM)",
+        "original_meaning_vi": "Cảm xúc tự nhiên phát ra từ trái tim/nội tâm con người (忄 — tâm đứng), kết hợp mảnh gợi âm 青 (qíng).",
+        "meaning_evolution_vi": "Từ 'cảm xúc, tình cảm trong lòng' → 'tình hình, sự thật khách quan' (事情 sự việc, 情况 tình huống).",
+        "story_vi": "Đặt trái tim (忄) cạnh mảnh gợi âm 青 (qíng) là ra ngay chữ 情 (Tình): tình cảm và sự tình.",
+        "mnemonic_vi": null,
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa xuất hiện trong Giáp cốt văn."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:情",
+            "note_vi": "Xuất hiện trên thẻ trúc Chiến Quốc với bộ 心 đặt dưới hoặc bên trái 青."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:情",
+            "note_vi": "Ổn định hình thái trái 心 (tâm) phải 青."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:情",
+            "note_vi": "Bộ 心 đứng bên trái thu gọn thành tâm đứng 忄."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:情",
+            "note_vi": "Giản thể và Phồn thể giống nhau: 忄 + 青 (11 nét)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰忄青",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "心",
+          "index": 61,
+          "name_vi": "Bộ Tâm (trái tim, dạng đứng 忄)"
+        },
+        "components": [
+          {
+            "symbol": "忄",
+            "role": "semantic",
+            "role_label_vi": "Mảnh gợi nghĩa (Nghĩa phù)",
+            "meaning_or_sound_vi": "Trái tim, tâm lý, tình cảm (dạng đứng của 心)",
+            "stroke_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "symbol": "青",
+            "role": "phonetic",
+            "role_label_vi": "Mảnh gợi âm (Thanh phù)",
+            "meaning_or_sound_vi": "Gợi âm đọc qíng (cùng họ 青)",
+            "stroke_indices": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_qing_青",
+        "phonetic_family_examples": [
+          "青",
+          "清",
+          "晴",
+          "请",
+          "精"
+        ],
+        "composition_formula_vi": "忄 (Trái tim — gợi nghĩa) + 青 (qīng/qíng — gợi âm) = 情 (qíng: Tình cảm, sự tình — Tình)",
+        "formula_short_vi": "忄 + 青 → 情 (qíng)",
+        "composition_method_vi": "Phương pháp Hình thanh (Trái Nghĩa – Phải Âm ⿰): gắn mảnh Tâm đứng 忄 (biến thể trái của 心 trái tim) để chỉ 'cảm xúc, tình cảm trong lòng' + giữ chữ mẹ 青 bên phải để gợi âm qíng (đọc giống hệt 晴, chỉ khác mảnh gợi nghĩa trái!).",
+        "compound_words": [
+          {
+            "word": "心情",
+            "pinyin": "xīnqíng",
+            "han_viet": "tâm tình",
+            "meaning_vi": "tâm trạng",
+            "breakdown_vi": "心 (trái tim) + 情 (cảm xúc)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "事情",
+            "pinyin": "shìqing",
+            "han_viet": "sự tình",
+            "meaning_vi": "sự việc, công việc",
+            "breakdown_vi": "事 (việc) + 情 (tình huống)",
+            "false_friend_warning_vi": "Trong tiếng Trung 事情 chỉ 'việc, công chuyện' hằng ngày, rộng hơn nghĩa 'sự tình' trong tiếng Việt."
+          }
+        ],
+        "confusable_chars": [
+          "晴",
+          "清",
+          "请"
+        ]
+      },
+      "writing": {
+        "stroke_count": 11,
+        "stroke_order_rules_vi": "Trái trước phải sau: viết 忄 (chấm trái → chấm phải → sổ thẳng, 3 nét) rồi viết trọn mảnh 青 (8 nét).",
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true,
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "giua_truoc_hai_ben_sau",
+          "tren_truoc_duoi_sau"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (tình cảm, tâm trạng, sự việc, tình hình)",
+        "usage_notes_vi": "Không đứng lẻ trong câu mà ghép thành các từ đôi rất thông dụng: 心情 (tâm trạng — 我今天心情很好), 事情 (sự việc/công chuyện — đọc 情 thanh nhẹ 'shìqing'), 感情 (tình cảm), 情况 (tình hình/tình huống), 热情 (nhiệt tình).",
+        "example_sentences": [
+          {
+            "zh": "今天天气好，我的心情也很好。",
+            "pinyin": "Jīntiān tiānqì hǎo, wǒ de xīnqíng yě hěn hǎo.",
+            "meaning_vi": "Hôm nay thời tiết đẹp, tâm trạng của tôi cũng rất tốt.",
+            "grammar_note_vi": "心情 (tâm trạng) kết hợp rất tự nhiên với 很好 (rất tốt) hoặc 不好 (không vui)."
+          },
+          {
+            "zh": "我今天有很多事情要做。",
+            "pinyin": "Wǒ jīntiān yǒu hěn duō shìqing yào zuò.",
+            "meaning_vi": "Hôm nay tôi có rất nhiều việc phải làm.",
+            "grammar_note_vi": "事情 (công việc/sự việc) đọc chữ 情 là thanh nhẹ 'qing'."
+          }
+        ]
+      },
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_25",
+        "day": 25,
+        "prerequisites": [
+          "青"
+        ]
+      }
+    },
+    {
+      "char": "精",
+      "traditional": "精",
+      "hsk_level": 4,
+      "meaning_vi_short": "Tinh túy, tinh xảo, tinh thần",
+      "pronunciation": {
+        "pinyin": "jīng",
+        "pinyin_numbered": "jing1",
+        "tone": 1,
+        "initial": "j",
+        "final": "ing",
+        "han_viet": "Tinh",
+        "han_viet_example_vi": "tinh hoa, tinh thần, tinh xảo",
+        "vietnamese_pronunciation_tip": "Phụ âm 'j' KHÔNG bật hơi (khác với 'q' bật hơi trong 青/清), mặt lưỡi chạm nhẹ ngạc cứng; thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Thanh mẫu Tinh (精母) không bật hơi trước 'i' thành 'j-' (jīng), Hán-Việt giữ âm 't-' (tinh) — giải thích vì sao cùng họ 青 nhưng 精 đọc jīng còn 清 đọc qīng."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (1 phần gợi NGHĨA + 1 phần gợi ÂM)",
+        "original_meaning_vi": "Gạo (米) đã được giã sàng thật trắng sạch, chọn lấy phần hạt ngon nhất — mảnh 青 gợi âm vần -ing và sắc thái thuần khiết.",
+        "meaning_evolution_vi": "Từ 'gạo ngon chọn lọc' → 'phần tinh hoa, tinh xảo nhất' → 'tinh thần, sức sống, sự thông thạo' (精神 tinh thần, 精彩 đặc sắc).",
+        "story_vi": "Chọn lọc những hạt gạo (米) thuần khiết nhất cùng mảnh gợi âm 青 (-ing) tạo thành chữ 精 (Tinh): tinh hoa, tinh xảo.",
+        "mnemonic_vi": null,
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa ghi nhận trong Giáp cốt văn."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa phổ biến ở Kim văn sớm; xuất hiện rõ từ văn tự thời Chiến Quốc – Tần."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:精",
+            "note_vi": "Thuyết văn định nghĩa: 精 là gạo chọn lọc (择米也), trái 米 phải 青."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:精",
+            "note_vi": "Cấu trúc trái 米 phải 青 rõ nét, nét mác của 米 thu ngắn thành chấm."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:精",
+            "note_vi": "Giản thể và Phồn thể giống nhau: 米 + 青 (14 nét)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰米青",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "米",
+          "index": 119,
+          "name_vi": "Bộ Mễ (hạt gạo)"
+        },
+        "components": [
+          {
+            "symbol": "米",
+            "role": "semantic",
+            "role_label_vi": "Mảnh gợi nghĩa (Nghĩa phù)",
+            "meaning_or_sound_vi": "Hạt gạo — gợi nghĩa sàng lọc lấy phần tinh túy nhất",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "symbol": "青",
+            "role": "phonetic",
+            "role_label_vi": "Mảnh gợi âm (Thanh phù)",
+            "meaning_or_sound_vi": "Gợi vần -ing (jīng, cùng họ thanh phù 青)",
+            "stroke_indices": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_qing_青",
+        "phonetic_family_examples": [
+          "青",
+          "清",
+          "晴",
+          "请",
+          "情"
+        ],
+        "composition_formula_vi": "米 (Hạt gạo — gợi nghĩa) + 青 (-ing — gợi âm) = 精 (jīng: Tinh hoa, tinh thần — Tinh)",
+        "formula_short_vi": "米 + 青 → 精 (jīng)",
+        "composition_method_vi": "Phương pháp Hình thanh (Trái Nghĩa – Phải Âm ⿰): ghép mảnh Hạt gạo 米 bên trái (nghĩa gốc: sàng lọc gạo trắng ngon nhất → tinh túy) + chữ mẹ 青 bên phải giữ nguyên vần -ing (chỉ đổi phụ âm đầu từ 'q' bật hơi sang 'j' không bật hơi: jīng — minh họa quy luật thanh mẫu cùng nhóm!).",
+        "compound_words": [
+          {
+            "word": "精神",
+            "pinyin": "jīngshén",
+            "han_viet": "tinh thần",
+            "meaning_vi": "tinh thần, sức sống",
+            "breakdown_vi": "精 (tinh túy) + 神 (thần thái)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "精彩",
+            "pinyin": "jīngcǎi",
+            "han_viet": "tinh thái",
+            "meaning_vi": "đặc sắc, tuyệt vời",
+            "breakdown_vi": "精 (tinh xảo) + 彩 (rực rỡ)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "清",
+          "晴",
+          "睛"
+        ]
+      },
+      "writing": {
+        "stroke_count": 14,
+        "stroke_order_rules_vi": "Trái trước phải sau: viết bộ 米 (6 nét, nét cuối thành chấm) rồi viết trọn mảnh 青 (8 nét).",
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true,
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "ngang_truoc_so_sau",
+          "tren_truoc_duoi_sau"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Tính từ / Danh từ (tinh túy, đặc sắc, tinh thần, tinh xảo)",
+        "usage_notes_vi": "Xuất hiện trong nhiều từ ghép HSK 3–4 có âm Hán-Việt gần như 1-1 với tiếng Việt: 精神 (tinh thần — vừa là danh từ vừa là tính từ 'tỉnh táo/tràn đầy năng lượng'), 精彩 (đặc sắc/tuyệt vời — dùng cho trận đấu, phim, bài diễn thuyết), 精力 (tinh lực/sức lực), 精致 (tinh tế/tinh xảo).",
+        "example_sentences": [
+          {
+            "zh": "昨晚睡得好，今天很有精神。",
+            "pinyin": "Zuówǎn shuì de hǎo, jīntiān hěn yǒu jīngshen.",
+            "meaning_vi": "Tối qua ngủ ngon, hôm nay rất có tinh thần (tỉnh táo).",
+            "grammar_note_vi": "很有精神 (rất tỉnh táo, tràn đầy sức sống) — 精神 trong văn nói thường đọc 神 thanh nhẹ."
+          },
+          {
+            "zh": "这场足球比赛非常精彩！",
+            "pinyin": "Zhè chǎng zúqiú bǐsài fēicháng jīngcǎi!",
+            "meaning_vi": "Trận bóng đá này vô cùng đặc sắc!",
+            "grammar_note_vi": "精彩 chuyên khen màn trình diễn, bộ phim, trận đấu hay bài nói chuyện hấp dẫn."
+          }
+        ]
+      },
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_25",
+        "day": 25,
+        "prerequisites": [
+          "米",
+          "青"
+        ]
+      }
+    },
+    {
+      "char": "气",
+      "traditional": "氣",
+      "hsk_level": 1,
+      "meaning_vi_short": "Không khí, hơi thở, thời tiết (天气), tức giận (生气)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_26",
+        "day": 26,
+        "prerequisites": [
+          "天",
+          "吃"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "qì",
+        "pinyin_numbered": "qi4",
+        "tone": 4,
+        "initial": "q",
+        "final": "i",
+        "han_viet": "Khí",
+        "han_viet_example_vi": "không khí, thời tiết (thiên khí), khí hậu, tức khí",
+        "vietnamese_pronunciation_tip": "Âm q BẬT HƠI mạnh (đầu lưỡi sau răng dưới); thanh 4 rơi mạnh dứt khoát.",
+        "ytenx_sound_bridge": "Thanh mẫu Khê (溪母) trước i ngạc hóa thành q- bật hơi ở Phổ thông (qì), Hán-Việt giữ âm kh- (khí)!"
+      },
+      "etymology": {
+        "luc_thu": "tuong_hinh",
+        "luc_thu_label_vi": "Tượng hình (Vẽ dáng vật)",
+        "original_meaning_vi": "Giáp cốt văn vẽ BA LÀN MÂY/HƠI NƯỚC bay lơ lửng xếp tầng trên không trung (chính là hình gốc 气 — sau phồn thể 氣 thêm chữ 米 gạo để chỉ 'lương thực biếu khách', còn giản thể khôi phục đúng chữ cổ 4 nét 气)!",
+        "meaning_evolution_vi": "Từ 'luồng hơi/mây bay lên' mở rộng thành 'không khí' (空气), 'thời tiết' (天气), 'tức giận' (生气 bốc hỏa trong người), 'khách sáo' (客气 — 不客气 Đừng khách sáo!)!",
+        "story_vi": "Ba đường mây bay lơ lửng (phẩy + ngang + ngang + ngang cong móc) — giản thể khôi phục trọn vẹn hình Tượng hình cổ của LUỒNG KHÍ (气 — 4 nét)!",
+        "mnemonic_vi": "Giống mảnh 乞 trong 吃 nhưng thêm 1 nét ngang ở giữa thành 3 tầng hơi mây bay lên → 4 nét chữ 气 (khí)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:氣",
+            "note_vi": "Vẽ ba đường cong song song biểu thị làn hơi mây bay trên bầu trời."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:氣",
+            "note_vi": "Ba nét mây uốn lượn mềm mại."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:氣",
+            "note_vi": "Thuyết văn giải 气 là 'vân khí dã' (hơi mây bay lên) — 3 tầng nét uốn."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:氣",
+            "note_vi": "Dạng phồn thể thêm 米 thành 氣; dạng cổ 气 vẫn giữ nguyên nghĩa hơi khí."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:气",
+            "note_vi": "Giản thể 4 nét khôi phục đúng hình cổ 气 (phồn thể 氣)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "气",
+        "layout_vi": "Chữ đơn (không tách tiếp)",
+        "radical_kangxi": {
+          "symbol": "气",
+          "index": 84,
+          "name_vi": "Bộ Khí (hơi, không khí)"
+        },
+        "components": [
+          {
+            "symbol": "气",
+            "role": "iconic",
+            "role_label_vi": "Hình vẽ gốc (Tượng hình)",
+            "meaning_or_sound_vi": "Ba làn mây hơi bay lên không trung (4 nét) — chữ gốc của 天气, 生气, 客气.",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "phonetic_series_id": null,
+        "phonetic_family_examples": [],
+        "composition_formula_vi": "Ba làn hơi mây bay lên (phẩy + 2 ngang + ngang gập cong móc) = không khí, hơi.",
+        "formula_short_vi": "Chữ gốc Tượng hình (4 nét — hơi khí)",
+        "composition_method_vi": "BỘ BA TỪ GIAO TIẾP MỖI NGÀY: 天气 (thời tiết), 不客气 (đừng khách sáo — câu đáp chuẩn sau 谢谢!), 生气 (tức giận — nghĩa đen 'nổi cơn khí trong bụng')!",
+        "compound_words": [
+          {
+            "word": "天气",
+            "pinyin": "tiānqì",
+            "han_viet": "thiên khí",
+            "meaning_vi": "thời tiết",
+            "breakdown_vi": "天 (trời) + 气 (khí hậu)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "不客气",
+            "pinyin": "búkèqi",
+            "han_viet": "bất khách khí",
+            "meaning_vi": "không có gì, đừng khách sáo",
+            "breakdown_vi": "不 (đừng) + 客气 (khách sáo)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "乞",
+          "吃",
+          "汽"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (không khí, hơi, khí hậu, cơn giận)",
+        "usage_notes_vi": "Khi ai đó nói 谢谢 (Cảm ơn), đáp ngay 不客气！(Bú kèqi! — Không có gì / Đừng khách sáo!).",
+        "example_sentences": [
+          {
+            "zh": "谢谢你的帮助！— 不客气！",
+            "pinyin": "Xièxie nǐ de bāngzhù! — Bú kèqi!",
+            "meaning_vi": "Cảm ơn sự giúp đỡ của bạn! — Không có gì đâu!",
+            "grammar_note_vi": "谢谢 ↔ 不客气 là cặp lịch sự số 1!"
+          },
+          {
+            "zh": "别生气了，是我不好。",
+            "pinyin": "Bié shēngqì le, shì wǒ bù hǎo.",
+            "meaning_vi": "Đừng giận nữa nhé, là lỗi của tôi.",
+            "grammar_note_vi": "生气 = tức giận."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 4,
+        "stroke_order_rules_vi": "Trên trước dưới sau: Phẩy ngắn → Ngang 1 → Ngang 2 ngắn → Ngang gập cong móc dài sang phải.",
+        "applied_rule_ids": [
+          "tren_truoc_duoi_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "雨",
+      "traditional": "雨",
+      "hsk_level": 1,
+      "meaning_vi_short": "Mưa, cơn mưa (下雨 trời mưa)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_26",
+        "day": 26,
+        "prerequisites": [
+          "一",
+          "气"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "yǔ",
+        "pinyin_numbered": "yu3",
+        "tone": 3,
+        "initial": "y",
+        "final": "u",
+        "han_viet": "Vũ",
+        "han_viet_example_vi": "vũ bão, phong vũ (gió mưa), vũ trụ",
+        "vietnamese_pronunciation_tip": "Âm yu- thực chất là ü tròn môi chu nhỏ ('uy'); thanh 3 hạ trầm rồi nhích lên (đọc giống hệt 语 yǔ!).",
+        "ytenx_sound_bridge": "Thanh mẫu Vân (云母) hợp khẩu sang Phổ thông là y- (yǔ) và Hán-Việt là v- (vũ)!"
+      },
+      "etymology": {
+        "luc_thu": "tuong_hinh",
+        "luc_thu_label_vi": "Tượng hình (Vẽ dáng vật)",
+        "original_meaning_vi": "Giáp cốt văn vẽ một vòm mây trên trời (一 + 冂) với NHỮNG GIỌT MƯA rơi tí tách xuống mặt đất — một trong những chữ Tượng hình đẹp và dễ nhận nhất Hán tự!",
+        "meaning_evolution_vi": "Nghĩa ổn định 100% suốt 3.500 năm: 'mưa' (下雨 trời mưa, 雨伞 cái ô/dù, 雨衣 áo mưa); khi đứng trên đầu chữ ghép làm bộ kiện ⻗ chỉ hiện tượng khí tượng (雪 tuyết, 雷 sấm, 零 số không/sương)!",
+        "story_vi": "Đường chân trời (一) + khung cửa sổ (冂) + 4 giọt nước mưa rơi tí tách qua song cửa (4 chấm trong) → nhìn một lần nhớ mãi chữ 雨 (mưa)!",
+        "mnemonic_vi": "Khung cửa sổ có 4 giọt nước rơi tí tách ở trong → 8 nét tuyệt đẹp chữ 雨 (mưa)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:雨",
+            "note_vi": "Vẽ vạch bầu trời ở trên cùng nhiều giọt mưa rơi thành hàng xuống dưới."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:雨",
+            "note_vi": "Vòm mây trên uốn cong bao lấy những giọt nước mưa rơi đều."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:雨",
+            "note_vi": "Thuyết văn giải là 'thủy tòng vân hạ dã' (nước từ mây rơi xuống)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:雨",
+            "note_vi": "Vuông hóa thành 一 + 冂 + trục sổ giữa + 4 chấm giọt mưa hai bên."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:雨",
+            "note_vi": "8 nét cực trực quan; đứng đầu chữ thu dẹt thành ⻗ (雪 tuyết, 雾 sương mù)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "雨",
+        "layout_vi": "Chữ đơn (không tách tiếp)",
+        "radical_kangxi": {
+          "symbol": "雨",
+          "index": 173,
+          "name_vi": "Bộ Vũ (mưa)"
+        },
+        "components": [
+          {
+            "symbol": "雨",
+            "role": "iconic",
+            "role_label_vi": "Hình vẽ gốc (Tượng hình)",
+            "meaning_or_sound_vi": "Bầu trời và 4 giọt mưa rơi — Nghĩa phù khí tượng (雪 tuyết, 雷 sấm).",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "phonetic_series_id": null,
+        "phonetic_family_examples": [],
+        "composition_formula_vi": "Chữ gốc Tượng hình vẽ 4 giọt mưa rơi xuống từ vòm trời.",
+        "formula_short_vi": "Trời (一) + khung (冂) + 4 giọt mưa → 雨",
+        "composition_method_vi": "Đặt cạnh 两 (7 nét — chứa hai chữ 人 bên trong = số hai) để phân biệt với 雨 (8 nét — chứa trục sổ giữa và 4 chấm mưa = mưa)! Ghép 下雨 (trời mưa), 雨伞 (ô/dù)!",
+        "compound_words": [
+          {
+            "word": "下雨",
+            "pinyin": "xiàyǔ",
+            "han_viet": "hạ vũ",
+            "meaning_vi": "trời mưa",
+            "breakdown_vi": "下 (rơi xuống) + 雨 (mưa)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "雨伞",
+            "pinyin": "yǔsǎn",
+            "han_viet": "vũ tản",
+            "meaning_vi": "cái ô, cây dù che mưa",
+            "breakdown_vi": "雨 (mưa) + 伞 (cái ô)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "两",
+          "雪",
+          "雷"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (mưa)",
+        "usage_notes_vi": "Nói 'trời đang mưa' dùng 下雨 (xiàyǔ — động từ 下 + danh từ 雨): 下大雨了 (Mưa to quá rồi!).",
+        "example_sentences": [
+          {
+            "zh": "今天下午可能会下雨。",
+            "pinyin": "Jīntiān xiàwǔ kěnéng huì xiàyǔ.",
+            "meaning_vi": "Chiều nay có thể sẽ trời mưa.",
+            "grammar_note_vi": "可能 = có thể; 会 = sẽ."
+          },
+          {
+            "zh": "下大雨了，我们打车回去吧。",
+            "pinyin": "Xià dàyǔ le, wǒmen dǎchē huíqù ba.",
+            "meaning_vi": "Mưa to rồi, chúng ta gọi taxi về nhé.",
+            "grammar_note_vi": "下大雨 = mưa to; 打车 = gọi taxi."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 8,
+        "stroke_order_rules_vi": "Ngoài trước trong sau: Ngang trên → Sổ trái → Ngang gập móc phải → Sổ dọc giữa → 2 chấm mưa bên trái → 2 chấm mưa bên phải.",
+        "applied_rule_ids": [
+          "ngoai_truoc_trong_sau",
+          "trai_truoc_phai_sau",
+          "tren_truoc_duoi_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "风",
+      "traditional": "風",
+      "hsk_level": 2,
+      "meaning_vi_short": "Gió, cơn gió; phong cách, phong cảnh (风景)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_26",
+        "day": 26,
+        "prerequisites": [
+          "气",
+          "雨"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "fēng",
+        "pinyin_numbered": "feng1",
+        "tone": 1,
+        "initial": "f",
+        "final": "eng",
+        "han_viet": "Phong",
+        "han_viet_example_vi": "phong cảnh, phong cách, bão (đài phong 台风)",
+        "vietnamese_pronunciation_tip": "Âm f giống 'ph' tiếng Việt; vần -eng ngân âm mũi 'âng'; thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Thanh mẫu Phi (非母) sang Phổ thông là f- (fēng) và Hán-Việt là ph- (phong), giống 分 fēn/phân!"
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Giáp cốt văn mượn hình chim phượng hoàng (鳳 — chim thần gọi gió) để chỉ GIÓ; từ Tiểu triện đổi thành phồn thể 風 ghép 凡 (fán — cánh buồm đón gió, Thanh phù) bao lấy 虫 (côn trùng — người xưa tin gió ấm thổi sinh muôn loài); giản thể 风 rút 虫 thành dấu X (2 nét) cực gọn!",
+        "meaning_evolution_vi": "Từ 'cơn gió thiên nhiên' (刮风 trời nổi gió, 台风 bão) mở rộng thành 'phong cảnh' (风景), 'phong cách' (风格), 'bị cảm gió' (感冒/着凉)!",
+        "story_vi": "Khung cánh buồm căng gió (几 — từ 凡) + hai nét phẩy chấm bắt chéo bên trong (dấu X gió thổi xoáy) → cơn GIÓ (风 — 4 nét siêu nhanh)!",
+        "mnemonic_vi": "Cánh buồm (几 — 2 nét) đón luồng gió chéo (ㄨ — 2 nét) = 4 nét chữ 风 (gió)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:風",
+            "note_vi": "Mượn hình chim phượng có mào đuôi bay lượn (鳳) kèm chữ 凡 gợi âm để chỉ gió."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:風",
+            "note_vi": "Vẫn dùng dạng chim phượng + 凡 biểu thị gió thổi."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:風",
+            "note_vi": "Thuyết văn định hình phồn thể 風 (khung 凡 bao 虫 bên trong)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:風",
+            "note_vi": "Phồn thể 風 (9 nét); thảo thư dân gian viết lõi thành hai nét chéo."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:风",
+            "note_vi": "Giản thể 4 nét siêu gọn 风: 几 (2 nét) + phẩy + chấm chéo (2 nét)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿵几乂",
+        "layout_vi": "Bao phía trên (⿵)",
+        "radical_kangxi": {
+          "symbol": "风",
+          "index": 182,
+          "name_vi": "Bộ Phong (gió, phồn thể 風)"
+        },
+        "components": [
+          {
+            "symbol": "几",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Khung ngoài 2 nét (rút từ 凡 fán — cánh buồm đón gió, gợi âm fēng).",
+            "stroke_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "symbol": "乂",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Hai nét chéo phẩy-chấm bên trong (giản thể thay cho 虫 trong phồn thể 風).",
+            "stroke_indices": [
+              2,
+              3
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_fan_凡",
+        "phonetic_family_examples": [
+          "凡",
+          "风",
+          "枫",
+          "疯"
+        ],
+        "composition_formula_vi": "Bao phía trên (⿵): khung cánh buồm 几 + 2 nét chéo 乂 = gió (giản thể của 風).",
+        "formula_short_vi": "几 (buồm) + 乂 (gió xoáy) → 风 (4 nét)",
+        "composition_method_vi": "Bộ tứ thời tiết đã đủ: 晴天 (trời nắng), 下雨 (trời mưa), 刮风 (trời gió), 天气 (thời tiết)! Ghép 风景 = phong cảnh (đẹp)!",
+        "compound_words": [
+          {
+            "word": "风景",
+            "pinyin": "fēngjǐng",
+            "han_viet": "phong cảnh",
+            "meaning_vi": "phong cảnh, cảnh đẹp",
+            "breakdown_vi": "风 (gió/cảnh sắc) + 景 (cảnh)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "刮风",
+            "pinyin": "guāfēng",
+            "han_viet": "quát phong",
+            "meaning_vi": "trời nổi gió, gió thổi",
+            "breakdown_vi": "刮 (thổi mạnh) + 风 (gió)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "几",
+          "凤",
+          "凡"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (gió, phong cảnh, phong cách)",
+        "usage_notes_vi": "Nói 'trời nổi gió' dùng 刮风 (guāfēng); nói 'gió to' là 风很大 (Gió rất lớn!).",
+        "example_sentences": [
+          {
+            "zh": "今天风很大，出门多穿点衣服。",
+            "pinyin": "Jīntiān fēng hěn dà, chūmén duō chuān diǎn yīfu.",
+            "meaning_vi": "Hôm nay gió rất to, ra ngoài nhớ mặc thêm chút áo nhé.",
+            "grammar_note_vi": "风很大 = gió rất to."
+          },
+          {
+            "zh": "越南的海边风景真美！",
+            "pinyin": "Yuènán de hǎibiān fēngjǐng zhēn měi!",
+            "meaning_vi": "Phong cảnh bờ biển Việt Nam đẹp thật đấy!",
+            "grammar_note_vi": "风景 = phong cảnh."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 4,
+        "stroke_order_rules_vi": "Ngoài trước trong sau: Phẩy đứng trái → Ngang gập cong móc phải → Phẩy dài trong → Chấm dài cắt chéo.",
+        "applied_rule_ids": [
+          "ngoai_truoc_trong_sau",
+          "phay_truoc_mac_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "冷",
+      "traditional": "冷",
+      "hsk_level": 1,
+      "meaning_vi_short": "Lạnh, nguội, lạnh lùng (很冷, 冷水)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_26",
+        "day": 26,
+        "prerequisites": [
+          "水",
+          "今"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "lěng",
+        "pinyin_numbered": "leng3",
+        "tone": 3,
+        "initial": "l",
+        "final": "eng",
+        "han_viet": "Lãnh",
+        "han_viet_example_vi": "lãnh đạm, đông lạnh, tủ lạnh",
+        "vietnamese_pronunciation_tip": "Âm l nhẹ; vần -eng ngân âm mũi 'âng'; thanh 3 hạ trầm rồi nhích lên.",
+        "ytenx_sound_bridge": "Thanh mẫu Lai (來母) giữ âm l- ở cả Phổ thông (lěng) và Hán-Việt (lãnh)."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Ghép 冫 (bộ Băng — HAI CHẤM BĂNG giá, phân biệt với 3 chấm nước 氵!) bên trái làm Nghĩa phù và 令 (lìng — mệnh lệnh) bên phải làm Thanh phù chuẩn Mức 1 (lìng → lěng)!",
+        "meaning_evolution_vi": "Từ 'lạnh buốt như băng' mở rộng thành thời tiết 'lạnh' (今天很冷), đồ ăn/nước 'nguội, đá lạnh' (冷水 nước lạnh, 冰冷 lạnh buốt) và thái độ 'lạnh nhạt' (冷淡)!",
+        "story_vi": "Hai chấm băng giá (冫) + chữ 令 (lìng — giống 今 thêm 1 chấm, gợi âm lěng!) → lạnh buốt như băng = LẠNH (冷)!",
+        "mnemonic_vi": "冫 (2 chấm băng — ít hơn 3 chấm nước 氵 1 chấm vì nước đóng băng co lại!) + 令 (lìng gợi âm lěng) = 冷 (lạnh)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Giáp cốt của 冷."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Kim văn."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:冷",
+            "note_vi": "Thuyết văn giải là 'hàn dã' (lạnh lẽo), trái 冫 (băng) phải 令 (Thanh phù)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:冷",
+            "note_vi": "Ổn định hình trái 冫 (2 chấm băng) phải 令 (5 nét)."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:冷",
+            "note_vi": "7 nét cực rõ Hình thanh: 冫 (2 nét) + 令 (5 nét)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰冫令",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "冫",
+          "index": 15,
+          "name_vi": "Bộ Băng (2 chấm băng giá)"
+        },
+        "components": [
+          {
+            "symbol": "冫",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Bộ Băng (2 chấm băng — gặp trong 冷 lạnh, 冰 đá băng, 冻 đóng băng).",
+            "stroke_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "symbol": "令",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Thanh phù chuẩn (lìng → lěng — giữ nguyên phụ âm l- và đuôi mũi -ng!).",
+            "stroke_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_ling_令",
+        "phonetic_family_examples": [
+          "令",
+          "冷",
+          "零",
+          "铃"
+        ],
+        "composition_formula_vi": "Trái–Phải (⿰): 冫 (băng giá) + 令 (Thanh phù lìng → lěng) = lạnh, nguội.",
+        "formula_short_vi": "冫 (băng) + 令 (âm lìng) → 冷 (lěng)",
+        "composition_method_vi": "Đặt cặp đối lập: 冷 (lạnh — có 2 chấm băng 冫) ↔ 热 (nóng — có 4 chấm lửa 灬)! Phản xạ hình ảnh cực nhanh: băng 冫 thì lạnh, lửa 灬 thì nóng!",
+        "compound_words": [
+          {
+            "word": "冷水",
+            "pinyin": "lěngshuǐ",
+            "han_viet": "lãnh thủy",
+            "meaning_vi": "nước lạnh",
+            "breakdown_vi": "冷 (lạnh) + 水 (nước)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "冷静",
+            "pinyin": "lěngjìng",
+            "han_viet": "lãnh tĩnh",
+            "meaning_vi": "bình tĩnh",
+            "breakdown_vi": "冷 (mát/nguội) + 静 (yên tĩnh)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "令",
+          "今",
+          "冰"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Tính từ (lạnh, nguội)",
+        "usage_notes_vi": "Phân biệt: 冷 (lạnh thời tiết/nước nguội) vs 冰 (bīng — đá lạnh/ướp đá: 冰咖啡 cà phê đá).",
+        "example_sentences": [
+          {
+            "zh": "北京冬天非常冷，你要多穿衣服。",
+            "pinyin": "Běijīng dōngtiān fēicháng lěng, nǐ yào duō chuān yīfu.",
+            "meaning_vi": "Mùa đông Bắc Kinh rất lạnh, bạn phải mặc nhiều áo vào.",
+            "grammar_note_vi": "冬天 = mùa đông."
+          },
+          {
+            "zh": "快吃吧，菜要冷了！",
+            "pinyin": "Kuài chī ba, cài yào lěng le!",
+            "meaning_vi": "Mau ăn đi, thức ăn sắp nguội rồi!",
+            "grammar_note_vi": "冷 với thức ăn nghĩa là 'nguội'."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 7,
+        "stroke_order_rules_vi": "Trái trước phải sau: 冫 (chấm → hất chéo lên) → 令 (phẩy → mác → chấm trên → ngang phẩy → chấm dưới).",
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "phay_truoc_mac_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "热",
+      "traditional": "熱",
+      "hsk_level": 1,
+      "meaning_vi_short": "Nóng, hâm nóng, nhiệt tình (很热, 热水, 热情)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_26",
+        "day": 26,
+        "prerequisites": [
+          "火",
+          "冷"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "rè",
+        "pinyin_numbered": "re4",
+        "tone": 4,
+        "initial": "r",
+        "final": "e",
+        "han_viet": "Nhiệt",
+        "han_viet_example_vi": "nhiệt tình, nhiệt độ, nóng bức",
+        "vietnamese_pronunciation_tip": "Âm r cong đầu lưỡi (không rung mạnh); vần -e đọc 'ơ' mở; thanh 4 rơi mạnh dứt khoát.",
+        "ytenx_sound_bridge": "Thanh mẫu Nhật (日母) sang Phổ thông là r- (rè) và Hán-Việt là nh- (nhiệt), giống 日 rì/nhật, 人 rén/nhân, 肉 ròu/nhục!"
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Ghép 灬 (4 chấm hỏa — biến thể nằm đáy của 火 lửa!) ở dưới làm Nghĩa phù và 执/埶 (shì/yì — hai tay cầm đuốc lửa đốt, Thanh phù cổ) ở trên → sức lửa bừng cháy = NÓNG, NHIỆT!",
+        "meaning_evolution_vi": "Từ 'sức nóng ngọn lửa' mở rộng thành thời tiết 'nóng' (夏天很热), nước/đồ ăn 'nóng ấm' (热水 nước nóng, 热茶 trà nóng) và tính cách 'nhiệt tình, sôi nổi' (热情, 热闹 náo nhiệt)!",
+        "story_vi": "Đỉnh có 执 (bàn tay 扌 cầm nắm viên than 丸 đang cháy) đặt ngay trên 4 chấm lửa 灬 (火) → NÓNG rực (热)!",
+        "mnemonic_vi": "Ở trên 执 (扌 tay + 丸 viên than nóng), ở dưới 灬 (4 chấm lửa hừng hực) = 热 (nóng / nhiệt)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Giáp cốt hoàn chỉnh của 熱."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:熱",
+            "note_vi": "Vẽ người quỳ hai tay cầm bó lửa/cây trồng (埶) đặt trên ngọn lửa 火."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:熱",
+            "note_vi": "Thuyết văn giải là 'ôn dã' (nóng ấm), trên 埶 dưới 火."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:熱",
+            "note_vi": "Lửa 火 ở đáy biến thành 4 chấm 灬 (phồn thể 熱 15 nét)."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:热",
+            "note_vi": "Giản thể rút phần trên thành 执 (6 nét) + 灬 (4 chấm lửa) = 10 nét!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿱执灬",
+        "layout_vi": "Trên – Dưới (⿱)",
+        "radical_kangxi": {
+          "symbol": "灬",
+          "index": 86,
+          "name_vi": "Bộ Hỏa đáy (4 chấm lửa 灬)"
+        },
+        "components": [
+          {
+            "symbol": "执",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Phần trên giản thể (扌 + 丸, rút từ Thanh phù cổ 埶 trong phồn thể 熱).",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "symbol": "灬",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "4 chấm lửa (biến thể đáy của 火) — gợi trực tiếp sức nóng, nhiệt độ.",
+            "stroke_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_yi_埶",
+        "phonetic_family_examples": [
+          "热",
+          "势"
+        ],
+        "composition_formula_vi": "Trên–Dưới (⿱): 执 (rút từ 埶) + 灬 (4 chấm lửa 火) = nóng, nhiệt.",
+        "formula_short_vi": "执 (cầm nắm) + 灬 (4 chấm lửa) → 热",
+        "composition_method_vi": "Thấy 4 chấm 灬 ở đáy chữ (热 nóng, 煮 luộc, 烤 nướng, 煎 chiên) hãy nghĩ ngay tới LỬA & NHIỆT ĐỘ! Nhớ văn hóa Trung Quốc: uống 热水 (nước ấm/nóng) quanh năm!",
+        "compound_words": [
+          {
+            "word": "热水",
+            "pinyin": "rèshuǐ",
+            "han_viet": "nhiệt thủy",
+            "meaning_vi": "nước nóng, nước ấm",
+            "breakdown_vi": "热 (nóng) + 水 (nước)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "热情",
+            "pinyin": "rèqíng",
+            "han_viet": "nhiệt tình",
+            "meaning_vi": "nhiệt tình, nồng hậu",
+            "breakdown_vi": "热 (nóng) + 情 (tình cảm)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "点",
+          "熟",
+          "势"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Tính từ (nóng), Động từ (hâm nóng)",
+        "usage_notes_vi": "Trong nhà hàng Trung Quốc muốn xin nước sôi/ấm uống, chỉ cần nói 请给我一杯热水！(Xin cho tôi một ly nước nóng!).",
+        "example_sentences": [
+          {
+            "zh": "今天太热了，我们喝点儿冰水吧。",
+            "pinyin": "Jīntiān tài rè le, wǒmen hē diǎnr bīngshuǐ ba.",
+            "meaning_vi": "Hôm nay nóng quá rồi, chúng mình uống chút nước đá nhé.",
+            "grammar_note_vi": "太热了 = nóng quá rồi!"
+          },
+          {
+            "zh": "这里的人都很热情。",
+            "pinyin": "Zhèlǐ de rén dōu hěn rèqíng.",
+            "meaning_vi": "Người dân ở đây đều rất nhiệt tình.",
+            "grammar_note_vi": "热情 = nhiệt tình (chữ 情 học Ngày 25!)."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 10,
+        "stroke_order_rules_vi": "Trên trước dưới sau: 执 (扌 3 nét trái + 丸: phẩy, ngang gập cong móc, chấm) → 灬 (4 chấm lửa từ trái sang phải).",
+        "applied_rule_ids": [
+          "tren_truoc_duoi_sau",
+          "trai_truoc_phai_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "病",
+      "traditional": "病",
+      "hsk_level": 2,
+      "meaning_vi_short": "Bệnh, bị ốm (生病, 病人, 看病)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_26",
+        "day": 26,
+        "prerequisites": [
+          "生",
+          "热"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "bìng",
+        "pinyin_numbered": "bing4",
+        "tone": 4,
+        "initial": "b",
+        "final": "ing",
+        "han_viet": "Bệnh",
+        "han_viet_example_vi": "bệnh viện, bệnh nhân, dịch bệnh",
+        "vietnamese_pronunciation_tip": "Âm b KHÔNG bật hơi; vần -ing ngân âm mũi -ng; thanh 4 rơi mạnh dứt khoát.",
+        "ytenx_sound_bridge": "Thanh mẫu Tịnh (並母) khứ thanh sang Phổ thông là b- (bìng) và Hán-Việt là b- (bệnh) — đồng nguyên cực rõ!"
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Ghép 疒 (bộ Nạch — hình người ốm nằm trên chiếc giường có mồ hôi toát ra!) bao trên–trái làm Nghĩa phù và 丙 (bǐng — Thanh phù chuẩn Mức 1: bǐng → bìng!) ở bên trong!",
+        "meaning_evolution_vi": "Từ 'ốm nặng nằm giường' mở rộng thành 'bị bệnh, ốm' (生病), 'bệnh nhân' (病人), 'khám bệnh' (看病) và 'lỗi hỏng' (毛病 tật xấu/lỗi máy)!",
+        "story_vi": "Bộ giường bệnh (疒 — bộ Nạch chuyên chỉ bệnh tật!) bao lấy chữ 丙 (bǐng — gợi âm chuẩn 100% bìng!) → bị ỐM, BỆNH (病)!",
+        "mnemonic_vi": "疒 (người nằm giường bệnh, 5 nét) + 丙 (bǐng gợi âm bìng — chỉ đổi thanh 3 → 4!) = 病 (bệnh)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Thời Thương dùng chữ 疾 (người nằm giường 疒 bị mũi tên 矢 bắn) để chỉ ốm nhẹ."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Kim văn rộng rãi của 病."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:病",
+            "note_vi": "Thuyết văn giải là 'tật gia dã' (bệnh trở nặng), gồm 疒 (giường bệnh) + 丙 (Thanh phù)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:病",
+            "note_vi": "Cố định khung bao trên–trái 疒 ôm lấy 丙."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:病",
+            "note_vi": "10 nét chuẩn Hình thanh: 疒 (5 nét) + 丙 (5 nét)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿸疒丙",
+        "layout_vi": "Bao trên – trái (⿸)",
+        "radical_kangxi": {
+          "symbol": "疒",
+          "index": 104,
+          "name_vi": "Bộ Nạch (giường bệnh, ốm đau)"
+        },
+        "components": [
+          {
+            "symbol": "疒",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Bộ Nạch (giường bệnh) — gặp trong 病 (bệnh), 痛 (đau), 瘦 (gầy), 疼 (nhức).",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "symbol": "丙",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Thanh phù chuẩn Mức 1 (bǐng → bìng — trùng cả phụ âm b- lẫn vần -ing!).",
+            "stroke_indices": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_bing_丙",
+        "phonetic_family_examples": [
+          "丙",
+          "病",
+          "柄",
+          "饼"
+        ],
+        "composition_formula_vi": "Bao trên–trái (⿸): 疒 (giường bệnh) + 丙 (Thanh phù bǐng → bìng) = bệnh, ốm.",
+        "formula_short_vi": "疒 (giường bệnh) + 丙 (âm bǐng) → 病 (bìng)",
+        "composition_method_vi": "Đoán nghĩa ngay bằng bộ 疒: chữ nào có mái giường 疒 (chấm + ngang + phẩy + chấm + hất) thì 99% chỉ bệnh tật/cơn đau (病 bệnh, 疼 đau nhức, 痛 đau)! Nhớ động từ 'bị ốm' là 生病 (sinh bệnh)!",
+        "compound_words": [
+          {
+            "word": "生病",
+            "pinyin": "shēngbìng",
+            "han_viet": "sinh bệnh",
+            "meaning_vi": "bị ốm, đổ bệnh",
+            "breakdown_vi": "生 (phát sinh) + 病 (bệnh)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "看病",
+            "pinyin": "kànbìng",
+            "han_viet": "khán bệnh",
+            "meaning_vi": "đi khám bệnh",
+            "breakdown_vi": "看 (khám/xem) + 病 (bệnh)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "痛",
+          "疾",
+          "疼"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (bệnh), Động từ (bị ốm)",
+        "usage_notes_vi": "Câu báo xin nghỉ ốm cực thiết yếu: 我生病了，今天不能上班 (Tôi bị ốm rồi, hôm nay không đi làm được).",
+        "example_sentences": [
+          {
+            "zh": "他生病了，现在在医院休息。",
+            "pinyin": "Tā shēngbìng le, xiànzài zài yīyuàn xiūxi.",
+            "meaning_vi": "Anh ấy bị ốm rồi, hiện đang nghỉ ngơi ở bệnh viện.",
+            "grammar_note_vi": "生病 = bị ốm."
+          },
+          {
+            "zh": "身体不舒服要早点去看病。",
+            "pinyin": "Shēntǐ bù shūfu yào zǎodiǎn qù kànbìng.",
+            "meaning_vi": "Cơ thể không khỏe phải đi khám bệnh sớm.",
+            "grammar_note_vi": "看病 = đi khám bệnh."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 10,
+        "stroke_order_rules_vi": "Ngoài trước trong sau: 疒 (chấm → ngang → phẩy dài → chấm trái → hất lên) → 丙 (ngang → sổ trái → ngang gập móc → phẩy trong → chấm trong).",
+        "applied_rule_ids": [
+          "ngoai_truoc_trong_sau",
+          "tren_truoc_duoi_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "累",
+      "traditional": "累",
+      "hsk_level": 2,
+      "meaning_vi_short": "Mệt mỏi (很累); tích lũy (lěi 积累)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_26",
+        "day": 26,
+        "prerequisites": [
+          "里",
+          "病"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "lèi",
+        "pinyin_numbered": "lei4",
+        "tone": 4,
+        "initial": "l",
+        "final": "ei",
+        "han_viet": "Lũy / Lụy",
+        "han_viet_example_vi": "tích lũy (lěi), liên lụy, mệt mỏi (lèi)",
+        "vietnamese_pronunciation_tip": "Âm l nhẹ; vần -ei đọc 'ây'; thanh 4 rơi mạnh khi nghĩa 'mệt mỏi' (lèi); đọc thanh 3 lěi khi nghĩa 'tích lũy'.",
+        "ytenx_sound_bridge": "Thanh mẫu Lai (來母) giữ âm l- ở cả Phổ thông (lèi/lěi) và Hán-Việt (lụy/lũy)."
+      },
+      "etymology": {
+        "luc_thu": "hoi_y",
+        "luc_thu_label_vi": "Hội ý (Ghép hình tạo nghĩa)",
+        "original_meaning_vi": "Chữ gốc 纍 vẽ 3 ô ruộng/khối đất 田 xếp chồng gắn với sợi dây thừng 糸 (chằng buộc gánh nặng chồng chất) → gánh nặng chất chồng quá mức khiến người ta MỆT MỎI (lèi) và TÍCH LŨY (lěi)!",
+        "meaning_evolution_vi": "Trong giao tiếp hằng ngày, 累 (lèi) là từ diễn tả cảm giác 'mệt mỏi' phổ biến nhất: 我很累 (Tôi rất mệt), 累死了 (Mệt chết mất!), 辛苦了/不累 (Vất vả rồi / Không mệt đâu)!",
+        "story_vi": "Làm việc trên cánh đồng (田) phải kéo bó dây nặng trĩu (糸 — bộ Mịch tơ sợi) bên dưới → vất vả MỆT MỎI (累)!",
+        "mnemonic_vi": "Ở trên 田 (cánh đồng, 5 nét), ở dưới 糸 (sợi dây thừng buộc nặng, 6 nét) → cày ruộng kéo dây cả ngày thì RẤT MỆT (累)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Giáp cốt riêng của 累."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": false,
+            "glyph_ref": null,
+            "note_vi": "Chưa thấy mẫu Kim văn rộng rãi."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:累",
+            "note_vi": "Thuyết văn ghi chữ 纍 (ba khối + dây 糸, nghĩa buộc nối/tích chồng) và 累."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:累",
+            "note_vi": "Thu gọn phần trên còn 1 ô 田 đặt trên bộ dây tơ 糸 (11 nét)."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:累",
+            "note_vi": "11 nét cực dễ hình dung: 田 (5 nét trên) + 糸 (6 nét dưới)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿱田糸",
+        "layout_vi": "Trên – Dưới (⿱)",
+        "radical_kangxi": {
+          "symbol": "糸",
+          "index": 120,
+          "name_vi": "Bộ Mịch (sợi tơ/dây, đáy 糸)"
+        },
+        "components": [
+          {
+            "symbol": "田",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Cánh đồng / khối nặng xếp chồng (rút từ 3 khối 畾 cổ).",
+            "stroke_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "symbol": "糸",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Sợi dây thừng chằng buộc nặng nề — gợi cảm giác mệt nhọc, gánh nặng.",
+            "stroke_indices": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "phonetic_series_id": null,
+        "phonetic_family_examples": [],
+        "composition_formula_vi": "Trên–Dưới (⿱): 田 (đồng ruộng/khối nặng) + 糸 (dây buộc) = mệt mỏi, tích lũy.",
+        "formula_short_vi": "田 (ruộng) + 糸 (dây nặng) → 累 (11 nét)",
+        "composition_method_vi": "Bộ 糸 (6 nét khi nằm đáy chữ, biến thành 纟 3 nét khi đứng trái như 红, 给!) tượng trưng cho sợi tơ/dây buộc. Nhớ cụm giao tiếp hằng ngày: 有点儿累 (hơi mệt), 太累了 (mệt quá rồi)!",
+        "compound_words": [
+          {
+            "word": "累了",
+            "pinyin": "lèile",
+            "han_viet": "lụy liễu",
+            "meaning_vi": "mệt rồi",
+            "breakdown_vi": "累 (mệt) + 了 (rồi)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "积累",
+            "pinyin": "jīlěi",
+            "han_viet": "tích lũy",
+            "meaning_vi": "tích lũy (kiến thức/kinh nghiệm)",
+            "breakdown_vi": "积 (tích) + 累 (lěi — chất chồng)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "思",
+          "系",
+          "紧"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Tính từ (lèi: mệt mỏi), Động từ (lěi: tích lũy)",
+        "usage_notes_vi": "Đừng nhầm với 系 (xì — 7 nét trong 没关系): 累 có nguyên chữ 田 (ruộng) ở trên đầu (11 nét)!",
+        "example_sentences": [
+          {
+            "zh": "今天工作了一天，我太累了。",
+            "pinyin": "Jīntiān gōngzuòle yìtiān, wǒ tài lèi le.",
+            "meaning_vi": "Hôm nay làm việc cả một ngày, tôi mệt quá rồi.",
+            "grammar_note_vi": "太累了 = mệt quá rồi!"
+          },
+          {
+            "zh": "累了就休息一下吧。",
+            "pinyin": "Lèile jiù xiūxi yíxià ba.",
+            "meaning_vi": "Mệt rồi thì nghỉ ngơi một chút đi nhé.",
+            "grammar_note_vi": "…就… = ... thì ..."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 11,
+        "stroke_order_rules_vi": "Trên trước dưới sau: 田 (sổ → ngang gập → ngang → sổ → ngang đáy) → 糸 (phẩy gập → phẩy gập → chấm → sổ móc giữa → phẩy trái → chấm phải).",
+        "applied_rule_ids": [
+          "tren_truoc_duoi_sau",
+          "ngoai_truoc_trong_sau",
+          "giua_truoc_hai_ben_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "工",
+      "traditional": "工",
+      "hsk_level": 1,
+      "meaning_vi_short": "Công việc, thợ thủ công, công cụ (工作, 工人)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_27",
+        "day": 27,
+        "prerequisites": [
+          "左"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "gōng",
+        "pinyin_numbered": "gong1",
+        "tone": 1,
+        "initial": "g",
+        "final": "ong",
+        "han_viet": "Công",
+        "han_viet_example_vi": "công việc, công nhân, thủ công, công nghiệp",
+        "vietnamese_pronunciation_tip": "Âm g KHÔNG bật hơi; vần -ong tròn môi 'ung'; thanh 1 ngang cao.",
+        "ytenx_sound_bridge": "Thanh mẫu Kiến (見母) hợp khẩu sang Phổ thông là g- (gōng) và Hán-Việt là c- (công)."
+      },
+      "etymology": {
+        "luc_thu": "tuong_hinh",
+        "luc_thu_label_vi": "Tượng hình (Vẽ dáng vật)",
+        "original_meaning_vi": "Giáp cốt văn vẽ chiếc THƯỚC THỢ MỘC / CÁI ĐỤC (dụng cụ lao động cổ có đầu ngang và tay cầm ngang) — biểu tượng trực tiếp của nghề thủ công và lao động!",
+        "meaning_evolution_vi": "Từ 'công cụ thợ thủ công' mở rộng thành 'công việc' (工作), 'công nhân' (工人), 'tiền lương' (工资), và làm Thanh phù mạnh cho 红 (hóng đỏ), 空 (kōng trống/bầu trời), 功 (gōng công lao)!",
+        "story_vi": "Hai thanh ngang và một trục nối chữ I hoa — hình chiếc thước đo/cái đục của người thợ mộc → CÔNG VIỆC (工 — 3 nét)!",
+        "mnemonic_vi": "Chữ I hoa (ngang trên – sổ giữa – ngang đáy dài) = 3 nét siêu dễ nhớ chữ 工 (công việc)! Đã gặp trong 左 (tay trái cầm thước 工)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:工",
+            "note_vi": "Vẽ dụng cụ nện đất / cái đục cổ có đế rộng hình chữ 工."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:工",
+            "note_vi": "Thanh trên, trục giữa và chân đế phẳng cân đối rõ nét."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:工",
+            "note_vi": "Thuyết văn giải là 'xảo sức dã' (khéo léo chế tác — hình thước vuông thợ mộc)."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:工",
+            "note_vi": "3 nét vuông vức cực gọn: ngang trên, sổ giữa, ngang đáy dài."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:工",
+            "note_vi": "3 nét; là chữ mẹ dẫn âm cho họ 工 (功 gōng, 红 hóng, 空 kōng, 江 jiāng)."
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "工",
+        "layout_vi": "Chữ đơn (không tách tiếp)",
+        "radical_kangxi": {
+          "symbol": "工",
+          "index": 48,
+          "name_vi": "Bộ Công (công cụ / công việc)"
+        },
+        "components": [
+          {
+            "symbol": "工",
+            "role": "iconic",
+            "role_label_vi": "Hình vẽ gốc (Tượng hình)",
+            "meaning_or_sound_vi": "Chiếc thước/đục của người thợ — Nghĩa phù & Thanh phù năng suất (工作, 红, 空).",
+            "stroke_indices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_gong_工",
+        "phonetic_family_examples": [
+          "工",
+          "功",
+          "红",
+          "空"
+        ],
+        "composition_formula_vi": "Ngang trên + Sổ giữa + Ngang đáy dài (hình thước thợ mộc) = công việc.",
+        "formula_short_vi": "Chữ gốc Tượng hình (3 nét — công cụ)",
+        "composition_method_vi": "Đặt cạnh 土 (đất: ngang trên – sổ xuyên – ngang đáy) để phân biệt: 工 KHÔNG nhô đầu nét sổ lên trên (hình chữ I)! Ghép ngay 工作 (công việc / đi làm)!",
+        "compound_words": [
+          {
+            "word": "工作",
+            "pinyin": "gōngzuò",
+            "han_viet": "công tác",
+            "meaning_vi": "công việc, làm việc",
+            "breakdown_vi": "工 (công việc) + 作 (làm)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "工人",
+            "pinyin": "gōngrén",
+            "han_viet": "công nhân",
+            "meaning_vi": "công nhân, người lao động",
+            "breakdown_vi": "工 (thủ công) + 人 (người)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "土",
+          "干",
+          "王"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Danh từ (công việc, thợ thủ công)",
+        "usage_notes_vi": "Câu hỏi nghề nghiệp tự nhiên nhất: 你做什么工作？(Bạn làm công việc gì?).",
+        "example_sentences": [
+          {
+            "zh": "你做什么工作？— 我在一家公司工作。",
+            "pinyin": "Nǐ zuò shénme gōngzuò? — Wǒ zài yìjiā gōngsī gōngzuò.",
+            "meaning_vi": "Bạn làm công việc gì? — Tôi làm việc ở một công ty.",
+            "grammar_note_vi": "工作 vừa là danh từ vừa là động từ."
+          },
+          {
+            "zh": "这份工作很忙，但是很有意思。",
+            "pinyin": "Zhè fèn gōngzuò hěn máng, dànshì hěn yǒuyìsi.",
+            "meaning_vi": "Công việc này rất bận nhưng rất thú vị.",
+            "grammar_note_vi": "有意思 = thú vị."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 3,
+        "stroke_order_rules_vi": "Trên trước dưới sau: Ngang ngắn trên → Sổ dọc chính giữa (không thò lên) → Ngang dài ở đáy.",
+        "applied_rule_ids": [
+          "tren_truoc_duoi_sau",
+          "ngang_truoc_so_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    },
+    {
+      "char": "作",
+      "traditional": "作",
+      "hsk_level": 1,
+      "meaning_vi_short": "Làm, chế tác, tác phẩm (工作, 作业)",
+      "learning_stage": {
+        "stage_id": "stage_4",
+        "lesson_id": "day_27",
+        "day": 27,
+        "prerequisites": [
+          "人",
+          "昨",
+          "工"
+        ]
+      },
+      "pronunciation": {
+        "pinyin": "zuò",
+        "pinyin_numbered": "zuo4",
+        "tone": 4,
+        "initial": "z",
+        "final": "uo",
+        "han_viet": "Tác",
+        "han_viet_example_vi": "công tác, tác phẩm, hợp tác",
+        "vietnamese_pronunciation_tip": "Âm z KHÔNG bật hơi; vần -uo tròn môi 'ua-ô'; thanh 4 rơi mạnh (đọc giống hệt 坐 zuò và 做 zuò!).",
+        "ytenx_sound_bridge": "Thanh mẫu Tinh (精母) sang Phổ thông là z- (zuò) và Hán-Việt là t- (tác); đuôi nhập thanh -c rụng ở Phổ thông."
+      },
+      "etymology": {
+        "luc_thu": "hinh_thanh",
+        "luc_thu_label_vi": "Hình thanh (Nghĩa phù + Thanh phù)",
+        "original_meaning_vi": "Ghép 亻 (người lao động) bên trái làm Nghĩa phù và 乍 (zhà — vừa bắt tay khởi sự, Thanh phù cổ đã học ở 昨/怎!) bên phải → người bắt tay vào chế tác = LÀM VIỆC, SÁNG TÁC!",
+        "meaning_evolution_vi": "Mở rộng vào hàng loạt từ vựng công sở & học tập: 工作 (làm việc), 作业 (bài tập về nhà), 合作 (hợp tác), 作品 (tác phẩm)!",
+        "story_vi": "Con người (亻) bắt tay làm (乍 — mảnh đã thuộc từ 怎 Ngày 10 và 昨 Ngày 13!) → TÁC nghiệp, LÀM VIỆC (作)!",
+        "mnemonic_vi": "Họ 乍 3 anh em cực dễ: 乍 + 心 = 怎 (thế nào), 日 + 乍 = 昨 (hôm qua), 亻 + 乍 = 作 (làm việc)!",
+        "evolution_stages": [
+          {
+            "stage": "giap_cot",
+            "label_vi": "Giáp cốt văn",
+            "dynasty_vi": "Nhà Thương",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:giap_cot:作",
+            "note_vi": "Thời Thương dùng trực tiếp chữ 乍 (khởi sự/làm) chưa thêm 亻."
+          },
+          {
+            "stage": "kim_van",
+            "label_vi": "Kim văn",
+            "dynasty_vi": "Nhà Chu",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:kim_van:作",
+            "note_vi": "Thêm bộ 亻 (người) bên trái 乍 tạo thành 作 rất rõ."
+          },
+          {
+            "stage": "tieu_trien",
+            "label_vi": "Tiểu triện",
+            "dynasty_vi": "Nhà Tần",
+            "available": true,
+            "glyph_ref": "xiaoxue_sinica:tieu_trien:作",
+            "note_vi": "Thuyết văn giải là 'khởi dã' (đứng dậy làm việc), trái 亻 phải 乍."
+          },
+          {
+            "stage": "le_thu",
+            "label_vi": "Lệ thư",
+            "dynasty_vi": "Nhà Hán",
+            "available": true,
+            "glyph_ref": "cuhk_multi_function:le_thu:作",
+            "note_vi": "Ổn định hình trái 亻 (2 nét) phải 乍 (5 nét)."
+          },
+          {
+            "stage": "khai_thu",
+            "label_vi": "Khải thư",
+            "dynasty_vi": "Hiện đại",
+            "available": true,
+            "glyph_ref": "makemeahanzi:作",
+            "note_vi": "7 nét cực gọn; lưu ý phân biệt 作 (trong từ ghép cố định 工作/作业) với 做 (động từ 'làm' đứng lẻ)!"
+          }
+        ],
+        "sources": [
+          "xiaoxue_sinica",
+          "cuhk_multi_function",
+          "zdic",
+          "makemeahanzi"
+        ],
+        "verification_status": "cross_checked"
+      },
+      "structure": {
+        "ids": "⿰亻乍",
+        "layout_vi": "Trái – Phải (⿰)",
+        "radical_kangxi": {
+          "symbol": "人",
+          "index": 9,
+          "name_vi": "Bộ Nhân (người)"
+        },
+        "components": [
+          {
+            "symbol": "亻",
+            "role": "semantic",
+            "role_label_vi": "Nghĩa phù (Mảnh gợi nghĩa)",
+            "meaning_or_sound_vi": "Con người — chủ thể lao động, sáng tác.",
+            "stroke_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "symbol": "乍",
+            "role": "phonetic",
+            "role_label_vi": "Thanh phù (Mảnh gợi âm)",
+            "meaning_or_sound_vi": "Thanh phù cổ (cùng họ với 昨 zuó hôm qua, 怎 zěn thế nào).",
+            "stroke_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "phonetic_series_id": "series_zha_乍",
+        "phonetic_family_examples": [
+          "乍",
+          "作",
+          "昨",
+          "怎"
+        ],
+        "composition_formula_vi": "Trái–Phải (⿰): 亻 (người) + 乍 (Thanh phù cổ) = làm, tác phẩm.",
+        "formula_short_vi": "亻 (người) + 乍 (âm cổ) → 作 (zuò)",
+        "composition_method_vi": "Phân biệt cặp đồng âm zuò ngay trong Ngày 27: 作 dùng trong từ ghép trừu tượng/Hán-Việt (工作 công tác, 作业 bài tập, 合作 hợp tác); còn 做 dùng cho hành động cụ thể đứng một mình (做饭 nấu cơm, 做事 làm việc)!",
+        "compound_words": [
+          {
+            "word": "工作",
+            "pinyin": "gōngzuò",
+            "han_viet": "công tác",
+            "meaning_vi": "công việc, làm việc",
+            "breakdown_vi": "工 (công) + 作 (làm)",
+            "false_friend_warning_vi": null
+          },
+          {
+            "word": "作业",
+            "pinyin": "zuòyè",
+            "han_viet": "tác nghiệp",
+            "meaning_vi": "bài tập về nhà",
+            "breakdown_vi": "作 (làm) + 业 (nghiệp/bài học)",
+            "false_friend_warning_vi": null
+          }
+        ],
+        "confusable_chars": [
+          "昨",
+          "做",
+          "坐"
+        ]
+      },
+      "usage": {
+        "part_of_speech_vi": "Động từ (làm, sáng tác — dùng trong từ ghép)",
+        "usage_notes_vi": "Nhớ: 做作业 (làm bài tập về nhà — chữ đầu là 做, chữ sau là 作!).",
+        "example_sentences": [
+          {
+            "zh": "我每天晚上都要做作业。",
+            "pinyin": "Wǒ měitiān wǎnshang dōu yào zuò zuòyè.",
+            "meaning_vi": "Mỗi tối tôi đều phải làm bài tập về nhà.",
+            "grammar_note_vi": "做作业 = làm bài tập."
+          },
+          {
+            "zh": "很高兴和您合作！",
+            "pinyin": "Hěn gāoxìng hé nín hézuò!",
+            "meaning_vi": "Rất vui được hợp tác với Ngài!",
+            "grammar_note_vi": "合作 = hợp tác (câu giao tiếp công sở vàng!)."
+          }
+        ]
+      },
+      "writing": {
+        "stroke_count": 7,
+        "stroke_order_rules_vi": "Trái trước phải sau: 亻 (phẩy → sổ) → 乍 (phẩy → ngang → sổ → ngang ngắn → ngang ngắn).",
+        "applied_rule_ids": [
+          "trai_truoc_phai_sau",
+          "tren_truoc_duoi_sau"
+        ],
+        "hanzi_writer_compatible": true,
+        "makemeahanzi_source": true
+      }
+    }
+  ]
+}

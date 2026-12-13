@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "project_name": "Hán Tự Gốc — Học Tiếng Trung Cho Người Việt",
+  "project_id": "17209563000941501847",
+  "project_resource": "projects/17209563000941501847",
+  "design_system_id": "d353a6b2c2ff429d9d87c3801373b641",
+  "design_system_resource": "assets/d353a6b2c2ff429d9d87c3801373b641",
+  "design_md_path": "DESIGN.md",
+  "design_md_screen_id": "1430339390155107772",
+  "site_md_path": "SITE.md",
+  "ux_pedagogy_path": "docs/UX_PEDAGOGY.md",
+  "screens": [
+    {
+      "id": "character-studio-desktop",
+      "title": "Character Studio 4 Pillars — Hán Tự Gốc",
+      "device": "DESKTOP",
+      "local_html": "design/stitch/character-studio-desktop.html",
+      "local_png": "design/stitch/character-studio-desktop.png",
+      "pillars_covered": [
+        "etymology_5_stages",
+        "component_composition_ids",
+        "phonetics_hanviet_tones",
+        "hanzi_writer_pad"
+      ]
+    },
+    {
+      "id": "home-mobile",
+      "title": "Home 5-Minute Lesson — Hán Tự Gốc (Mobile)",
+      "device": "MOBILE",
+      "local_html": "design/stitch/home-mobile.html",
+      "local_png": "design/stitch/home-mobile.png",
+      "pillars_covered": [
+        "home_5min_lesson",
+        "srs_progress",
+        "mobile_one_hand_nav"
+      ]
+    }
+  ]
+}

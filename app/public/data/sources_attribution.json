@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Danh muc 12 nguon du lieu mo va co so du lieu tu nguyen phuc vu ung dung hoc tieng Trung cho nguoi Viet.",
+  "sources": [
+    {
+      "id": "makemeahanzi",
+      "name": "Make Me a Hanzi",
+      "category": "github_dataset",
+      "tier": "tier_1_open_dataset",
+      "url": "https://github.com/skishore/makemeahanzi",
+      "license": "LGPL-3.0 / Arphic Public License (graphics) + MIT (code)",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": ">9,000 chu Han gian the & phon the",
+      "pillars": [
+        "writing",
+        "components",
+        "etymology"
+      ],
+      "vietnamese_use_case": "SVG thu tu net viet, medians cho Hanzi Writer, phan tach cau truc (decomposition) va goi y tu nguyen ban dau."
+    },
+    {
+      "id": "cjkvi_ids",
+      "name": "CJKVI-IDS",
+      "category": "github_dataset",
+      "tier": "tier_1_open_dataset",
+      "url": "https://github.com/cjkvi/cjkvi-ids",
+      "license": "GPL-3.0 / CC-BY-SA",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "~89,000 chu Han kem chuoi IDS (U+2FF0-U+2FFF)",
+      "pillars": [
+        "components"
+      ],
+      "vietnamese_use_case": "Boc tach cau truc hinh hoc (trai-phai, tren-duoi, bao quanh) de ve so do ghep bo kien truc quan."
+    },
+    {
+      "id": "hanzi_etymology_dict",
+      "name": "Hanzi Etymology Dict",
+      "category": "github_dataset",
+      "tier": "tier_1_open_dataset",
+      "url": "https://github.com/lbm364dl/hanzi-etymology-dict",
+      "license": "Open Source (tong hop 16 nguon mo — kiem tra LICENSE tung nguon con khi phan phoi)",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "Tong hop 16 nguon mo (Unihan, Thuyet van giai tu, Khang Hy, Dong Chinese, Baxter-Sagart...)",
+      "pillars": [
+        "etymology",
+        "components",
+        "phonetics"
+      ],
+      "vietnamese_use_case": "Phan loai Luc thu (tuong hinh, chi su, hoi y, hinh thanh), chuoi thanh phu va am co Han."
+    },
+    {
+      "id": "hanzi_writer",
+      "name": "Hanzi Writer",
+      "category": "github_dataset",
+      "tier": "tier_1_open_dataset",
+      "url": "https://github.com/chanind/hanzi-writer",
+      "license": "MIT",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "Thu vien JS + bo JSON net viet dua tren Make Me a Hanzi",
+      "pillars": [
+        "writing"
+      ],
+      "vietnamese_use_case": "Nhung truc tiep vao app web de tao hoat anh viet net va bai kiem tra tu ve cham diem but thuan."
+    },
+    {
+      "id": "unihan",
+      "name": "Unicode Unihan Database",
+      "category": "github_dataset",
+      "tier": "tier_1_open_dataset",
+      "url": "https://github.com/unicode-org/unihan-database",
+      "license": "Unicode-3.0",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": ">102,000 chu Han chuan Unicode (bo thu Khang Hy, so net, bien the, kMandarin, kVietnamese)",
+      "pillars": [
+        "components",
+        "phonetics"
+      ],
+      "vietnamese_use_case": "Chuan goc doi chieu gian the - phon the, bo thu 214 Khang Hy, Pinyin (kMandarin) va am Han-Viet (kVietnamese)."
+    },
+    {
+      "id": "ytenx",
+      "name": "Ytenx (Vận Điển Võng / 韻典網)",
+      "category": "github_dataset",
+      "tier": "tier_1_open_dataset",
+      "url": "https://github.com/BYVoid/ytenx",
+      "license": "Open Source (CC / MIT theo repo BYVoid/ytenx)",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "Am van hoc lich su: Quang Van (廣韻), Thuong co Han ngu",
+      "pillars": [
+        "phonetics"
+      ],
+      "vietnamese_use_case": "Xay dung bang quy luat chuyen am he thong giua am Han-Viet va tieng Trung pho thong hien dai."
+    },
+    {
+      "id": "xiaoxue_sinica",
+      "name": "Tiểu Học Đường (小學堂) — Viện Nghiên cứu Trung ương Đài Loan",
+      "category": "etymology_web",
+      "tier": "tier_1_academic",
+      "url": "https://xiaoxue.iis.sinica.edu.tw/",
+      "license": "Academic Research Reference (chi trich dan & bien soan moi, khong tai phan phoi toan bo trang)",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "Chuan hoc thuat cao nhat ve Giap cot van, Kim van, So gian, Tieu trien kem khao co hoc",
+      "pillars": [
+        "etymology"
+      ],
+      "vietnamese_use_case": "Nguon chot chan ly khao co de xac minh hinh thai 5 thoi ky va kiem chung cheo du lieu tu hanziyuan.net."
+    },
+    {
+      "id": "cuhk_multi_function",
+      "name": "Hán Ngữ Đa Công Năng Tự Khố (漢語多功能字庫) — CUHK",
+      "category": "etymology_web",
+      "tier": "tier_1_academic",
+      "url": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/",
+      "license": "Academic Research Reference (CUHK — chi trich dan & bien soan moi bằng tiếng Việt)",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "Song ngu Trung - Anh, giai thich ro rang tien hoa tu hinh, cau tao bo phan va ngu canh lich su",
+      "pillars": [
+        "etymology",
+        "components"
+      ],
+      "vietnamese_use_case": "Nguon doi chieu chinh de viet giai thich lich su hinh thanh chu va chuyen bien nghia de hieu cho nguoi Viet."
+    },
+    {
+      "id": "zi_tools",
+      "name": "Zi.tools (字統網)",
+      "category": "etymology_web",
+      "tier": "tier_2_reference",
+      "url": "https://zi.tools/",
+      "license": "Web Reference (chi truy van chon loc theo danh sach muc tieu, khong tai phan phoi nguyen ban)",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "Phan ra bo kien, cay pha he chu va so sanh hinh dang qua cac thoi ky",
+      "pillars": [
+        "etymology",
+        "components"
+      ],
+      "vietnamese_use_case": "Doi chieu cay pha he chu va bo kien lien quan de nhom bai hoc theo gia dinh chu."
+    },
+    {
+      "id": "zdic",
+      "name": "Zdic (汉典)",
+      "category": "etymology_web",
+      "tier": "tier_2_reference",
+      "url": "https://www.zdic.net/",
+      "license": "Web Reference (tich hop nguyen van Thuyet van giai tu & Khang Hy Public Domain)",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "Tu dien tieng Trung toan dien, nguyen van Thuyet van (Hua Than), Khang Hy, muc dien bien tu hinh",
+      "pillars": [
+        "etymology",
+        "phonetics"
+      ],
+      "vietnamese_use_case": "Tra cuu nguyen van Thuyet van giai tu va Khang Hy cho lop thong tin mo rong 'Xem sau hon'."
+    },
+    {
+      "id": "hanziyuan",
+      "name": "Chinese Etymology (hanziyuan.net — Richard Sears)",
+      "category": "etymology_web",
+      "tier": "tier_3_cross_verify_required",
+      "url": "https://hanziyuan.net/",
+      "license": "Open Source Web / Research Reference (kiem tra giay phep hinh anh truoc khi nhung)",
+      "requires_cross_verification": true,
+      "cross_verify_with": [
+        "xiaoxue_sinica",
+        "cuhk_multi_function"
+      ],
+      "coverage": ">100,000 hinh anh chu co (Giap cot, Kim van, Luc thu, Tieu trien)",
+      "pillars": [
+        "etymology"
+      ],
+      "vietnamese_use_case": "Xem nhanh hinh ve co truc quan; BAT BUOC doi chieu cheo voi Tieu Hoc Duong hoac CUHK truoc khi chot tu nguyen."
+    },
+    {
+      "id": "dong_chinese_components",
+      "name": "Dong Chinese — Top Components",
+      "category": "component_pedagogy",
+      "tier": "tier_1_pedagogy",
+      "url": "https://www.dong-chinese.com/dictionary/topComponents",
+      "license": "Educational Reference (su dung de lap chi muc tan suat ~300 bo kien, bien soan moi noi dung tieng Viet)",
+      "requires_cross_verification": false,
+      "cross_verify_with": [],
+      "coverage": "~300 bo kien xuat hien nhieu nhat, phan tach ro Nghia phu vs Thanh phu",
+      "pillars": [
+        "components"
+      ],
+      "vietnamese_use_case": "Lap lo trinh 300 bo kien cot loi thay vi hoc vet 214 bo thu Khang Hy, phan ro thanh phan chi nghia va chi am."
+    }
+  ]
+}

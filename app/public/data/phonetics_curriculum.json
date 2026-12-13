@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Giáo trình Phát âm 5 Chặng & Phương pháp Nhìn Chữ Đoán Âm cho người Việt tự học tiếng Trung.",
+  "tone_pairs": [
+    { "pair_code": "T1+T1", "word": "今天", "pinyin": "jīntiān", "han_viet": "kim thiên", "meaning_vi": "Hôm nay", "tip_vi": "Giữ cao đều cả hai âm, không hạ giọng âm sau." },
+    { "pair_code": "T1+T2", "word": "中国", "pinyin": "zhōngguó", "han_viet": "trung quốc", "meaning_vi": "Trung Quốc", "tip_vi": "Âm đầu ngang cao, âm sau vút lên gọn." },
+    { "pair_code": "T1+T3", "word": "听写", "pinyin": "tīngxiě", "han_viet": "thính tả", "meaning_vi": "Nghe chép", "tip_vi": "Âm đầu cao phẳng, âm sau hạ trầm xuống đáy." },
+    { "pair_code": "T1+T4", "word": "说话", "pinyin": "shuōhuà", "han_viet": "thuyết thoại", "meaning_vi": "Nói chuyện", "tip_vi": "Từ đỉnh cao rơi dứt khoát xuống thanh 4." },
+    { "pair_code": "T1+T5", "word": "清楚", "pinyin": "qīngchu", "han_viet": "thanh sở", "meaning_vi": "Rõ ràng", "tip_vi": "Thanh nhẹ chu thả lỏng, ngắn bằng nửa nhịp." },
+
+    { "pair_code": "T2+T1", "word": "晴天", "pinyin": "qíngtiān", "han_viet": "tình thiên", "meaning_vi": "Ngày nắng đẹp", "tip_vi": "Đi lên dốc rồi giữ cao bằng ở âm sau." },
+    { "pair_code": "T2+T2", "word": "学习", "pinyin": "xuéxí", "han_viet": "học tập", "meaning_vi": "Học tập", "tip_vi": "Hai nhịp đi lên tách bạch, nhớ lấy hơi nhẹ giữa hai âm." },
+    { "pair_code": "T2+T3", "word": "明白", "pinyin": "míngbái", "han_viet": "minh bạch", "meaning_vi": "Hiểu rõ (bài học)", "tip_vi": "Âm đầu lên cao nhẹ, âm sau xuống hoặc lướt thanh 2." },
+    { "pair_code": "T2+T4", "word": "情绪", "pinyin": "qíngxù", "han_viet": "tình tự", "meaning_vi": "Tâm trạng", "tip_vi": "Từ cao độ cuối thanh 2 dứt khoát chém xuống thanh 4." },
+    { "pair_code": "T2+T5", "word": "朋友", "pinyin": "péngyou", "han_viet": "bằng hữu", "meaning_vi": "Bạn bè", "tip_vi": "Âm sau đọc nhẹ và ngắn, tránh đọc rõ dấu hỏi." },
+
+    { "pair_code": "T3+T1", "word": "好吃", "pinyin": "hǎochī", "han_viet": "hảo ngật", "meaning_vi": "Ngon miệng", "tip_vi": "Chỉ hạ nửa thanh 3 trầm (21) rồi bật lên ngang cao." },
+    { "pair_code": "T3+T2", "word": "语言", "pinyin": "yǔyán", "han_viet": "ngữ ngôn", "meaning_vi": "Ngôn ngữ", "tip_vi": "Nửa thanh 3 trầm rồi vút nhẹ sang thanh 2." },
+    { "pair_code": "T3+T3", "word": "你好", "pinyin": "nǐ hǎo", "han_viet": "nhĩ hảo", "meaning_vi": "Xin chào", "tip_vi": "Hai thanh 3 đi liền → chữ đầu biến thành thanh 2 (ní hǎo)." },
+    { "pair_code": "T3+T4", "word": "请坐", "pinyin": "qǐngzuò", "han_viet": "thỉnh tọa", "meaning_vi": "Mời ngồi", "tip_vi": "Hạ trầm ngắn ở qǐng (21) rồi rơi dứt khoát zuò." },
+    { "pair_code": "T3+T5", "word": "我们", "pinyin": "wǒmen", "han_viet": "ngã môn", "meaning_vi": "Chúng tôi", "tip_vi": "Hạ trầm wǒ rồi buông lỏng men ở mức giữa." },
+
+    { "pair_code": "T4+T1", "word": "面包", "pinyin": "miànbāo", "han_viet": "diện bao", "meaning_vi": "Bánh mì", "tip_vi": "Rơi dứt khoát xuống đáy rồi bật thẳng lên đỉnh bāo." },
+    { "pair_code": "T4+T2", "word": "问题", "pinyin": "wèntí", "han_viet": "vấn đề", "meaning_vi": "Câu hỏi / Vấn đề", "tip_vi": "Chạm đáy thanh 4 rồi lướt lên thanh 2 rất tự nhiên." },
+    { "pair_code": "T4+T3", "word": "跑步", "pinyin": "pǎobù", "han_viet": "bào bộ", "meaning_vi": "Chạy bộ (T3+T4)", "tip_vi": "Chú ý phân biệt pǎobù (T3+T4) và bùpǎo (T4+T3)." },
+    { "pair_code": "T4+T4", "word": "再见", "pinyin": "zàijiàn", "han_viet": "tái kiến", "meaning_vi": "Tạm biệt", "tip_vi": "Hai nhịp rơi tách rời, nhịp sau vẫn bắt đầu từ đỉnh cao." },
+    { "pair_code": "T4+T5", "word": "日子", "pinyin": "rìzi", "han_viet": "nhật tử", "meaning_vi": "Ngày tháng / Cuộc sống", "tip_vi": "Rơi mạnh rì rồi buông nhẹ zi thấp ngắn ở đáy." }
+  ],
+  "sandhi_rules": [
+    {
+      "id": "sandhi_33",
+      "title_vi": "Quy tắc 1 · Hai Thanh 3 đi liền (3 + 3 → 2 + 3)",
+      "rule_vi": "Khi hai âm tiết Thanh 3 đứng sát nhau, âm tiết đầu tự động đọc như Thanh 2 để đỡ nặng giọng.",
+      "examples": [
+        { "word": "你好", "written_pinyin": "nǐ hǎo", "spoken_pinyin": "ní hǎo", "meaning_vi": "Xin chào" },
+        { "word": "水果", "written_pinyin": "shuǐguǒ", "spoken_pinyin": "shuíguǒ", "meaning_vi": "Hoa quả" },
+        { "word": "很好", "written_pinyin": "hěn hǎo", "spoken_pinyin": "hén hǎo", "meaning_vi": "Rất tốt" }
+      ]
+    },
+    {
+      "id": "sandhi_bu",
+      "title_vi": "Quy tắc 2 · Biến điệu của 不 (bù)",
+      "rule_vi": "Chữ 不 vốn đọc bù (Thanh 4), nhưng khi đứng trước một âm Thanh 4 khác sẽ đổi thành bú (Thanh 2).",
+      "examples": [
+        { "word": "不对", "written_pinyin": "bù duì", "spoken_pinyin": "bú duì", "meaning_vi": "Không đúng" },
+        { "word": "不错", "written_pinyin": "bù cuò", "spoken_pinyin": "bú cuò", "meaning_vi": "Khá tốt" },
+        { "word": "不好", "written_pinyin": "bù hǎo", "spoken_pinyin": "bù hǎo", "meaning_vi": "Không tốt (giữ nguyên bù)" }
+      ]
+    },
+    {
+      "id": "sandhi_yi",
+      "title_vi": "Quy tắc 3 · Biến điệu của 一 (yī)",
+      "rule_vi": "Khi đếm số đọc yī; trước Thanh 4 đổi thành yí (Thanh 2); trước Thanh 1/2/3 đổi thành yì (Thanh 4).",
+      "examples": [
+        { "word": "一个", "written_pinyin": "yī gè", "spoken_pinyin": "yí gè", "meaning_vi": "Một cái (trước T4)" },
+        { "word": "一天", "written_pinyin": "yī tiān", "spoken_pinyin": "yì tiān", "meaning_vi": "Một ngày (trước T1)" },
+        { "word": "一起", "written_pinyin": "yī qǐ", "spoken_pinyin": "yì qǐ", "meaning_vi": "Cùng nhau (trước T3)" }
+      ]
+    }
+  ],
+  "initials_groups": [
+    {
+      "id": "vn_familiar",
+      "title_vi": "Cụm 1 · Nhóm gần âm tiếng Việt (5 âm)",
+      "summary_vi": "Dễ làm quen nhất, chỉ cần chỉnh nhẹ độ sát hơi ở âm h.",
+      "items": [
+        { "symbol": "m", "sample_char": "明", "sample_pinyin": "míng", "mouth_tip_vi": "Khép hai môi rồi bật nhẹ như chữ 'm' tiếng Việt.", "vn_trap_vi": "Giữ chắc môi trước khi nhả hơi, đọc tròn rõ." },
+        { "symbol": "f", "sample_char": "风", "sample_pinyin": "fēng", "mouth_tip_vi": "Răng trên chạm nhẹ môi dưới đẩy luồng hơi ra (như 'ph' Việt).", "vn_trap_vi": "Không bật môi nổ mạnh như 'p', chỉ xát nhẹ." },
+        { "symbol": "n", "sample_char": "你", "sample_pinyin": "nǐ", "mouth_tip_vi": "Đầu lưỡi chạm chân răng trên giống 'n' Việt.", "vn_trap_vi": "Người một số vùng lưu ý phân biệt dứt khoát 'n' với 'l'." },
+        { "symbol": "l", "sample_char": "林", "sample_pinyin": "lín", "mouth_tip_vi": "Đầu lưỡi chạm lợi trên để hơi thoát qua hai mép lưỡi.", "vn_trap_vi": "Tránh nhầm 'l' sang 'n' khiến 林 (lín) thành 您 (nín)." },
+        { "symbol": "h", "sample_char": "好", "sample_pinyin": "hǎo", "mouth_tip_vi": "Cuống lưỡi nâng gần ngạc mềm tạo tiếng ma sát nhẹ ở cổ họng.", "vn_trap_vi": "Âm 'h' Trung Quốc hơi khàn nhẹ hơn 'h' Việt (giống giữa h và kh nhẹ)." }
+      ]
+    },
+    {
+      "id": "aspirated_pairs",
+      "title_vi": "Cụm 2 · Bẫy Bật Hơi vs Không Bật Hơi (6 âm)",
+      "summary_vi": "Cụm dễ sai nhất: b/d/g KHÔNG rung dây thanh và KHÔNG bật hơi; p/t/k bật hơi mạnh.",
+      "items": [
+        { "symbol": "b", "sample_char": "包", "sample_pinyin": "bāo", "mouth_tip_vi": "Mím môi rồi mở nhẹ, gần như không đẩy gió ra ngoài.", "vn_trap_vi": "Giống 'p' không bật hơi trong tiếng Việt, không phải âm 'b' nặng rung họng." },
+        { "symbol": "p", "sample_char": "跑", "sample_pinyin": "pǎo", "mouth_tip_vi": "Mím chặt hai môi rồi nổ luồng hơi mạnh làm rung tờ giấy trước miệng.", "vn_trap_vi": "Phân biệt tuyệt đối 包 (bāo - không gió) vs 泡 (pào - bật hơi)." },
+        { "symbol": "d", "sample_char": "大", "sample_pinyin": "dà", "mouth_tip_vi": "Đầu lưỡi chạm lợi trên, nhả êm như chữ 't' tiếng Việt.", "vn_trap_vi": "Không đọc thành 'đ' rung cổ họng của tiếng Việt." },
+        { "symbol": "t", "sample_char": "天", "sample_pinyin": "tiān", "mouth_tip_vi": "Đầu lưỡi chạm lợi trên rồi bật luồng gió mạnh như 'th' bật hơi.", "vn_trap_vi": "Không đọc thành 't' Việt (sẽ bị nhầm thành chữ d của Pinyin!)." },
+        { "symbol": "g", "sample_char": "高", "sample_pinyin": "gāo", "mouth_tip_vi": "Cuống lưỡi chạm ngạc mềm rồi buông êm, giống 'c/k' Việt.", "vn_trap_vi": "Không đọc như âm 'g' tiếng Việt." },
+        { "symbol": "k", "sample_char": "看", "sample_pinyin": "kàn", "mouth_tip_vi": "Giống vị trí âm g nhưng nén hơi và bật mạnh ra từ cuống lưỡi.", "vn_trap_vi": "Nếu đọc thiếu hơi sẽ bị người bản xứ nghe thành âm g." }
+      ]
+    },
+    {
+      "id": "blade_vs_dental",
+      "title_vi": "Cụm 3 · Đầu Lưỡi Sau Răng vs Mặt Lưỡi (6 âm)",
+      "summary_vi": "z/c/s đặt đầu lưỡi chạm mặt sau răng trên; j/q/x ép mặt lưỡi lên vòm miệng với môi dẹt.",
+      "items": [
+        { "symbol": "z", "sample_char": "字", "sample_pinyin": "zì", "mouth_tip_vi": "Đầu lưỡi chạm nhẹ khe răng cửa, bật êm (t+x nhẹ), không gió.", "vn_trap_vi": "Không đọc thành 'd/gi' của tiếng Việt." },
+        { "symbol": "c", "sample_char": "草", "sample_pinyin": "cǎo", "mouth_tip_vi": "Cùng vị trí âm z nhưng bật hơi gió mạnh qua kẽ răng (như 'ts' bật hơi).", "vn_trap_vi": "Tránh đọc nhầm thành âm 'cờ' tiếng Việt." },
+        { "symbol": "s", "sample_char": "三", "sample_pinyin": "sān", "mouth_tip_vi": "Đầu lưỡi gần mặt sau răng cửa trên, xì gió nhẹ giống 'x' Việt.", "vn_trap_vi": "Không uốn lưỡi lên vòm miệng." },
+        { "symbol": "j", "sample_char": "精", "sample_pinyin": "jīng", "mouth_tip_vi": "Môi kéo dẹt như đang cười, mặt lưỡi ép ngạc cứng, không bật hơi.", "vn_trap_vi": "Gần với 'ch' Việt nhưng lưỡi phẳng và sáng tiếng hơn." },
+        { "symbol": "q", "sample_char": "青", "sample_pinyin": "qīng", "mouth_tip_vi": "Giống âm j nhưng đẩy mạnh luồng gió qua mặt lưỡi (như 'ch' bật hơi).", "vn_trap_vi": "Không đọc như 'qu' hay 'c' tiếng Việt; phải bật hơi rõ cho 清/晴/请/情." },
+        { "symbol": "x", "sample_char": "休", "sample_pinyin": "xiū", "mouth_tip_vi": "Môi dẹt như cười, mặt lưỡi nâng gần ngạc cứng thổi luồng hơi mềm.", "vn_trap_vi": "Mềm và cao tiếng hơn 'x' Việt; không đọc cứng thành 's'." }
+      ]
+    },
+    {
+      "id": "retroflex",
+      "title_vi": "Cụm 4 · Nhóm Uốn Lưỡi (4 âm)",
+      "summary_vi": "Cuộn nhẹ đầu lưỡi ra sau lợi trên; đặc biệt âm r KHÔNG rung như chữ r miền Bắc/Trung.",
+      "items": [
+        { "symbol": "zh", "sample_char": "中", "sample_pinyin": "zhōng", "mouth_tip_vi": "Cuộn đầu lưỡi ra sau lợi trên, bật êm không gió (gần 'tr' miền Nam nhưng không rung).", "vn_trap_vi": "Không bật hơi mạnh kẻo lẫn sang ch." },
+        { "symbol": "ch", "sample_char": "吃", "sample_pinyin": "chī", "mouth_tip_vi": "Vị trí lưỡi giống zh nhưng bật hơi thật mạnh qua đầu lưỡi.", "vn_trap_vi": "Khác hoàn toàn 'ch' Việt ở chỗ đầu lưỡi phải cuộn lên." },
+        { "symbol": "sh", "sample_char": "水", "sample_pinyin": "shuǐ", "mouth_tip_vi": "Cuộn đầu lưỡi hướng lên ngạc trên, thổi luồng hơi dày giống 's' nặng.", "vn_trap_vi": "Giữ tròn môi khi nối với vận mẫu u/ui như trong 水 (shuǐ)." },
+        { "symbol": "r", "sample_char": "日", "sample_pinyin": "rì", "mouth_tip_vi": "Giữ lưỡi giống sh nhưng rung nhẹ dây thanh tạo âm xát êm.", "vn_trap_vi": "TUYỆT ĐỐI không rung lưỡi r-r-r như tiếng Việt hay tiếng Nga." }
+      ]
+    }
+  ],
+  "finals_groups": [
+    {
+      "id": "simple_finals",
+      "title_vi": "1 · Sáu Nguyên Âm Đơn (a, o, e, i, u, ü)",
+      "items": [
+        { "symbol": "a", "sample_char": "八", "sample_pinyin": "bā", "tip_vi": "Mở rộng miệng hết cỡ giống 'a' tiếng Việt." },
+        { "symbol": "o", "sample_char": "波", "sample_pinyin": "bō", "tip_vi": "Tròn môi vừa, sau b/p/m/f nghe như có độ lướt u nhẹ (buo)." },
+        { "symbol": "e", "sample_char": "得", "sample_pinyin": "dé", "tip_vi": "Không đọc là 'e' Việt! Kéo lưỡi về sau giống âm 'ơ' sâu cổ họng." },
+        { "symbol": "i", "sample_char": "一", "sample_pinyin": "yī", "tip_vi": "Đọc 'i' bình thường; RIÊNG sau z/c/s/zh/ch/sh/r đọc gần âm 'ư' mờ (như 日 rì)." },
+        { "symbol": "u", "sample_char": "木", "sample_pinyin": "mù", "tip_vi": "Chu tròn môi ra trước giống 'u' tiếng Việt." },
+        { "symbol": "ü", "sample_char": "鱼", "sample_pinyin": "yú", "tip_vi": "Giữ khẩu hình môi tròn chữ 'u' nhưng phát âm 'i' từ bên trong." }
+      ]
+    },
+    {
+      "id": "compound_finals",
+      "title_vi": "2 · Vận Mẫu Kép Chính (ai, ei, ao, ou, ia, ie, ua, uo, üe)",
+      "items": [
+        { "symbol": "ai", "sample_char": "白", "sample_pinyin": "bái", "tip_vi": "Lướt mượt từ 'a' rộng sang 'i' gọn." },
+        { "symbol": "ei", "sample_char": "北", "sample_pinyin": "běi", "tip_vi": "Mở âm 'ê' rồi khép lên 'i' (như 'ây' nhẹ)." },
+        { "symbol": "ao", "sample_char": "包", "sample_pinyin": "bāo", "tip_vi": "Mở tròn 'a' rồi khép môi 'o/u' — vần chuẩn của cả họ 包/饱/抱/泡/跑." },
+        { "symbol": "ou", "sample_char": "口", "sample_pinyin": "kǒu", "tip_vi": "Từ 'ô' khép gọn về 'u' (giống 'âu' tròn môi)." },
+        { "symbol": "ia", "sample_char": "家", "sample_pinyin": "jiā", "tip_vi": "Lướt nhanh 'i' sang 'a' rộng." },
+        { "symbol": "ie", "sample_char": "姐", "sample_pinyin": "jiě", "tip_vi": "Lưu ý chữ 'e' ở đây đọc thiên về 'ê' (i-ê), khác 'e' đứng một mình." },
+        { "symbol": "ua", "sample_char": "花", "sample_pinyin": "huā", "tip_vi": "Tròn môi 'u' bật sang 'a'." },
+        { "symbol": "uo", "sample_char": "火", "sample_pinyin": "huǒ", "tip_vi": "Lướt 'u' sang 'ô/o'." },
+        { "symbol": "üe", "sample_char": "月", "sample_pinyin": "yuè", "tip_vi": "Môi tròn 'ü' mở sang 'ê'; khi viết với j/q/x/y bỏ hai chấm (yue)." }
+      ]
+    },
+    {
+      "id": "nasal_finals",
+      "title_vi": "3 · Vận Mẫu Mũi (-n trước vs -ng sau)",
+      "items": [
+        { "symbol": "an", "sample_char": "山", "sample_pinyin": "shān", "tip_vi": "Đầu lưỡi chạm lợi kết thúc gọn." },
+        { "symbol": "en", "sample_char": "人", "sample_pinyin": "rén", "tip_vi": "Âm 'ân' nhẹ kết bằng đầu lưỡi." },
+        { "symbol": "in", "sample_char": "林", "sample_pinyin": "lín", "tip_vi": "Kết thúc bằng đầu lưỡi chạm lợi, miệng khép gọn (林 lín)." },
+        { "symbol": "un", "sample_char": "春", "sample_pinyin": "chūn", "tip_vi": "Viết tắt của uen, âm 'uân' tròn môi." },
+        { "symbol": "ün", "sample_char": "云", "sample_pinyin": "yún", "tip_vi": "Môi tròn 'ü' nối âm 'n' (j/q/x/y bỏ hai chấm: jun, qun, xun, yun)." },
+        { "symbol": "ang", "sample_char": "方", "sample_pinyin": "fāng", "tip_vi": "Âm mũi sau ngân vang ở ngạc mềm." },
+        { "symbol": "eng", "sample_char": "风", "sample_pinyin": "fēng", "tip_vi": "Âm 'âng' đẩy ra sau cuống họng." },
+        { "symbol": "ing", "sample_char": "青", "sample_pinyin": "qīng", "tip_vi": "Có hơi 'ơ' rất nhẹ giữa i và ng — vần chuẩn họ 青/清/晴/请/情/精." },
+        { "symbol": "ong", "sample_char": "工", "sample_pinyin": "gōng", "tip_vi": "Đọc gần 'ung' tròn môi, không mở to như 'ông' Việt." }
+      ]
+    },
+    {
+      "id": "glide_compound_finals",
+      "title_vi": "4 · Vận Mẫu Ba Âm & Âm Cuộn Lưỡi er",
+      "items": [
+        { "symbol": "iao", "sample_char": "小", "sample_pinyin": "xiǎo", "tip_vi": "Lướt i-a-o mượt thành 1 nhịp." },
+        { "symbol": "iu", "sample_char": "休", "sample_pinyin": "xiū", "tip_vi": "Viết tắt của iou: đọc đủ 'i-ô-u' (休 xiū), dấu thanh đặt trên chữ u." },
+        { "symbol": "ian", "sample_char": "天", "sample_pinyin": "tiān", "tip_vi": "Âm 'a' trong ian đọc hẹp gần 'e' (i-en), không mở rộng miệng." },
+        { "symbol": "iang", "sample_char": "想", "sample_pinyin": "xiǎng", "tip_vi": "Lướt 'i' sang 'ang' mũi sau." },
+        { "symbol": "iong", "sample_char": "兄", "sample_pinyin": "xiōng", "tip_vi": "Lướt 'ü/i' sang 'ung' mũi sau." },
+        { "symbol": "uai", "sample_char": "快", "sample_pinyin": "kuài", "tip_vi": "Tròn môi 'u' rồi mở 'ai'." },
+        { "symbol": "ui", "sample_char": "水", "sample_pinyin": "shuǐ", "tip_vi": "Viết tắt của uei: đọc rõ 'u-ây' (水 shuǐ), dấu thanh đặt trên chữ i." },
+        { "symbol": "uan", "sample_char": "船", "sample_pinyin": "chuán", "tip_vi": "Tròn môi 'u' sang 'an' (sau j/q/x/y là üan: 全 quán)." },
+        { "symbol": "uang", "sample_char": "光", "sample_pinyin": "guāng", "tip_vi": "Tròn môi 'u' mở sang 'ang' vang sau." },
+        { "symbol": "ueng", "sample_char": "翁", "sample_pinyin": "wēng", "tip_vi": "Đứng độc lập viết là weng." },
+        { "symbol": "üan", "sample_char": "元", "sample_pinyin": "yuán", "tip_vi": "Môi tròn ü lướt 'en' (juan, quan, xuan, yuan)." },
+        { "symbol": "er", "sample_char": "二", "sample_pinyin": "èr", "tip_vi": "Đọc 'ơ' đồng thời uốn đầu lưỡi lên ngay giữa âm." }
+      ]
+    }
+  ],
+  "spelling_traps": [
+    {
+      "id": "trap_e_apical_i",
+      "title_vi": "Bẫy 1 · Chữ e và chữ i đổi âm",
+      "rule_vi": "Đứng một mình 'e' đọc gần 'ơ' (得 dé); nhưng trong 'ie/üe' đọc gần 'ê' (月 yuè). Chữ 'i' sau z/c/s/zh/ch/sh/r đọc gần 'ư' mờ (日 rì), KHÔNG đọc là 'i'."
+    },
+    {
+      "id": "trap_umlaut",
+      "title_vi": "Bẫy 2 · Quy tắc bỏ hai chấm trên ü",
+      "rule_vi": "Khi ü ghép sau j, q, x hoặc y, dấu hai chấm luôn bị lược bỏ: ju, qu, xu, yu (vẫn đọc tròn môi ü, không đọc là u thường!)."
+    },
+    {
+      "id": "trap_abbreviations",
+      "title_vi": "Bẫy 3 · Vần viết tắt & thứ tự đặt dấu thanh",
+      "rule_vi": "iou viết thành iu (休 xiū), uei viết thành ui (水 shuǐ), uen viết thành un. Thứ tự đặt dấu thanh: a > o > e > i/u/ü (riêng iu đặt trên u, ui đặt trên i)."
+    }
+  ],
+  "ytenx_bridges": [
+    { "ytenx": "Thanh mẫu Nhật (日母)", "mandarin": "r- (uốn lưỡi không rung)", "han_viet": "nh-", "examples": "日 rì/nhật · 人 rén/nhân · 热 rè/nhiệt" },
+    { "ytenx": "Thanh mẫu Hiểu (曉母) + i / a", "mandarin": "x- (trước i) · h- (trước a)", "han_viet": "h-", "examples": "休 xiū/hưu · 好 hǎo/hảo · 香 xiāng/hương" },
+    { "ytenx": "Thanh mẫu Thanh / Tùng (清/從母) + i", "mandarin": "q- (bật hơi mạnh)", "han_viet": "th- / t-", "examples": "青 qīng/thanh · 请 qǐng/thỉnh · 晴/情 qíng/tình" },
+    { "ytenx": "Thanh mẫu Tinh (精母) + i", "mandarin": "j- (không bật hơi)", "han_viet": "t-", "examples": "精 jīng/tinh · 进 jìn/tiến · 酒 jiǔ/tửu" },
+    { "ytenx": "Thanh mẫu Bang / Phang / Tịnh (幫/滂/並母)", "mandarin": "b- (không bật) · p- (bật hơi)", "han_viet": "b- / ph-", "examples": "包 bāo/bao · 饱 bǎo/bão · 跑 pǎo/bào · 泡 pào/pháo · 抱 bào/bão" },
+    { "ytenx": "Thanh mẫu Thư (書母)", "mandarin": "sh- (uốn lưỡi)", "han_viet": "th-", "examples": "水 shuǐ/thủy · 书 shū/thư · 手 shǒu/thủ" },
+    { "ytenx": "Thanh mẫu Minh (明母) & Lai (來母)", "mandarin": "m- · l-", "han_viet": "m- · l-", "examples": "明 míng/minh · 木 mù/mộc · 林 lín/lâm" },
+    { "ytenx": "Âm cuối nhập thanh (-p / -t / -k)", "mandarin": "Rụng phụ âm cuối, giữ nguyên âm", "han_viet": "-p / -t / -k", "examples": "日 nhật → rì · 木 mộc → mù · 白 bạch → bái · 学 học → xué" },
+    { "ytenx": "Âm cuối mũi môi (-m)", "mandarin": "Nhập về vần mũi đầu lưỡi -n", "han_viet": "-m", "examples": "林 lâm → lín · 心 tâm → xīn · 三 tam → sān" },
+    { "ytenx": "Thanh mẫu Kiến (見母 k-) + i / ü", "mandarin": "Vòm hóa thành j- (không bật hơi)", "han_viet": "c- / k- / gi-", "examples": "家 gia → jiā · 见 kiến → jiàn · 九 cửu → jiǔ" },
+    { "ytenx": "Thanh mẫu Khê (溪母 kh-) + i / ü", "mandarin": "Vòm hóa thành q- (bật hơi)", "han_viet": "kh-", "examples": "去 khứ → qù · 气 khí → qì · 起 khởi → qǐ" },
+    { "ytenx": "Tương quan Bình / Thượng / Khứ", "mandarin": "Âm Bình → T1 · Dương Bình → T2 · Thượng → T3 · Khứ → T4", "han_viet": "Ngang/Huyền/Hỏi-Ngã/Sắc-Nặng", "examples": "青 thanh (T1) · 晴 tình (T2) · 请 thỉnh (T3) · 抱 bão (T4, có ngoại lệ)" }
+  ],
+  "sight_to_sound": {
+    "position_rules": [
+      {
+        "ids_pattern": "⿰ (Trái – Phải)",
+        "label_vi": "Ghép ngang (Chiếm ~65% chữ Hình thanh)",
+        "rule_vi": "Mảnh bên TRÁI thường gợi nghĩa; mảnh bên PHẢI thường là Thanh phù gợi âm đọc.",
+        "examples": ["清 (氵+青)", "晴 (日+青)", "请 (讠+青)", "情 (忄+青)", "精 (米+青)", "饱 (饣+包)", "抱 (扌+包)", "泡 (氵+包)", "跑 (足+包)"]
+      },
+      {
+        "ids_pattern": "⿱ (Trên – Dưới)",
+        "label_vi": "Xếp tầng dọc",
+        "rule_vi": "Mảnh bên TRÊN thường gợi nghĩa (bộ thảo 艹, trúc ⺮, vũ 雨...); mảnh bên DƯỚI thường là Thanh phù.",
+        "examples": ["花 (艹+化 → huā)", "爸 (父+巴 → bà)", "露 (雨+路 → lù)"]
+      },
+      {
+        "ids_pattern": "⿴ / ⿸ / ⿹ (Bao quanh)",
+        "label_vi": "Khung bao ngoài & lõi trong",
+        "rule_vi": "Vỏ ngoài (囗, 广, 疒, 辶) gợi phạm vi nghĩa; lõi bên TRONG thường giữ vai trò Thanh phù gợi âm.",
+        "examples": ["园 (囗+元 → yuán)", "病 (疒+丙 → bìng)", "近 (辶+斤 → jìn)"]
+      }
+    ],
+    "reliability_tiers": [
+      {
+        "tier": 1,
+        "badge_vi": "Mức 1 · Tin cậy cao (Trùng vần & phụ âm, chỉ đổi thanh)",
+        "rule_vi": "Âm đọc giống hệt chữ mẹ Thanh phù hoặc chỉ dịch chuyển thanh điệu. Kết hợp âm Hán-Việt để chốt ngay nghĩa và âm.",
+        "examples_vi": "青 (qīng / thanh) → 清 (qīng / thanh), 晴 (qíng / tình), 请 (qǐng / thỉnh), 情 (qíng / tình)"
+      },
+      {
+        "tier": 2,
+        "badge_vi": "Mức 2 · Tin cậy khá (Giữ nguyên vần, đổi thanh mẫu cùng vị trí)",
+        "rule_vi": "Vần giữ nguyên 100%, phụ âm đầu đổi trong cùng nhóm khẩu âm: bật hơi ↔ không bật hơi (b ↔ p, d ↔ t, g ↔ k, q ↔ j).",
+        "examples_vi": "包 (bāo) → 饱 (bǎo), 抱 (bào), 泡 (pào), 跑 (pǎo) (cùng vần -ao); 青 (qīng) → 精 (jīng) (cùng vần -ing)"
+      },
+      {
+        "tier": 3,
+        "badge_vi": "Mức 3 · Trượt âm lịch sử (Cần tra cứu, không đoán máy móc)",
+        "rule_vi": "Qua hơn 2.000 năm biến âm từ Thượng cổ Hán ngữ, một số Thanh phù đã lệch khá xa — hãy tra từ điển và nhớ bằng Hán-Việt.",
+        "examples_vi": "每 (měi) → 海 (hǎi); 皮 (pí) → 波 (bō)"
+      }
+    ],
+    "non_phonetic_guide": {
+      "title_vi": "Còn ~20% chữ Tượng hình & Hội ý (Không có Thanh phù) thì đọc thế nào?",
+      "description_vi": "Các chữ gốc như 日, 木, 水, 明, 林, 休, 好 KHÔNG chứa mảnh gợi âm. Đừng đoán âm từ bộ kiện — hãy neo trực tiếp qua âm Hán-Việt + quy luật Ytenx:",
+      "examples": [
+        { "char": "日", "pinyin": "rì", "han_viet": "nhật", "bridge_vi": "Nhật mẫu → r-, rụng -t thành rì" },
+        { "char": "木", "pinyin": "mù", "han_viet": "mộc", "bridge_vi": "Minh mẫu m-, rụng -c thành mù" },
+        { "char": "水", "pinyin": "shuǐ", "han_viet": "thủy", "bridge_vi": "Thư mẫu sh- + vần uei (ui) → shuǐ" },
+        { "char": "林", "pinyin": "lín", "han_viet": "lâm", "bridge_vi": "Lai mẫu l- + vần -m nhập về -n → lín" },
+        { "char": "好", "pinyin": "hǎo", "han_viet": "hảo", "bridge_vi": "Hiểu mẫu h- giữ nguyên hǎo" }
+      ]
+    },
+    "guess_quiz": [
+      {
+        "char": "清",
+        "meaning_vi": "Trong sạch, nước trong",
+        "han_viet": "thanh",
+        "semantic_component": "氵",
+        "phonetic_component": "青",
+        "phonetic_hint_vi": "Mảnh phải 青 đọc qīng (thanh)",
+        "options": ["qīng", "shuǐ", "míng"],
+        "correct_pinyin": "qīng",
+        "tier": 1,
+        "explanation_vi": "Họ Thanh phù 青 (Mức 1): lấy 氵 (nước) + Thanh phù 青 (qīng) → vẫn đọc qīng, Hán-Việt 'thanh'."
+      },
+      {
+        "char": "晴",
+        "meaning_vi": "Trời nắng tạnh",
+        "han_viet": "tình",
+        "semantic_component": "日",
+        "phonetic_component": "青",
+        "phonetic_hint_vi": "Mảnh phải 青 đọc qīng (thanh)",
+        "options": ["rì", "qíng", "yún"],
+        "correct_pinyin": "qíng",
+        "tier": 1,
+        "explanation_vi": "Họ Thanh phù 青 (Mức 1): 日 (mặt trời) + Thanh phù 青 → chỉ đổi thanh 1 thành thanh 2 (qíng), Hán-Việt 'tình'."
+      },
+      {
+        "char": "请",
+        "meaning_vi": "Mời, xin",
+        "han_viet": "thỉnh",
+        "semantic_component": "讠",
+        "phonetic_component": "青",
+        "phonetic_hint_vi": "Mảnh phải 青 đọc qīng (thanh)",
+        "options": ["yán", "qǐng", "pǎo"],
+        "correct_pinyin": "qǐng",
+        "tier": 1,
+        "explanation_vi": "Họ Thanh phù 青 (Mức 1): 讠 (lời nói) + 青 → giữ nguyên âm qing, đọc Thanh 3 qǐng (Hán-Việt 'thỉnh')."
+      },
+      {
+        "char": "精",
+        "meaning_vi": "Tinh túy, tinh xảo",
+        "han_viet": "tinh",
+        "semantic_component": "米",
+        "phonetic_component": "青",
+        "phonetic_hint_vi": "Mảnh phải 青 đọc qīng (vần -ing)",
+        "options": ["mǐ", "jīng", "qìng"],
+        "correct_pinyin": "jīng",
+        "tier": 2,
+        "explanation_vi": "Mức 2 (q ↔ j): vẫn giữ nguyên vần -ing của 青, bỏ bật hơi q → j (jīng, Hán-Việt 'tinh')."
+      },
+      {
+        "char": "饱",
+        "meaning_vi": "No bụng",
+        "han_viet": "bão",
+        "semantic_component": "饣",
+        "phonetic_component": "包",
+        "phonetic_hint_vi": "Mảnh phải 包 đọc bāo",
+        "options": ["bǎo", "shí", "mǐ"],
+        "correct_pinyin": "bǎo",
+        "tier": 1,
+        "explanation_vi": "Họ 包 (Mức 1): 饣 (thức ăn) + Thanh phù 包 (bāo) → đọc bǎo (no), giữ nguyên b- và vần -ao."
+      },
+      {
+        "char": "跑",
+        "meaning_vi": "Chạy",
+        "han_viet": "bào",
+        "semantic_component": "足",
+        "phonetic_component": "包",
+        "phonetic_hint_vi": "Mảnh phải 包 đọc bāo (hai môi b/p)",
+        "options": ["zú", "pǎo", "lín"],
+        "correct_pinyin": "pǎo",
+        "tier": 2,
+        "explanation_vi": "Họ 包 Mức 2 (b ↔ p): giữ nguyên vần -ao của 包, chuyển âm hai môi không bật b → bật hơi p (pǎo)."
+      },
+      {
+        "char": "泡",
+        "meaning_vi": "Ngâm, bọt nước",
+        "han_viet": "pháo / bào",
+        "semantic_component": "氵",
+        "phonetic_component": "包",
+        "phonetic_hint_vi": "Mảnh phải 包 đọc bāo (hai môi b/p)",
+        "options": ["pào", "shuǐ", "xiū"],
+        "correct_pinyin": "pào",
+        "tier": 2,
+        "explanation_vi": "Họ 包 Mức 2 (b ↔ p): 氵 (nước) + 包 → bật hơi p + vần -ao → pào (Hán-Việt 'pháo')."
+      },
+      {
+        "char": "抱",
+        "meaning_vi": "Ôm ấp",
+        "han_viet": "bão",
+        "semantic_component": "扌",
+        "phonetic_component": "包",
+        "phonetic_hint_vi": "Mảnh phải 包 đọc bāo",
+        "options": ["shǒu", "bào", "qíng"],
+        "correct_pinyin": "bào",
+        "tier": 1,
+        "explanation_vi": "Họ 包 (Mức 1): 扌 (tay) + 包 (bāo) → đọc bào (thanh 4), giữ trọn âm bāo."
+      },
+      {
+        "char": "妈",
+        "meaning_vi": "Mẹ (Ngày 11)",
+        "han_viet": "ma",
+        "semantic_component": "女",
+        "phonetic_component": "马",
+        "phonetic_hint_vi": "Mảnh phải 马 (ngựa) đọc mǎ",
+        "options": ["mā", "nǚ", "hǎo"],
+        "correct_pinyin": "mā",
+        "tier": 1,
+        "explanation_vi": "Kinh điển HSK 1 (Ngày 11): 女 (phụ nữ) + Thanh phù 马 (mǎ) → đọc mā (mẹ), khác nhau đúng thanh điệu."
+      },
+      {
+        "char": "爸",
+        "meaning_vi": "Bố / Cha (Ngày 11)",
+        "han_viet": "ba",
+        "semantic_component": "父",
+        "phonetic_component": "巴",
+        "phonetic_hint_vi": "Mảnh dưới 巴 đọc bā (cấu trúc trên-dưới ⿱)",
+        "options": ["fù", "bà", "pào"],
+        "correct_pinyin": "bà",
+        "tier": 1,
+        "explanation_vi": "Cấu trúc Trên-Dưới (Ngày 11): 父 (cha) ở trên gợi nghĩa, 巴 (bā) ở dưới làm Thanh phù → đọc bà."
+      },
+      {
+        "char": "饭",
+        "meaning_vi": "Cơm, bữa ăn (Ngày 16)",
+        "han_viet": "phạn",
+        "semantic_component": "饣",
+        "phonetic_component": "反",
+        "phonetic_hint_vi": "Mảnh phải 反 đọc fǎn",
+        "options": ["fàn", "bǎo", "chī"],
+        "correct_pinyin": "fàn",
+        "tier": 1,
+        "explanation_vi": "Họ 反 (Mức 1): 饣 (đồ ăn) + 反 (fǎn) → đọc fàn (thanh 4), trùng cả phụ âm f- lẫn vần -an."
+      },
+      {
+        "char": "房",
+        "meaning_vi": "Nhà, căn phòng (Ngày 22)",
+        "han_viet": "phòng",
+        "semantic_component": "户",
+        "phonetic_component": "方",
+        "phonetic_hint_vi": "Mảnh trong 方 đọc fāng",
+        "options": ["hù", "fáng", "jiān"],
+        "correct_pinyin": "fáng",
+        "tier": 1,
+        "explanation_vi": "Họ 方 (Mức 1): 户 (cửa nhà) + 方 (fāng) → đọc fáng (thanh 2), trùng trọn vần -ang và phụ âm f-."
+      },
+      {
+        "char": "住",
+        "meaning_vi": "Sống, cư trú (Ngày 22)",
+        "han_viet": "trú",
+        "semantic_component": "亻",
+        "phonetic_component": "主",
+        "phonetic_hint_vi": "Mảnh phải 主 đọc zhǔ",
+        "options": ["rén", "zhù", "wáng"],
+        "correct_pinyin": "zhù",
+        "tier": 1,
+        "explanation_vi": "Họ 主 (Mức 1): 亻 (người) + 主 (zhǔ) → đọc zhù (thanh 4), giữ nguyên âm zh- và vần -u."
+      },
+      {
+        "char": "快",
+        "meaning_vi": "Nhanh, vui vẻ (Ngày 21)",
+        "han_viet": "khoái",
+        "semantic_component": "忄",
+        "phonetic_component": "夬",
+        "phonetic_hint_vi": "Mảnh phải 夬 giống chữ 块 (kuài — đồng tệ)",
+        "options": ["xīn", "kuài", "màn"],
+        "correct_pinyin": "kuài",
+        "tier": 1,
+        "explanation_vi": "Họ 夬 (Mức 1): 忄 (trái tim) + 夬 (kuài) → đọc kuài, cùng họ với 块 (đồng tệ) và 筷 (đũa)."
+      },
+      {
+        "char": "病",
+        "meaning_vi": "Bệnh, bị ốm (Ngày 26)",
+        "han_viet": "bệnh",
+        "semantic_component": "疒",
+        "phonetic_component": "丙",
+        "phonetic_hint_vi": "Mảnh trong 丙 đọc bǐng",
+        "options": ["bìng", "lèi", "rè"],
+        "correct_pinyin": "bìng",
+        "tier": 1,
+        "explanation_vi": "Họ 丙 (Mức 1): 疒 (giường bệnh) + 丙 (bǐng) → đọc bìng (thanh 4), trùng 100% âm b- và vần -ing."
+      },
+      {
+        "char": "但",
+        "meaning_vi": "Nhưng, tuy nhiên (Ngày 30)",
+        "han_viet": "đãn",
+        "semantic_component": "亻",
+        "phonetic_component": "旦",
+        "phonetic_hint_vi": "Mảnh phải 旦 (bình minh) đọc dàn",
+        "options": ["rén", "rì", "dàn"],
+        "correct_pinyin": "dàn",
+        "tier": 1,
+        "explanation_vi": "Họ 旦 (Mức 1): 亻 (người) + 旦 (dàn) → đọc dàn, trùng cả phụ âm, vần lẫn thanh 4!"
+      }
+    ]
+  }
+}

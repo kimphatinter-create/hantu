@@ -1,0 +1,16 @@
+{
+  "source_id": "cjkvi_ids",
+  "fetched_at_utc": "2026-12-08T12:04:16.837004+00:00",
+  "url": "https://github.com/cjkvi/cjkvi-ids",
+  "license": "GPL-3.0 / CC-BY-SA",
+  "record_count": 88937,
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/cjkvi/cjkvi-ids/master/ids.txt",
+      "saved_to": "D:\\hoc antigravity\\học tiếng Trung Quốc\\data\\raw\\cjkvi_ids\\ids.txt",
+      "bytes": 2161631,
+      "sha256": "bfc70a8c09f9f5616ebf0543bd6681e67314e9f7ae2307e5ae8c6f15bdc5c6a6",
+      "record_count": 88937
+    }
+  ]
+}
